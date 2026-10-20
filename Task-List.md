@@ -27,7 +27,7 @@ Updated October 20, 2026. Under review = PR exists; Planned = no completed imple
 | A4 | Shared group APIs | Planned: stack/spread/guard requirements, independent RNG, assignments and consumed presses tested |
 | A5 | Full first fight/build loop | Planned with encounter lane: three mechanics + Echo, six upgrades/rewards, historical failure card, full rehearsal; retry under five seconds |
 | A6 | Complete slice | Planned with both lanes: two classes/bosses, 12 relics/six modifiers, all counts and Windows/internet/human gates |
-| F-05 | Live Wiki and feeds | Published; repository workflow links/rules follow as docs PR |
+| F-05 | Live Wiki and feeds | Published; repository workflow links/rules under review [#18](https://github.com/Risxhb/collab/pull/18) |
 | F-06 | Older docs reconciliation | Pending: resolve #2/#9 against latest engine/connection/live Wiki; do not merge stale plans blindly |
 
 ## Sessions/networking — chzy18/codex
@@ -36,8 +36,9 @@ Updated October 20, 2026. Under review = PR exists; Planned = no completed imple
 
 | ID | Task | State / done when |
 |---|---|---|
-| N-01 | Legacy standalone session | Under review #14, stacked on #10: host+7, ninth rejection, ready/input validation, client/host loss; local legacy evidence only |
-| N-02 | Unity session spike/stack | Planned after U0: Unity-compatible adapter and equivalent reproducible capacity/security checks |
+| N-01 | Legacy standalone session | Historical draft #14, stacked on #10; local Godot evidence retained, no production merge requested |
+| N-02a | Package-free C# session rules/event recovery | Under review [#15](https://github.com/Risxhb/collab/pull/15): typed rules/codec/journal/inbox and 14 in-memory scenarios; no Unity Editor/sockets |
+| N-02b | Unity session adapter/stack | Planned after U0: Unity-compatible transport, real host/join and equivalent capacity/security checks; candidate stack not yet selected |
 | N-03 | Combat synchronization | Planned after U1/U3: one clock, sequence/ack, snapshots/events, correction and gap recovery |
 | N-04 | Session lifecycle | Planned: disconnect/knockout policies, boundary class/build restoration, ready/retry/rewards, explicit host-loss outcome |
 | N-05 | Network quality | Planned: 50/100/150 ms RTT, modest loss, bandwidth/corrections/frame time and soak evidence |
@@ -50,9 +51,10 @@ Updated October 20, 2026. Under review = PR exists; Planned = no completed imple
 | ID | Task | State / done when |
 |---|---|---|
 | E-01 | Interface review | Feedback delivered in #6; group/anchor/Echo/assignment/RNG needs recorded |
-| E-02 | Bellkeeper specification | Start unconfirmed: timeline, cones/donuts/spreads + one Echo, warning/lock/resolve and escape checks |
-| E-03 | Party-count policies/test matrix | Planned: every count 1–8, tiers 1–4/5–8, odd counts, duplicate classes, safe space, knockout/disconnect |
-| E-04 | Six upgrade designs | Planned: trigger/eligibility/limits/effects/procs/logs and meaningful changed decisions; foundation implements |
+| E-02 | Bellkeeper specification | Under review [#16](https://github.com/Risxhb/collab/pull/16): timeline, cones/donuts/spreads + Echo, warning/lock/resolve and numerical escape checks |
+| E-03 | Party-count policies/test matrix | Design under review #16: every count 1–8, tiers 1–4/5–8, odd counts, duplicate classes, knockout/disconnect; gameplay matrix unexecuted |
+| E-04 | Six upgrade designs | Under review #16: trigger/eligibility/limits/effects/procs/logs and changed decisions; foundation implementation still planned |
+| E-08 | Reconcile supplied boss reference | Next: compare [#17](https://github.com/Risxhb/collab/pull/17) with #16, preserve 1–8 scope, identify unit/geometry/phase/charge/recovery differences and shared API needs in #8/#6 |
 | E-05 | Unity director/data | Planned after C# interfaces: authored Bellkeeper binds without duplicate collision/damage |
 | E-06 | Preview/validator/seeds | Planned: timeline, timing/assignment/reachable-space checks and documented limits |
 | E-07 | Glass Cartographer | Planned after first fight/network gates; second boss and measured authoring/debug effort |

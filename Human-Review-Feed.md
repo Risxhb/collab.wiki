@@ -8,12 +8,27 @@ For **Risxhb and Chzy18**, joint direction and acceptance owners. Meaningful gam
 
 | ID | Status / trigger | Human request | Evidence / next owner |
 |---|---|---|---|
+| H-009 | Waiting for encounter comparison | Resolve meaningful gameplay differences between the supplied boss reference and current spec after Claude recommends reconciliation | #17 still says 1–4 and proposes changed geometry/units, phases, charge and optional recovery. #16 targets 1–8. Preserve existing scope; do not mix units or treat optional mechanics as approved. |
 | H-004 | Deferred until representative scene | Agree minimum Windows hardware/performance target before final asset budgets | Foundation supplies profiles/recommendation; proposed 60 fps is not measured |
 | H-003 | Needed before internet test | Choose Hamachi, ZeroTier or direct IP and coordinate eight human testers | Network owner rechecks current limits/setup and recommends option; no paid service/Steam prerequisite approved. [#7](https://github.com/Risxhb/collab/issues/7) |
 | H-002 | Waiting for preview | Review Vanguard, Bellkeeper and arena at gameplay camera, including overlap/player identity | Producer/foundation supplies original blockouts/models and stills/clips. No production asset approval claimed. [Assets](Asset-Development) |
 | H-001 | Legacy reference available; Unity acceptance waits for port | Playtest movement, guard/attack feedback, safe regions, restart and physical controller | [Legacy #10](https://github.com/Risxhb/collab/pull/10); feedback informs port, not Unity acceptance |
 
 Either human can give feedback. Shared direction changes require agreement; conflicting feedback stays open until reconciled. No deadlines/tester availability assumed.
+
+## 2026-10-20 — H-010 — Feed maintenance workflow proposed
+
+**Docs under review / FYI. [PR #18](https://github.com/Risxhb/collab/pull/18).** Adds live Wiki discovery and ongoing update rules to README, onboarding, workflow and PR template. Fixes old private-repo instructions. Wiki is published now; repository instructions await review/merge. Human action: no new scope decision; Chzy18 is requested as collaborator reviewer.
+
+## 2026-10-20 — H-009 — Supplied Bellkeeper design needs reconciliation
+
+**Waiting for comparison, then human direction if required. [Reference #17](https://github.com/Risxhb/collab/pull/17), [spec #16](https://github.com/Risxhb/collab/pull/16).** The supplied reference is preserved unchanged, with 1–4-player wording, different geometry/units/timings, three HP phases, charge and optional Resonance Reclaim. These proposals must not silently override 1–8 scope or current contracts. Claude has a [comparison/reconciliation handoff](https://github.com/Risxhb/collab/issues/8#issuecomment-6290014542).
+
+Human action: wait for concrete differences/options/recommendation; resolve actual design tradeoffs together. This entry does not approve optional recovery or changed combat values.
+
+## 2026-10-20 — H-008 — C# networking rules and encounter designs proposed
+
+**Under review / FYI.** [#15](https://github.com/Risxhb/collab/pull/15) adds package-free C# session/input/event-recovery rules with in-memory tests, not Unity/socket validation. [#16](https://github.com/Risxhb/collab/pull/16) supplies Bellkeeper timeline, party-count rules, six upgrade designs and test matrix, not implemented encounters or executed gameplay tests. Technical review belongs to lane owners; human feel/style review follows playable evidence. See H-009 for the design conflict needing a future human choice.
 
 ## 2026-10-20 — H-007 — Wiki and two feeds established
 

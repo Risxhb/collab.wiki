@@ -11,9 +11,10 @@ Updated October 20, 2026. Capacity, human readability and internet behavior are 
 | 2.5D scene | Mapping/input/bounds, donut hole, feet/locks, camera/aspects, visual reset | Foundation; planned |
 | Human controls/feel | Movement/attack weight, keyboard/controller, guard feedback, retry under five seconds | Both humans; outstanding |
 | Visual/assets | Gameplay previews, muted-audio/grayscale/reduced-size/effects and eight-actor overlap | Producer/foundation + both humans; outstanding |
-| Authored Bellkeeper | Three mechanics + one Echo, 1–8 policies, escape/reachable-space checks and truthful records | Encounter + foundation; pending |
+| Authored Bellkeeper | Three mechanics + one Echo, 1–8 policies, escape/reachable-space checks and truthful records | #16 specification/numerical sampling under review; runtime/test matrix pending; #17 reference reconciliation next |
 | Builds/rehearsal | Six upgrades/proc limits/reward timing and full actor/boss/RNG/provider/assignment reset | Foundation + encounter designs; planned |
-| Session capacity/security | Host+7, ninth rejection, identity/ready/input validation, disconnect/host loss | Network; legacy #14 local proof reported, Unity revalidation pending |
+| Session capacity/security | Host+7, ninth rejection, identity/ready/input validation, disconnect/host loss | Legacy #14 local sockets and #15 C# in-memory rules reported; actual Unity adapter revalidation pending |
+| Event delivery rules | Codec, contiguous apply/ack, loss/reorder/duplicate, generation/checkpoint and consumer-failure cases | #15 reports 14 scenarios passing in package-free C#; no Unity Editor/socket execution |
 | Network quality | 50/100/150 ms RTT, modest loss, bandwidth/corrections/events/frame time and soak | Network; outstanding |
 | Internet mini-run | Every count 2–8, eight humans across networks, shared retries/rewards, fairness/readability | All lanes; humans coordinate testers; outstanding |
 | Full slice/export | Two classes/bosses, 12 relics/six modifiers, clean Windows build and controls | Foundation/team; outstanding |

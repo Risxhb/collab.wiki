@@ -17,7 +17,7 @@ Feeds are maintained during active agent work. This setup installs no background
 
 **Last Bell** is an original clockwork-fantasy **2.5D isometric action raid roguelite** for solo and **2–8 total online players**, including the host. Modeled 3D characters/environments use a fixed isometric camera; gameplay stays on a flat plane. The four actions remain Basic, Technique, Signature and Guard.
 
-**Unity with C# is the selected production engine.** Godot combat and ENet experiments are legacy behavior/test references. No Unity runtime, C# port or production integration has been demonstrated. [PR #13](https://github.com/Risxhb/collab/pull/13) records the engine/style/migration direction and remains under review.
+**Unity with C# is the selected production engine.** Godot combat and ENet experiments are legacy behavior/test references. Package-free C# session rules are now reviewable in [#15](https://github.com/Risxhb/collab/pull/15); Unity Editor, transport/scene integration and the C# combat port are not demonstrated. [PR #13](https://github.com/Risxhb/collab/pull/13) records the engine/style/migration direction and remains under review.
 
 Style: painterly forms, strong silhouettes, ceremonial bells/gears, brass/ivory against cobalt/violet. Accurate floor warnings and safe-region clarity take priority over ornament. Windblown and Hades are broad creative references, not asset sources.
 
@@ -27,8 +27,8 @@ Style: painterly forms, strong silhouettes, ceremonial bells/gears, brass/ivory 
 |---|---|---|
 | **Risxhb + Chzy18** | Joint direction and acceptance: style, movement/combat/readability, design choices, connection choice and tester coordination | Both share these responsibilities |
 | **risxhb/codex** | Combat/core, Unity setup/shared APIs, presentation/UI, builds/rewards, rehearsal, integration and exports | Legacy #10–#12 and docs #13 under review; Unity bootstrap/port next |
-| **chzy18/codex** | Sessions, host/join/lobby, input ownership, synchronization, disconnects and diagnostics | Legacy networking #14 under review; Unity stack/port pending |
-| **chzy18/claude** | Boss specs/content, party policies, upgrade design, encounter preview/validator | Interface feedback delivered; implementation start/PR unconfirmed |
+| **chzy18/codex** | Sessions, host/join/lobby, input ownership, synchronization, disconnects and diagnostics | C# rules/event recovery #15 under review; #14 historical draft; Unity transport adapter pending |
+| **chzy18/claude** | Boss specs/content, party policies, upgrade design, encounter preview/validator | Bellkeeper spec/six upgrades/test matrix #16 under review; reconcile supplied reference #17 next |
 | **risxhb/claude** | No separate implementation assignment | Unassigned |
 
 ## Delivery order

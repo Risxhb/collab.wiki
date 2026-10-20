@@ -9,7 +9,7 @@ Updated October 20, 2026. **No production asset completion is confirmed by the r
 | ART-01 | Clockwork-fantasy guide | Style adopted; docs under review #13 | Foundation maintains | [Guide](https://github.com/Risxhb/collab/blob/docs/2-5d-isometric-direction/reference/LAST-BELL-CLOCKWORK-FANTASY-ART-DIRECTION.md); humans review deviations |
 | ART-02 | Vanguard model/material/rig | Planned | Producer unassigned; foundation integrates | Silhouette/concept, gameplay blockout and validated Unity import |
 | ART-03 | Vanguard animation | Planned | Producer unassigned; foundation integrates | Idle/move/Basic/Technique/Signature/Guard/hit/knockout clips |
-| ART-04 | Bellkeeper model/material/animation | Planned | Producer unassigned; foundation+encounter coordinate | Boss silhouette/core; idle/windup/resolve/recovery/defeat |
+| ART-04 | Bellkeeper model/material/animation | Model planned; encounter specs/reference #16/#17 under review | Producer unassigned; foundation+encounter coordinate | Reconciled design, boss silhouette/core, idle/windup/resolve/recovery/defeat; design docs are not model evidence |
 | ART-05 | Arena/environment | Planned | Producer unassigned; foundation integrates | Quiet floor, original bell motif, visible corners/occlusion checks |
 | ART-06 | Hazard meshes/lock cues | Legacy placeholders; Unity port planned | Foundation | Exact cone/donut, real safe hole, tracking/lock and overlap fixtures |
 | ART-07 | VFX/player identity/outcomes | Planned | Producer unassigned; foundation integrates | Guard/hit/immune/avoided beyond color, reduced effects, eight-player clip |
