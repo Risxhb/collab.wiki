@@ -1,0 +1,28 @@
+# Asset development
+
+[Home](Home) · [Human review](Human-Review-Feed) · [Tasks](Task-List)
+
+Updated October 20, 2026. **No production asset completion is confirmed by the reviewed PRs.** Legacy demo shapes/text are placeholders. Missing evidence and unassigned producers are explicit.
+
+| ID | Asset | Stage | Producer / integration | Next evidence |
+|---|---|---|---|---|
+| ART-01 | Clockwork-fantasy guide | Style adopted; docs under review #13 | Foundation maintains | [Guide](https://github.com/Risxhb/collab/blob/docs/2-5d-isometric-direction/reference/LAST-BELL-CLOCKWORK-FANTASY-ART-DIRECTION.md); humans review deviations |
+| ART-02 | Vanguard model/material/rig | Planned | Producer unassigned; foundation integrates | Silhouette/concept, gameplay blockout and validated Unity import |
+| ART-03 | Vanguard animation | Planned | Producer unassigned; foundation integrates | Idle/move/Basic/Technique/Signature/Guard/hit/knockout clips |
+| ART-04 | Bellkeeper model/material/animation | Planned | Producer unassigned; foundation+encounter coordinate | Boss silhouette/core; idle/windup/resolve/recovery/defeat |
+| ART-05 | Arena/environment | Planned | Producer unassigned; foundation integrates | Quiet floor, original bell motif, visible corners/occlusion checks |
+| ART-06 | Hazard meshes/lock cues | Legacy placeholders; Unity port planned | Foundation | Exact cone/donut, real safe hole, tracking/lock and overlap fixtures |
+| ART-07 | VFX/player identity/outcomes | Planned | Producer unassigned; foundation integrates | Guard/hit/immune/avoided beyond color, reduced effects, eight-player clip |
+| ART-08 | HUD/icons/rewards/failure card | Legacy text HUD; styling planned | Foundation; art producer unassigned | Gameplay-size health/resource/actions and historical explanation |
+| ART-09 | Arcanist | Later backlog | Producer unassigned; foundation integrates | Class brief after first fight/network gates |
+| ART-10 | Glass Cartographer | Later backlog | Producer unassigned; encounter briefs, foundation integrates | Second boss brief after early gates |
+
+## Stages and evidence
+
+**Planned → Concept → Blockout → In production → Technical validation → Human review → Approved → Integrated.** A merged code change does not automatically approve art. Revision requests return work to the relevant stage.
+
+For each update record: ID, producer, stage, source/commit, export/prefab path, source/license provenance, gameplay-camera still/clip, Unity/import settings when relevant, next action and reviewer. Approval needs reviewer/date/outcome link. Do not invent previews or percentages.
+
+Risxhb and Chzy18 share human acceptance. Use original painterly clockwork silhouettes and brass/ivory/cobalt/violet. Review at gameplay size, with one/four/eight actors where applicable. Keep floor warnings/safe regions visible through scenery, lighting and effects. Validate scale, feet pivot, facing/rig and one import before scaling production. Measure performance on agreed hardware before budgets.
+
+Post reviewable changes in [Human review](Human-Review-Feed), milestones/blockers in [Agent progress](Agent-Progress-Feed). No tool/import format, asset budget, paid production or renderer is approved by this register.
