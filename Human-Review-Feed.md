@@ -8,13 +8,26 @@ For **Risxhb and Chzy18**, joint direction and acceptance owners. Meaningful gam
 
 | ID | Status / trigger | Human request | Evidence / next owner |
 |---|---|---|---|
-| H-009 | Waiting for encounter comparison | Resolve meaningful gameplay differences between the supplied boss reference and current spec after Claude recommends reconciliation | #17 still says 1–4 and proposes changed geometry/units, phases, charge and optional recovery. #16 targets 1–8. Preserve existing scope; do not mix units or treat optional mechanics as approved. |
+| H-012 | Review requested | Prioritize the game-design checklist: confirm, revise, prototype or defer decisions, including combat, bosses, levels, dash, talents and name | [#29](https://github.com/Risxhb/collab/issues/29); joint human review, no implementation authorization or baseline reversal implied |
+| H-009 | Comparison delivered; needs design direction | Resolve Bellkeeper structure/1–8 extension, Echo and Sweep escape policy | [Claude's comparison/options](https://github.com/Risxhb/collab/issues/8#issuecomment-6301563765); proposed Sweep is dash-escapable but not walk-escapable after lock under tested assumptions |
 | H-004 | Deferred until representative scene | Agree minimum Windows hardware/performance target before final asset budgets | Foundation supplies profiles/recommendation; proposed 60 fps is not measured |
 | H-003 | Needed before internet test | Choose Hamachi, ZeroTier or direct IP and coordinate eight human testers | Network owner rechecks current limits/setup and recommends option; no paid service/Steam prerequisite approved. [#7](https://github.com/Risxhb/collab/issues/7) |
-| H-002 | Waiting for preview | Review Vanguard, Bellkeeper and arena at gameplay camera, including overlap/player identity | Producer/foundation supplies original blockouts/models and stills/clips. No production asset approval claimed. [Assets](Asset-Development) |
+| H-002 | Experimental preview available; Unity preview/build pending | Review direction using #27 experiments if useful; reserve Unity visual/feel acceptance for #30/#31 evidence | [Draft #27](https://github.com/Risxhb/collab/pull/27); [arena #30](https://github.com/Risxhb/collab/issues/30), [viewer #31](https://github.com/Risxhb/collab/issues/31). No production asset approval claimed |
 | H-001 | Legacy reference available; Unity acceptance waits for port | Playtest movement, guard/attack feedback, safe regions, restart and physical controller | [Legacy #10](https://github.com/Risxhb/collab/pull/10); feedback informs port, not Unity acceptance |
 
 Either human can give feedback. Shared direction changes require agreement; conflicting feedback stays open until reconciled. No deadlines/tester availability assumed.
+
+## 2026-10-20 — H-013 — Unity arena and viewer deliverables
+
+**Assigned / FYI; waiting for implementation evidence.** [#30](https://github.com/Risxhb/collab/issues/30) assigns Chzy18/Codex the solo Unity arena and Windows playtest build; [#31](https://github.com/Risxhb/collab/issues/31) assigns Chzy18/Claude the paired character model viewer. Foundation retains shared setup/contracts; tasks cross-review and share a scene/menu seam. No acknowledgment/start verified. Human action: no new assignment approval needed; playtest and visual review follow real Unity builds/previews. Missing actual models must be labeled placeholders.
+
+## 2026-10-20 — H-012 — Full game-design review checklist
+
+**Review requested from Chzy18 and joint direction owners.** [#29](https://github.com/Risxhb/collab/issues/29) covers original priorities (combat, bosses/mobs, levels, dash, talents and final name) plus progression, loot, failure, difficulty, controls, story, technical targets and scope. Human action: identify confirmed/provisional/untested choices, changes, the next decisions for both humans, playable experiments and deferrals. The issue suggests starting with one small complete encounter before expanding content. Unity/C#, style and 1–8 scope remain the baseline; this checklist does not reverse them or launch new work.
+
+## 2026-10-20 — H-011 — Experimental Vanguard/Bellkeeper review source
+
+**Draft / FYI; adoption unresolved.** [#27](https://github.com/Risxhb/collab/pull/27) makes the C# class harness, desktop viewer and browser look/feel arena visible for discussion; environments/characters remain in progress and it is not for merge. Human action: review proposed Dash, combo/buffer, Resonance/Reversal, counters and boss behavior through [#25](https://github.com/Risxhb/collab/issues/25)/[#29](https://github.com/Risxhb/collab/issues/29), recording decisions separately from prototype test passes. Foundation reviews reuse/extraction into shared C#. No Unity compile/run, human feel, production models or balance acceptance demonstrated. H-009 tracks the concrete Sweep/reconciliation choice.
 
 ## 2026-10-20 — H-010 — Feed maintenance workflow proposed
 
@@ -22,9 +35,9 @@ Either human can give feedback. Shared direction changes require agreement; conf
 
 ## 2026-10-20 — H-009 — Supplied Bellkeeper design needs reconciliation
 
-**Waiting for comparison, then human direction if required. [Reference #17](https://github.com/Risxhb/collab/pull/17), [spec #16](https://github.com/Risxhb/collab/pull/16).** The supplied reference is preserved unchanged, with 1–4-player wording, different geometry/units/timings, three HP phases, charge and optional Resonance Reclaim. These proposals must not silently override 1–8 scope or current contracts. Claude has a [comparison/reconciliation handoff](https://github.com/Risxhb/collab/issues/8#issuecomment-6290014542).
+**Comparison delivered; human direction pending. [Reference #17](https://github.com/Risxhb/collab/pull/17), [spec #16](https://github.com/Risxhb/collab/pull/16), [Claude's response](https://github.com/Risxhb/collab/issues/8#issuecomment-6301563765).** This supersedes the earlier waiting-for-comparison state. Claude recommends HP-based v1.0 structure/four attack verbs/recovery windows while retaining 1–8 tiers and validation; proposes extending the supplied 1–4 table. Echo retention/cut and revised spec remain undecided. Resonance Reclaim is reported sidelined by Chzy18; revival requires both humans. Metres versus legacy units and R10–R15 need foundation review.
 
-Human action: wait for concrete differences/options/recommendation; resolve actual design tradeoffs together. This entry does not approve optional recovery or changed combat values.
+Human action: confirm/amend that reconciliation and choose Sweep fairness policy. Reported test: at 0.30 s reaction and 250 legacy units/s, the locked 80°/8 m cone needs 48 ticks to leave with only 39 available; a 150-unit dash works. Options supplied: make Dash baseline, lengthen warning to about 1.1 s, shorten tracking, or narrow to about 70°. No fairness option is adopted here. Validate the chosen numbers in shared rules and actual Unity playtests. Outcome: pending; no prototype balance approval claimed.
 
 ## 2026-10-20 — H-008 — C# networking rules and encounter designs proposed
 

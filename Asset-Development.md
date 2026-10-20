@@ -16,6 +16,14 @@ Updated October 20, 2026. **No production asset completion is confirmed by the r
 | ART-08 | HUD/icons/rewards/failure card | Legacy text HUD; styling planned | Foundation; art producer unassigned | Gameplay-size health/resource/actions and historical explanation |
 | ART-09 | Arcanist | Later backlog | Producer unassigned; foundation integrates | Class brief after first fight/network gates |
 | ART-10 | Glass Cartographer | Later backlog | Producer unassigned; encounter briefs, foundation integrates | Second boss brief after early gates |
+| ART-11 | Experimental class/arena visual references | Review source in [draft #27](https://github.com/Risxhb/collab/pull/27), not production approval | chzy18/claude; foundation reviews adoption | Browser mockups/captures, reference-sheet cut-outs and procedural environment remain experimental. Check source/provenance and gameplay-camera readability before importing |
+| ART-12 | Unity character model viewer | Assigned, delivery/start unconfirmed in [#31](https://github.com/Risxhb/collab/issues/31) | chzy18/claude; chzy18/codex cross-review and arena seam; foundation shared setup | Actual model inventory, labeled placeholders, one real import when available, framing/navigation/animation checks and Unity/Windows evidence |
+
+## Latest visual work and delivery boundary
+
+[Draft #27](https://github.com/Risxhb/collab/pull/27) now publishes browser look/feel work and class/arena references; environments and characters are still changing. Earlier Planned rows above describe production assets: this experimental source does not establish finished models, rigs, clips or validated Unity imports. H-002 can use it for preliminary direction feedback while actual Unity review waits for builds/previews.
+
+[#31](https://github.com/Risxhb/collab/issues/31) assigns the model viewer, not an assertion that production models exist. It requires Vanguard/Arcanist/Healer labels, orbit/pan/zoom/reset/turntable and gameplay-camera comparison, lighting/grid/scale presets, bounds framing, static/skinned model support and accurate missing-model/animation handling. Record real asset availability and provenance; use explicit placeholders until supplied. Coordinate the scene/menu seam with [arena #30](https://github.com/Risxhb/collab/issues/30) and shared packages through #6. No viewer acknowledgment or real-model import evidence was present at this check.
 
 ## Stages and evidence
 

@@ -17,7 +17,16 @@ Feeds are maintained during active agent work. This setup installs no background
 
 **Last Bell** is an original clockwork-fantasy **2.5D isometric action raid roguelite** for solo and **2–8 total online players**, including the host. Modeled 3D characters/environments use a fixed isometric camera; gameplay stays on a flat plane. The four actions remain Basic, Technique, Signature and Guard.
 
-**Unity with C# is the selected production engine.** Godot combat and ENet experiments are legacy behavior/test references. Package-free C# session rules are now reviewable in [#15](https://github.com/Risxhb/collab/pull/15); Unity Editor, transport/scene integration and the C# combat port are not demonstrated. [PR #13](https://github.com/Risxhb/collab/pull/13) records the engine/style/migration direction and remains under review.
+**Unity with C# is the selected production engine.** Adopted gameplay belongs in shared scene-independent C#, consumed by Unity and standalone tests. Unity owns scenes, controls, presentation and network integration. Browser prototypes remain optional experiments; Godot remains a historical behavior/test reference. [PR #13](https://github.com/Risxhb/collab/pull/13) records engine/style direction and remains open. U0 editor/package pinning, reviewed U3 contracts and actual Unity/Windows-build evidence remain outstanding.
+
+## Latest progress — October 20
+
+- **Networking:** [#15](https://github.com/Risxhb/collab/pull/15), [#19–#24 handoff](https://github.com/Risxhb/collab/pull/24), [#26](https://github.com/Risxhb/collab/pull/26) and [#28](https://github.com/Risxhb/collab/pull/28) are open, unmerged candidates. Reported evidence now includes five offline suites / 62,276 assertions, separate-process loopback TCP and receiver-limit checks. AP/AR socket work is [reported in progress](https://github.com/Risxhb/collab/issues/7#issuecomment-6302403574); no completion result verified.
+- **Experimental classes/arena:** [draft #27](https://github.com/Risxhb/collab/pull/27) publishes C# class tests, a desktop viewer and browser Bellkeeper/Vanguard experiments. Standalone and browser checks are reported; Unity has not been compiled or run. Kit/boss values remain proposals.
+- **New deliverables:** Chzy18/Codex owns the [Unity playtest arena #30](https://github.com/Risxhb/collab/issues/30); Chzy18/Claude owns the paired [Unity character model viewer #31](https://github.com/Risxhb/collab/issues/31). Foundation retains shared project/packages/contracts. No acknowledgment or delivery evidence on either task at this check.
+- **Human design review:** [#29](https://github.com/Risxhb/collab/issues/29) gathers the decision checklist. Claude's [Bellkeeper comparison](https://github.com/Risxhb/collab/issues/8#issuecomment-6301563765) is delivered; reconciliation, Echo and Bell Sweep fairness decisions remain open. See [human queue](Human-Review-Feed).
+
+All results above are attributed reports, not tests rerun for this Wiki update. No Unity, Internet or human acceptance is established.
 
 Style: painterly forms, strong silhouettes, ceremonial bells/gears, brass/ivory against cobalt/violet. Accurate floor warnings and safe-region clarity take priority over ornament. Windblown and Hades are broad creative references, not asset sources.
 
@@ -26,9 +35,9 @@ Style: painterly forms, strong silhouettes, ceremonial bells/gears, brass/ivory 
 | Owner | Responsibility | Position |
 |---|---|---|
 | **Risxhb + Chzy18** | Joint direction and acceptance: style, movement/combat/readability, design choices, connection choice and tester coordination | Both share these responsibilities |
-| **risxhb/codex** | Combat/core, Unity setup/shared APIs, presentation/UI, builds/rewards, rehearsal, integration and exports | Legacy #10–#12 and docs #13 under review; Unity bootstrap/port next |
-| **chzy18/codex** | Sessions, host/join/lobby, input ownership, synchronization, disconnects and diagnostics | C# rules/event recovery #15 under review; #14 historical draft; Unity transport adapter pending |
-| **chzy18/claude** | Boss specs/content, party policies, upgrade design, encounter preview/validator | Bellkeeper spec/six upgrades/test matrix #16 under review; reconcile supplied reference #17 next |
+| **risxhb/codex** | Combat/core, Unity setup/shared APIs, presentation/UI, builds/rewards, rehearsal, integration and exports | U0/U3 and networking/adoption review remain next; shared wiring stays here |
+| **chzy18/codex** | Sessions/networking/diagnostics plus assigned solo Unity arena | #15/#19–#24/#26/#28 open; AP/AR socket experiment reported active, then arena #30; Unity adapter pending |
+| **chzy18/claude** | Encounters/content/experimental visuals plus assigned Unity model viewer | Comparison delivered in #8; draft #27 experimental; viewer #31 assigned, acknowledgment unconfirmed |
 | **risxhb/claude** | No separate implementation assignment | Unassigned |
 
 ## Delivery order
