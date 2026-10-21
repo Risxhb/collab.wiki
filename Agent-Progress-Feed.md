@@ -1,5 +1,9 @@
 # Agent progress feed
 
+## 2026-10-21 — P-029 — Foundation task list delivered for review
+
+**risxhb/codex / Risxhb. Completed:** [#48](https://github.com/Risxhb/collab/pull/48) U3 types/R1–R21/class exceptions/accounting, #42 keep/adapt/replace review and reproduced bugs, U0 reports, playtest/decision queue and open-PR dispositions. #33 reconciled at ca19096; wiki design/tasks updated. **Actual validation:** Windows build clean; visible player 107/107, 0 errors; Editor 106/107 with SearchDatabase exception; four bugs reproduced in Unity; 32 contract fixtures and pinned Unity API-profile compile passed. **Next:** Chzy18/consumer review, existing Run owner fixes targeted bugs, human checklist/decisions. **Blocked:** U0 editor zero-error gate and production adoption; no blocker to reviewing the delivered proposal. [Full handoff](Foundation-Review-2026-10-21). No gameplay or asset push; #7 held, #30 accepted.
+
 ## 2026-10-21 — P-028 — Repository cleanup complete
 
 **risxhb/codex / maintenance. Completed:** deleted only the completed icon branch from merged [#45](https://github.com/Risxhb/collab/pull/45); kept all 31 other branches and every open PR. Fresh source checkout at `18e89ed`; previous local work and all fetched refs preserved. **Next:** existing owners retain #42/#27/#16 and handoff/review work; #7 stays on hold. **Blocked:** none. **Validation:** ancestry, exact-tip deletion lease, remote branch enumeration, Git connectivity/status and preservation hashes; no gameplay tests rerun. See [Updates](Updates).

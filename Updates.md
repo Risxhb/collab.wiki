@@ -1,5 +1,9 @@
 # Updates
 
+## 2026-10-21 — Foundation review, typed U3 and independent Unity evidence delivered
+
+**risxhb/codex / Risxhb. Completed:** [PR #48](https://github.com/Risxhb/collab/pull/48) delivers #42 component dispositions, R1–R21 decisions, typed U3/checkpoint/class-state proposal, combat accounting, independent U0 reports, playtest/decision queue and PR dispositions. [#33](https://github.com/Risxhb/collab/pull/33) updated at ca19096; wiki design/tasks reconciled. **Validation:** clean Windows build 0 errors/warnings; visible player **107/107, 0 errors**; actual Editor Play Mode **106/107**, final log check fails on Unity SearchDatabase startup exception. U0 is partially validated. A Unity diagnostic probe reproduced four real #42 defects; #42 is changes-requested. Contract helpers: **32 passed**, C# 7.3 and pinned Unity API-profile compilation clean. **Next:** consumer/collaborator review, coordinated Run-owner fixes and human checklist. **Blocked acceptance:** editor engine exception, production-rule defects and pending binding/human decisions. No Run/assets/packages edited; networking held. [Full evidence/limits](Foundation-Review-2026-10-21), P-029; [checklist](Playtest-and-Decisions).
+
 ## 2026-10-21 — Repository cleanup; active branches preserved
 
 **risxhb/codex; authorized repository maintenance. Completed:** inspected open PRs, lane/contract discussions and the current wiki; removed only `art/ability-icons-20261021` at `5d5c071`, completed by merged [PR #45](https://github.com/Risxhb/collab/pull/45). Its history remains in the active run-loop branch and a local recovery bundle. All other 31 branches remain, including draft [#42](https://github.com/Risxhb/collab/pull/42), draft #27, encounter #16, reference/handoff branches and the held networking stack. No open PR merged and no gameplay changed.

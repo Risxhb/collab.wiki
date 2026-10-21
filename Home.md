@@ -1,6 +1,10 @@
 # Last Bell — project hub
 
-**October 21 playtest feedback:** [Seven changes to make](Playtest-Feedback-2026-10-21): dodge damage, Vanguard 4 freeze, skill/cooldown UI, hover tooltips, ability responsiveness, death recap and a detailed damage meter. Recorded as open work; see [tasks](Task-List), P-021 and H-021.
+**Current October 21 foundation handoff:** [Typed U3, #42 review and independent validation](Foundation-Review-2026-10-21) delivered in [#48](https://github.com/Risxhb/collab/pull/48), with design reconciliation in #33. Clean Windows build and visible player 107/107 independently validated. Editor 106/107 fails its zero-error gate on Unity SearchDatabase; U0 is partial. Four #42 defects reproduced and changes requested. U3 is a proposal awaiting consumer review. [Human playtest/decisions](Playtest-and-Decisions), [tasks](Task-List), P-029.
+
+Older dated progress below is historical where superseded by this handoff and current class/health/dodge decisions.
+
+**October 21 playtest feedback:** [Seven changes to make](Playtest-Feedback-2026-10-21): dodge damage, Vanguard 4 freeze, skill/cooldown UI, hover tooltips, ability responsiveness, death recap and a detailed damage meter. PF-01 is settled, PF-02–06 implemented for review, PF-07 first pass; see [tasks](Task-List), P-021 and H-021.
 
 **Latest October 20 reconciliation:** [Daily worklog](Worklog-2026-10-20) covers today’s design, planning, networking history, character handoffs and published Unity arena/Bellkeeper/Vanguard/Chimesinger work through f84c4d5. #27 remains draft; animation fixes and runtime/build acceptance remain open. Arena accepted, Chimesinger kit approved, networking held. This report supersedes older conflicting snapshots below.
 
@@ -13,7 +17,7 @@
 
 **[Human review feed](Human-Review-Feed) · [Agent progress feed](Agent-Progress-Feed) · [Task list](Task-List) · [Asset development](Asset-Development)**
 
-Last checked **October 20, 2026 (America/Chicago)** by `risxhb/codex`. Pages are dated snapshots; linked issues/PRs may contain newer evidence. Repository and Wiki are public; project writing access is held by Risxhb and Chzy18.
+Last checked **October 21, 2026 (America/Chicago)** by `risxhb/codex`. Pages are dated snapshots; linked issues/PRs may contain newer evidence. Repository and Wiki are public; project writing access is held by Risxhb and Chzy18.
 
 ## Two feeds
 
@@ -26,11 +30,11 @@ Feeds are maintained during active agent work. This setup installs no background
 
 ## Current direction
 
-**Last Bell** is a clockwork-fantasy **boss rush** for solo and **2–8 total online players**: three minibosses → future shop intermission → larger boss, in handcrafted arenas. Three fixed starting classes; Basic, secondary, dodge and optional fourth slot. Cursor aim, cooldowns without attack resources, jump/sprint/dodge stamina, collision and hit-stun/knockback; no block/parry/iframes. See [current game design](Game-Design).
+**Last Bell** is a clockwork-fantasy **boss rush** for solo and **2–8 total online players**: three minibosses → future shop intermission → larger boss, in handcrafted arenas. Three classes: Vanguard, Chimesinger and Arcanist with approved #31/#36/#41 kits and separate dash. Cursor aim, movement stamina, collision and hit-stun/knockback; no parry/iframes. Brace partial frontal mitigation, Harmony/Ticks/seals and approved healing/shield are specific exceptions to older blanket restrictions. Health refills per boss; potions carry between minibosses and both refill before the area final. See [current game design](Game-Design).
 
-**Unity with C# is the selected production engine.** Adopted gameplay belongs in shared scene-independent C#, consumed by Unity and standalone tests. Unity owns scenes, controls, presentation and network integration. Browser prototypes remain optional experiments; Godot remains a historical behavior/test reference. [PR #13](https://github.com/Risxhb/collab/pull/13) records engine/style direction and remains open. U0 editor/package pinning, reviewed U3 contracts and actual Unity/Windows-build evidence remain outstanding.
+**Unity with C# is the selected production engine.** Adopted gameplay belongs in shared scene-independent C#, consumed by Unity and standalone tests. Unity owns scenes, controls, presentation and network integration. Browser prototypes remain optional experiments; Godot remains a historical behavior/test reference. [PR #13](https://github.com/Risxhb/collab/pull/13) records engine/style direction and remains open. Editor/packages are pinned; independent Windows build/player validation passed. U0 is partial due the Editor SearchDatabase exception; #48 proposes U3 for consumer review.
 
-## Latest progress — October 20
+## Historical progress snapshot — October 20
 
 - **Networking:** [#15](https://github.com/Risxhb/collab/pull/15), [#19–#24 handoff](https://github.com/Risxhb/collab/pull/24), [#26](https://github.com/Risxhb/collab/pull/26) and [#28](https://github.com/Risxhb/collab/pull/28) are open, unmerged candidates. Reported evidence now includes five offline suites / 62,276 assertions, separate-process loopback TCP and receiver-limit checks. AP/AR is now reported completed in [#32](https://github.com/Risxhb/collab/pull/32) and acknowledged in #30; this documentation update did not rerun it.
 - **Experimental classes/arena:** [draft #27](https://github.com/Risxhb/collab/pull/27) publishes C# class tests, a desktop viewer and browser Bellkeeper/Vanguard experiments. Standalone and browser checks are reported; Unity has not been compiled or run. Kit/boss values remain proposals.

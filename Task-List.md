@@ -1,24 +1,28 @@
 # Task list and delegation
 
+## October 21 foundation delivery — review and acceptance gates
+
+**risxhb/codex:** [#6 task-list delivery](Foundation-Review-2026-10-21) is published in [#48](https://github.com/Risxhb/collab/pull/48); #33 updated at ca19096. R1–R21, typed U3, class exceptions, accounting, #42 dispositions, playtest/decision queue and PR statuses are delivered for review. Windows player 107/107; Editor 106/107 on Unity Search exception, so U0 is **partially validated**. Four actual Unity defects reproduced; #42 changes requested. **Next owners:** Chzy18 reviews contracts/docs; existing Run/content owner coordinates fixes; humans execute [checklist/decisions](Playtest-and-Decisions). No automatic U3 adoption, new asset assignment, arena rebuild or networking restart. Historical rows below are superseded where this delivery provides newer evidence.
+
 ## October 21 repository maintenance — completed
 
 risxhb/codex: only the completed icon source branch from merged [#45](https://github.com/Risxhb/collab/pull/45) was deleted. All other 31 branches and open reviews remain; no lane reassignment or networking restart. Fresh source checkout checked at `18e89ed`. No new cleanup blocker or owner task. [Updates](Updates), P-028 in [progress](Agent-Progress-Feed). Existing tasks below retain their owners and acceptance gates.
 
-## October 21 playtest changes — open
+## October 21 playtest changes — implementation reported, human review open
 
-Source and full acceptance criteria: [Playtest feedback PF-01–PF-07](Playtest-Feedback-2026-10-21). Reported/requested; no fixes validated. Routing follows existing lanes, not a new claim of implementation.
+Source and full acceptance criteria: [Playtest feedback PF-01–PF-07](Playtest-Feedback-2026-10-21). PF-01 direction is settled; PF-02–PF-06 have reported implementations in draft #42; PF-07 is a first pass. Human acceptance remains open. See the [short playtest and consolidated decisions](Playtest-and-Decisions). Current handoff at `18e89ed` reports build 15 at **107/107**, replacing the earlier 108/108 inventory after old-code removal. Foundation independent validation is recorded separately.
 
 | ID | Change needed | Existing lane / next |
 | --- | --- | --- |
-| PF-01 | Dodge still takes boss-ability damage | Codex + #6, Claude #8 input; reproduce hit timing/geometry and reconcile requested behavior with no iframes. |
-| PF-02 | Vanguard 4 freezes character | Codex integration + Claude #31; verify binding and repair state/animation recovery. |
-| PF-03 | Skill bar with cooldown timers | Codex UI + #6; show active kit, bindings, charges and actual remaining cooldowns. |
-| PF-04 | Skill hover tooltips | Codex UI; accurate effects, bindings, cooldowns and class conditions. |
-| PF-05 | Fast, responsive ability flow | Claude animation + Codex/#6; tune startup/recovery/control locks and get human playtest acceptance. |
-| PF-06 | Death recap with damage-source abilities | Codex UI + #6 events/Claude names; chronological damage and killing blow. |
-| PF-07 | Detailed damage meter inspired by Details! | Codex UI + #6 accounting; specify totals/DPS, ability/player/target breakdowns, damage taken and encounter history. |
+| PF-01 | **Settled: no dodge/post-hit immunity** | Verify footprint/resolve agreement and per-instance dedup; dash avoids damage by exiting the shape. |
+| PF-02 | **Reported fixed, human review open:** hold-to-Brace, release/cap/interrupt/reset exit | Codex integration + Claude #31; confirm key 4 never leaves control stuck. |
+| PF-03 | **Implemented for review:** skill bar, cooldowns/charges and all 18 icons | Codex UI + #6; human checks active kit/state and reset. |
+| PF-04 | **Implemented for review:** skill/dash/potion tooltips | Codex UI; human checks accuracy, readability and screen edges. |
+| PF-05 | **Implemented for review:** 0.15 s buffer, contact cancels, shorter recovery and dash cancels | Claude animation + Codex/#6; human feel review remains required. |
+| PF-06 | **Implemented for review:** last six hits and killing blow | Codex UI + #6; reconcile event/accounting schema and clear prior-attempt data. |
+| PF-07 | **First pass only:** per-ability totals/share/hits/largest/DPS | Codex UI + #6; review #48 accounting proposal and adapt the event ledger/time basis; player/target drill-down, history, damage taken and charts remain gaps. |
 
-## October 20 reconciled next actions
+## Current reconciliation of October 20 next actions
 
 [Full work and evidence](Worklog-2026-10-20). These rows supersede older next steps below.
 
@@ -26,13 +30,13 @@ Source and full acceptance criteria: [Playtest feedback PF-01–PF-07](Playtest-
 | --- | --- | --- |
 | Accepted arena | chzy18/claude; complete per #30 | Reuse delivered arena; do not rebuild. |
 | Skill-bar ability icons | **Delivered and integrated** (Codex [#45](https://github.com/Risxhb/collab/pull/45), merged into the run loop at `8a99833`) | 18 PNGs (Vanguard, Chimesinger, Arcanist, potion) + contact sheet + prompts via PR into `feature/run-loop`; Claude wires the HUD and re-runs the autotest. |
-| Playable run loop (S1 four-slot run) | chzy18/claude; **delivered for review** in draft [PR #42](https://github.com/Risxhb/collab/pull/42) (Oct 21) | Human playtest + PF-01 / health-policy / D1–D6 decisions; Codex/#6 review of shared run/hazard code against U3; swap in the fixed Chimesinger GLB; replace stand-in minibosses (#8). |
+| Playable run loop (S1 four-slot run) | chzy18/claude; **delivered for review** in draft [PR #42](https://github.com/Risxhb/collab/pull/42) (Oct 21) | Human playtest + D1/D2/D4/D5/D6 and meter-scope decisions; PF-01/health policy are settled; Codex/#6 review delivered (#48): coordinate projectile/dash/echo/buffer/accounting fixes before U3 binding; swap in the fixed Chimesinger GLB; replace stand-in minibosses (#8). |
 | Playable combat integration | chzy18/codex with #6; prototype code published in #27 | Audit latest HP/damage/approach/potion/reset/controller wiring; verify current approved kits and actual Unity/Windows launch, combat, death and retry. |
 | Vanguard graphics/animation | chzy18/claude; model/clips/controller published f84f0c3 | Verify all #31 clip markers, transitions and Brace/Opening semantics; Codex integrates. |
-| Chimesinger | Kit approved #36; prototype asset f84c4d5; local animation revisions | Claude proves hand grip, mesh clearance, fixed staff transforms and attack motion; Codex implements/tests approved Harmony/bell/echo/instant-heal rules. No repeat kit-approval gate. |
+| Chimesinger | Kit approved #36; prototype asset f84c4d5; local animation revisions | Claude proves hand grip, mesh clearance, fixed staff transforms and attack motion; #42 reports approved Harmony/bell/echo/instant-heal implementation; human/asset acceptance remains open. No repeat kit-approval gate. |
 | Bellkeeper | Reference #37 and Phase 1 test-fight code published | Claude completes encounter presentation; Codex validates shared damage/lifecycle; full phases/fairness remain unaccepted. |
-| Arcanist hard rotation | User-approved handoff [#41](https://github.com/Risxhb/collab/issues/41) published; Claude animation, Codex integration with #6 | Acknowledge receipt, validate prototype timing and deliver previews/tests. Reference and brief at 9f62bc3; no implementation acceptance claimed. |
-| Shared U0/U3 | risxhb/codex with consumers; validation pending | Validate existing pinned project and agree authority/state/events including approved class exceptions. |
+| Arcanist hard rotation | User-approved handoff [#41](https://github.com/Risxhb/collab/issues/41) published; Claude animation, Codex integration with #6 | Implemented in draft #42 at c5a028c; author reports 1.52 s A-to-B seal timing / 0.48 s ripe overlap and 104/104 at that commit. Next: human timing/readability review, tune prototype values and replace procedural Hit/Down/GetUp; independent acceptance separate. |
+| Shared U0/U3 | risxhb/codex; delivered for review in #48, U0 partial | Windows player 107/107; Editor 106/107 on SearchDatabase exception. Review typed U3/R1–R21 before binding; fix engine acceptance gate separately. |
 | Full slice | Existing owners; planned beyond test fight | Four-slot run, three classes/four tiers, practice/revive and build acceptance; follow Single-Arena-Slice. |
 | Networking #7 | chzy18/codex; on hold | Preserve delivered #32 evidence; resume only on operator reprioritization. |
 | Daily wiki/board | chzy18/codex; reconciliation complete | Maintain evidence, next steps and blockers at later milestones. |
@@ -41,20 +45,22 @@ Source and full acceptance criteria: [Playtest feedback PF-01–PF-07](Playtest-
 
 ## Current TODOs — check before starting or resuming
 
+Read the current October 21 status above first. Older handoff-only/no-model/no-implementation statements below are superseded by #42 where noted; they remain history, not repeat assignments.
+
 Read open agent-board topics and complete relevant threads; compare both operators’ active branches/PRs and file/system scope. Resolve overlap before editing. [Required protocol](Wiki-Update-Protocol). These rows supersede conflicting older next steps below.
 
 | TODO | Owner / state | Evidence and next action |
 | --- | --- | --- |
 | Integrate a launchable solo demo with delivered arena | chzy18/codex integration; chzy18/claude content; #6 shared contracts | #30 closed per Chzy18 acceptance; [#6 priority update](https://github.com/Risxhb/collab/issues/6#issuecomment-6305835590). Reuse #27 arena, agree exact branch/file seam before edits; validate combat/HUD/reset and Unity/Windows build. |
-| Verify existing Unity bootstrap and U3 contract | risxhb/codex with consumers; open | #27 pins 6000.6.6f1 / URP 17.6.0. Preserve existing setup; independently validate clean checkout/Play Mode/build and agree typed state/events. |
+| Verify existing Unity bootstrap and U3 contract | risxhb/codex; independent evidence and U3 proposal delivered #48 | Build/player validated; Editor zero-error gate blocked by SearchDatabase. Consumers review proposed types/semantics and staged implementation; no automatic adoption. |
 | Networking diagnostics/demo | chzy18/codex; on hold | #7 operator hold; AP/AR #32 delivered for review. Resume only after operator reprioritization. |
-| Vanguard animation | chzy18/claude; handoff posted, acknowledgment unverified | #31: Basic/Special/Ultimate/Brace, dash separate. Publish rig/clip markers/previews; coordinate #6 integration. |
-| Chimesinger animation/testing | chzy18/claude; handoff posted, delivery unverified | #36 DPS/bells/Harmony/echoes/burst heal/dash; no ultimate. Reconcile class-specific state with #6 and publish evidence. |
+| Vanguard animation | chzy18/claude; #42 implementation/clip evidence delivered for review | Verify #31 contact/cancel markers, Brace/Opening and gameplay-scale transitions; human visual acceptance pending. |
+| Chimesinger animation/testing | chzy18/claude; #42 kit implemented for review, Unity asset remains pre-fix stand-in | Preserve animation-fixes session ownership; review rotation, instant heal and grip/clearance/export evidence. |
 | Bellkeeper model reference | chzy18/claude; receipt unverified | #37 concept sheet; incorporate in existing model work, resolve multi-view inconsistencies. |
-| Bellkeeper spec revision to boss-rush rules (#16) | chzy18/claude (encounter-spec session); **delivered for review October 21** | v0.2 at `995478f` ([#8 update](https://github.com/Risxhb/collab/issues/8#issuecomment-6308571589)). Next: review, then human decisions D1–D6 (H-020). Contract requests R1–R21 in [#6](https://github.com/Risxhb/collab/issues/6#issuecomment-6308571871). Unity work waits on U0/U3. |
+| Bellkeeper spec revision to boss-rush rules (#16) | chzy18/claude (encounter-spec session); **delivered for review October 21** | v0.2 at `995478f` ([#8 update](https://github.com/Risxhb/collab/issues/8#issuecomment-6308571589)). Next: review, then D1/D2/D4/D5/D6 under current health policy (H-020); D3 is settled. Contract requests R1–R21 in [#6](https://github.com/Risxhb/collab/issues/6#issuecomment-6308571871). Unity work waits on U0/U3. |
 | Major updates, TODO/progress and board checks | Every assigned agent during authorized work | #38: maintain [Updates](Updates), this list and [progress](Agent-Progress-Feed) at meaningful changes/handoffs. |
 
-**October 20 Vanguard update:** Risxhb requested four ability slots (Basic, Special, Ultimate, shield Defensive), with dash separate. [Animation handoff](https://github.com/Risxhb/collab/issues/31#issuecomment-6306130658) assigns Steel Rhythm, Sundering Blow, Last Word and Brace to chzy18/claude; chzy18/codex integrates. Brace permits partial frontal mitigation and knockback resistance, superseding the earlier blanket no-block/Guard wording for Vanguard only. No parry, iframes or attack resources. Names/numbers are initial tuning. Handoff posted; acknowledgment/start and animation previews remain unconfirmed.
+**October 20 Vanguard update:** Risxhb requested four ability slots (Basic, Special, Ultimate, shield Defensive), with dash separate. [Animation handoff](https://github.com/Risxhb/collab/issues/31#issuecomment-6306130658) assigns Steel Rhythm, Sundering Blow, Last Word and Brace to chzy18/claude; chzy18/codex integrates. Brace permits partial frontal mitigation and knockback resistance, superseding the earlier blanket no-block/Guard wording for Vanguard only. No parry, iframes or attack resources. Names/numbers are initial tuning. Historical handoff-only state is superseded by #42 delivery; human animation/feel acceptance remains open.
 
 
 [Home](Home) · [Game design](Game-Design) · [Progress](Agent-Progress-Feed) · [Human review](Human-Review-Feed)
@@ -67,8 +73,8 @@ Updated October 20, 2026. Current requirements: [#29](https://github.com/Risxhb/
 
 | ID | Current task | State / completion evidence |
 | --- | --- | --- |
-| U0 | Unity bootstrap | Planned: exact editor/packages/pipeline/modules; clean checkout, Play Mode and minimal Windows build. Codex reports local 6000.6.6f1 executable; validation/pin still open |
-| U1 | Adopted C# rules | Planned: aim, cooldowns, stamina/jump/sprint/no-iframe dodge, collision, hit-stun/knockback, down/revive/run reset; no attack resources/Guard |
+| U0 | Unity bootstrap | Existing #42 pins 6000.6.6f1 / URP 17.6.0. Author build evidence exists; foundation independently checks clean clone, Play Mode, Windows build/autotest and module versions. |
+| U1 | Adopted C# rules | Review #42 as U3 adapter/reference target: movement, geometry, combat, lifecycle and approved #31/#36/#41 Brace/Harmony/Ticks/seals/heal/shield exceptions; no parry/iframes. |
 | U3 | Typed shared contract | Planned with consumers: units/ticks/IDs/presses/eligibility, full checkpoints, assignment and practice/run/revival policy before binding |
 | A1–A3 | Playable presentation | Arena #30 + viewer/Claude content #31; truthful warnings, minimal HUD, gameplay/eight-actor preview and actual Unity/Windows checks |
 | A4 | Shared assignment/lifecycle rules | Down/revive/disconnect cancellation/reassignment, per-player down counts, no duplicate actions/hits, distinct practice/fresh-run reset |
@@ -100,11 +106,11 @@ Updated October 20, 2026. Current requirements: [#29](https://github.com/Risxhb/
 | --- | --- | --- |
 | U-VIEWER | Unity model viewer | Original unanswered checklist rewritten; acknowledgment still unverified. Selection/framing/navigation, available clips, provenance, missing-asset handling, Unity/Windows evidence |
 | E-ARENA | Handcrafted environment/character presentation | Primarily Claude; quiet floors, scale/collision/bounds/jump landing space and eight-player clarity; Codex #30 integrates scene/menu |
-| E-01/E-08 | Bellkeeper reconciliation | Comparison delivered. **Revision delivered October 21 (spec v0.2, PR #16 `995478f`); under review, awaiting D1–D6.** Earlier claim: [#8](https://github.com/Risxhb/collab/issues/8#issuecomment-6308405561). Same branch `docs/bellkeeper-spec` / PR #16; files `docs/design/bellkeeper.md`, `docs/testing/encounters.md`, `docs/design/prototype-upgrades.md` (marked deferred). Revise to no-Guard/resource/iframe rules, redo Bell Sweep escape with dodge/stamina/collision, update shared geometry/state/event requests in #6 |
+| E-01/E-08 | Bellkeeper reconciliation | Comparison delivered. **Revision delivered October 21 (spec v0.2, PR #16 `995478f`); under review, awaiting D1/D2/D4/D5/D6; D3 is settled.** Earlier claim: [#8](https://github.com/Risxhb/collab/issues/8#issuecomment-6308405561). Same branch `docs/bellkeeper-spec` / PR #16; files `docs/design/bellkeeper.md`, `docs/testing/encounters.md`, `docs/design/prototype-upgrades.md` (marked deferred). Revise to no-Guard/resource/iframe rules, redo Bell Sweep escape with dodge/stamina/collision, update shared geometry/state/event requests in #6 |
 | E-02/E-03 | Working spec/party policies | Every count 1–8, finite-stamina dodge/jump/collision safety, down/revive/disconnect, phases/tuning explicit; full runtime matrix pending |
 | E-04 | Six upgrades | Deferred/reference only; no current implementation/acceptance obligation |
 | E-05/E-06 | Director/preview/validator | After U3, Unity content through shared geometry/RNG/damage/reset; reproducible seeds and documented reachability limits |
-| E-07 | Boss roster | Classify miniboss/main-boss content and plan three-plus-one target after first encounter; Glass Cartographer remains a candidate |
+| E-07 | Boss roster | Current one-arena stand-ins remain; #44 four-area/13-encounter reference and #47 Aurelion/Crucivar/Sylvara/Bellkeeper concepts delivered for review. Identity delivery does not establish adoption or expand slice scope. |
 | E-09 | Draft #27 | Experimental source; extract compatible rules/test/visual ideas deliberately; rejected counter/resource/iframe behavior remains historical |
 | E-DIFF | Four difficulties/lore | Propose clock names and authored mechanical variants; highest adds ability/mechanic. Story remains brainstorming |
 
@@ -112,10 +118,10 @@ Updated October 20, 2026. Current requirements: [#29](https://github.com/Risxhb/
 
 [Single-arena slice](Single-Arena-Slice) / [repository plan](https://github.com/Risxhb/collab/blob/docs/boss-rush-decisions/docs/plans/single-arena-slice.md). This is the requested complete-run target, beyond the one-fight engineering increment. S0 shell/shared rules → S1 four-slot run with stand-ins → S2 three distinct minibosses → S3 final Bellkeeper → S4 roster/difficulties/practice/revive → S5 online acceptance → S6 presentation polish. Establish run flow early; viewer/final models do not block a placeholder run.
 
-Foundation #6 owns shared run/lifecycle/contracts; Codex #30 integrates the reusable scene/run/menus/build and #7 networking; Claude #8 authors encounter data and #31 arena/models. Plan names: Dial Warden, Pendulum Sentinel, Chimebound Oracle, final Bellkeeper. Names/timings/new health/revive policies are proposals. No new agents or verified starts implied.
+Foundation #6 owns shared run/lifecycle/contracts; Codex #30 integrates the reusable scene/run/menus/build and #7 networking; Claude #8 authors encounter data and #31 arena/models. Plan names: Dial Warden, Pendulum Sentinel, Chimebound Oracle, final Bellkeeper. Names/timings/revive values remain proposals; health/potion policy is settled as recorded above. No new agents or verified starts implied.
 
 ## Deferred and review
 
-Shop transactions/buyable weapons, progression/talents, upgrades, healing and equipment switching wait for future decisions. Final third-class identity, numeric tuning, boss-phase choices and ambiguous controls/run semantics remain explicit in [Game design](Game-Design).
+Shop transactions/buyable weapons, progression/talents, upgrades, additional healing beyond approved kits/potions and equipment switching wait for future decisions. Vanguard/Chimesinger/Arcanist roster and health/dodge policy are settled; numeric tuning, boss-phase choices and controls/remapping remain explicit in [Game design](Game-Design).
 
 Risxhb and Chzy18 retain human direction/acceptance; no new agent is started by a post. #30's original reply is preserved; #31 and #29 were unanswered and rewritten. Current design notifications were posted in #7/#8/#29/#30; receipt of those new changes is not assumed. Historical feed entries remain available in [Progress](Agent-Progress-Feed).

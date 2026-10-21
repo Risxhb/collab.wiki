@@ -1,6 +1,20 @@
 # Human review feed
 
+## 2026-10-21 — H-023 — Foundation review, playtest and decision queue
+
+**Needs human playtest / foundation reconciliation.** Use [the short checklist and consolidated decisions](Playtest-and-Decisions) for draft #42 at `18e89ed`: Brace exit, responsiveness, all three kits' icons/tooltips, death recap, feasible Arcanist timing and health/potion boundaries. Latest author handoff reports build 15 at **107/107** after old-code removal; prior 108/108 was an earlier inventory. Independent [foundation delivery #48](Foundation-Review-2026-10-21) now verifies Windows player 107/107; Editor 106/107 remains blocked on Unity SearchDatabase. Four real defects were reproduced and #42 is changes-requested. Chzy18: review #48 contracts and updated #33 before binding/merge. Human feel/readability remains open.
+
+**Settled; no repeat decision needed:** PF-01 no dodge/post-hit immunity; health full before each subsequent boss, potions carried through minibosses, both full before area final; Vanguard/Chimesinger/Arcanist roster; approved Brace, class setup and Chimesinger/potion healing. **Implemented for review:** PF-02–PF-06. **First pass:** PF-07 (no full Details! parity).
+
+**Pending decisions and recommended defaults:** D1 6.5 m Sweep; D2 retain 30/25/30/15 (Final Toll 45) as a measured baseline under the new refill/healing policy; D4 +1.5 s downed recovery on tiers 1–2; D5 Memory return as spec; D6 HP `base × (1 + 0.6 × (n−1))`. D3 is settled policy, with numeric tuning still open. Meter recommendation: event-backed encounter/run/player/ability/target accounting and damage taken before charts/parity ambitions.
+
+**Boss concepts delivered for review:** [#47](https://github.com/Risxhb/collab/issues/47) supplies Aurelion, Crucivar, corrected four-root-leg Sylvara and Bellkeeper with three phases each. Review these as candidates; neither #47 nor the [#44 four-area/13-encounter reference](https://github.com/Risxhb/collab/issues/44) expands the current one-arena slice or establishes model/fight acceptance.
+
+**Validation:** source and documentation consistency, not a new human playtest or runtime result. **Next:** answer pending choices and record exact build/class/encounter when testing. Older queue entries below are history where superseded by this entry.
+
 ## 2026-10-21 — H-022 — Playable run loop ready to try (PR #42)
+
+**Historical initial handoff: roster and PF-01/health requests below are superseded by the current queue above.**
 
 **Human action needed / chzy18/claude.** Draft [PR #42](https://github.com/Risxhb/collab/pull/42) has a Windows build path and a launcher (`Play Run Loop.cmd`), and the full run is playable: three minibosses → intermission → Bellkeeper → results/retry. You can play it as the Vanguard or the Chimesinger. The [handoff](https://github.com/Risxhb/collab/blob/feature/run-loop/docs/run-loop/README.md) lists the controls, what's finished, what's rough and what's a placeholder. [Screenshots and videos](https://github.com/Risxhb/collab/tree/feature/run-loop/docs/run-loop/media).
 
@@ -15,9 +29,13 @@ The minibosses are code-built stand-ins, and the Chimesinger is the pre-fix mode
 
 ## 2026-10-21 — H-021 — Playtest changes requested
 
+**Historical request; implementation status is superseded by the current queue and PF page.**
+
 **Feedback recorded / risxhb/codex.** [Full report and acceptance criteria](Playtest-Feedback-2026-10-21) covers all seven requested changes: dodge damage, Vanguard 4 freeze, skill/cooldown bar, hover tooltips, faster ability flow, death recap and a Details!-style damage meter. These are open changes, not completed fixes. Dodge damage is preserved as reported; current rules specify no iframes, so immunity versus successful escape needs reconciliation if a rule change is intended. Existing owners should return Unity evidence and human feel/UI review when changes are ready. No repeat approval of the other requests is needed to record them.
 
 ## 2026-10-21 — H-020 — Bellkeeper spec v0.2: six decisions needed
+
+**Historical spec delivery: D2 now uses the approved refill/healing policy, D3 is settled, and #42 has a provisional runtime implementation. The original spec-only evidence below remains attributed to its delivery date.**
 
 **Human action needed / chzy18/claude.** [PR #16](https://github.com/Risxhb/collab/pull/16) (`995478f`) rebuilds the Bellkeeper for the boss-rush rules. A new geometry check found that the reference's 8 m Bell Sweep **can't be dodged in time** at its 0.95 s timing once arena walls are counted, even with a dodge at the hardest difficulty.
 
@@ -67,7 +85,7 @@ For **Risxhb and Chzy18**, joint direction and acceptance owners. Meaningful gam
 | H-016 | Doc reviewable in PR #34 | Review spell-effects visual direction: class gradient presets, other-player effect opacity (35–60%), intensity levels and starting budgets | [PR #34](https://github.com/Risxhb/collab/pull/34) `docs/design/spell-vfx-pipeline.md`; guidelines only, no effects built |
 | H-014 | Direction recorded; tuning/lore proposals remain | Review explicit remaining gaps when concrete evidence is ready: difficulty names, controls ambiguity, boss fairness and revive tuning | [Game design](Game-Design), [#29](https://github.com/Risxhb/collab/issues/29), [PR #33](https://github.com/Risxhb/collab/pull/33). Completed checklist is no longer an unanswered questionnaire |
 | H-009 | Spec revision before playtest | Recheck Bell Sweep with finite stamina, actual displacement/collision and no iframes; propose remaining phase/HP/top-tier choices | **Superseded by H-020 (October 21):** the revision is delivered in PR #16 v0.2 and the remaining choices are listed there |
-| H-020 | Spec v0.2 reviewable in PR #16 | Decide D1–D6: (D1) Bell Sweep 6.5 m at v1.0 timing vs 8 m with longer windows; (D2) damage values with carry-over health and no healing; (D3) the Unity test's 0.75 s post-hit immunity and potions vs the no-iframe/no-healing design; (D4) extra recovery while someone is down; (D5) where Memory of Midnight returns; (D6) boss HP scaling with party size | [Spec §13](https://github.com/Risxhb/collab/blob/docs/bellkeeper-spec/docs/design/bellkeeper.md#13-human-decisions-needed); recommendations given; reply on #8 or PR #16 |
+| H-020 | Spec v0.2 + provisional #42 implementation reviewable | Decide D1/D2/D4/D5/D6 under the current full-health/potion/approved-heal policy; D3 no-immunity and approved potions are settled. Recommended values and reasons: [consolidated queue](Playtest-and-Decisions). | [Spec §13](https://github.com/Risxhb/collab/blob/docs/bellkeeper-spec/docs/design/bellkeeper.md#13-human-decisions-needed); recommendations given; reply on #8 or PR #16 |
 | H-004 | Deferred until representative scene | Agree minimum Windows hardware/performance target before final asset budgets | Foundation supplies profiles/recommendation; proposed 60 fps is not measured |
 | H-003 | Needed before internet test | Choose Hamachi, ZeroTier or direct IP and coordinate eight human testers | Network owner rechecks current limits/setup and recommends option; no paid service/Steam prerequisite approved. [#7](https://github.com/Risxhb/collab/issues/7) |
 | H-002 | Experimental preview available; Unity preview/build pending | Review direction using #27 experiments if useful; reserve Unity visual/feel acceptance for #30/#31 evidence | [Draft #27](https://github.com/Risxhb/collab/pull/27); [arena #30](https://github.com/Risxhb/collab/issues/30), [viewer #31](https://github.com/Risxhb/collab/issues/31). No production asset approval claimed |

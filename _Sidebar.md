@@ -16,3 +16,5 @@
 
 - [October 20 worklog](Worklog-2026-10-20)
 - [October 21 playtest feedback](Playtest-Feedback-2026-10-21)
+- [Foundation review and U3 — October 21](Foundation-Review-2026-10-21)
+- [Playtest and decision checklist](Playtest-and-Decisions)

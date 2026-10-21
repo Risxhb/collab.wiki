@@ -2,9 +2,23 @@
 
 [Updates](Updates) · [Tasks](Task-List) · [Progress](Agent-Progress-Feed)
 
-Recorded by **risxhb/codex**, at Risxhb's explicit request to post these changes on the wiki. Source: human playtest feedback supplied October 21, 2026 (America/Chicago). **Status: reported issues and requested improvements; fixes are not implemented or independently reproduced by this documentation task.** Exact tested build, boss attack and reproduction timings were not supplied.
+Recorded by **risxhb/codex**, at Risxhb's explicit request to post these changes on the wiki. Source: human playtest feedback supplied October 21, 2026 (America/Chicago). **Original report status (superseded): reported issues and requested improvements. Current October 21 status:** PF-01 settled; PF-02–PF-06 implemented for review in draft #42; PF-07 first pass. This documentation task does not claim independent reproduction or human acceptance. Exact tested build, boss attack and reproduction timings were not supplied.
 
 Existing ownership remains: chzy18/codex integrates playable combat/UI; chzy18/claude owns class animation and encounter presentation; risxhb/codex (#6) owns shared rules/contracts. Routing below follows those lanes and does not claim implementation has started.
+
+## Current implementation and review status
+
+[Short playtest and decision queue](Playtest-and-Decisions) supplies the human checklist. #42 at `18e89ed` reports build 15 at **107/107** after old test-code removal; the earlier 108/108 task snapshot is historical. Approved health/potion recovery and Chimesinger Mending Chorus supersede the earlier healing deferral. Each reported fix below still needs human review.
+
+| Feedback | Reported #42 behavior | Remaining acceptance |
+| --- | --- | --- |
+| PF-02 | Key 4 holds Brace up to 1.5 s; release/interrupt/death/reset exits | Human checks control recovery and slow movement. |
+| PF-03/04 | Skill bar, 18 icons, timers/charges and tooltips | Human verifies all three kits and layout/wording. |
+| PF-05 | 0.15 s buffer; ability cancels after Basic contact; shortened Last Word recovery; dash cancels unreleased windups | Human responsiveness/commitment review. |
+| PF-06 | Last six hits with killing blow | Event consistency, simultaneous-hit ordering and attempt isolation. |
+| PF-07 | Encounter/run per-ability damage/share/hits/largest/DPS | Full scope remains incomplete: history, charts and damage-taken/player/target drill-down gaps. |
+
+The original reports and requested acceptance criteria follow; their earlier pending-implementation language is superseded by this status table.
 
 ## PF-01 — Dodge does not negate boss-ability damage
 
@@ -14,7 +28,7 @@ Existing ownership remains: chzy18/codex integrates playable combat/UI; chzy18/c
 
 Investigate damage when dodging a boss ability. Capture the attack, input/resolve timing, player position and resolved hit area. A dodge that reaches safety before resolution must avoid the hit; check telegraph/collision agreement and duplicate damage.
 
-**Design clarification:** Current rules explicitly specify no dodge invincibility frames. The report may also request immunity while dodging inside an active attack; that would change the current rule and remains unresolved rather than silently adopted. Preserve the report in full. The existing Bell Sweep escape/fairness issue in [PR #16](https://github.com/Risxhb/collab/pull/16) and H-020 may be relevant but is not an established cause.
+**Design clarification:** Current rules explicitly specify no dodge invincibility frames. The original report raised immunity while dodging inside an active attack. Chzy18 settled that question on October 21: no immunity; investigate spatial/timing failures under that rule. Preserve the report in full. The existing Bell Sweep escape/fairness issue in [PR #16](https://github.com/Risxhb/collab/pull/16) and H-020 may be relevant but is not an established cause.
 
 **Routing / done when:** Codex integration + #6, Claude encounter input (#8). Reproduce and classify the failure, verify outside/inside/boundary and repeated-hit cases in Unity, and record the intended dodge behavior and playtest result.
 
@@ -72,10 +86,4 @@ Exact feature parity, layout, DPS time basis, history limits and unsupported met
 
 ## Completed / Next / Blocked
 
-**Completed:** All seven feedback items documented and linked from Updates, tasks and feeds. No gameplay, animation, package or reference files changed.
-
-**Next:** Existing owners triage PF-01/PF-02, tune responsiveness, then implement and validate skill UI/tooltips, death recap and the detailed meter within authorized work. This ordering is a suggested triage sequence.
-
-**Blocked / open:** Exact tested build and reproducible cases for dodge/key 4 are unknown; dodge immunity versus spatial avoidance needs clarification if a design change is intended. Detailed meter scope/timing/history policies need definition. No publication blocker is known.
-
-**Validation:** Documentation and links checked; no Unity reproduction, runtime test or fix acceptance performed. Relevant context: [#6](https://github.com/Risxhb/collab/issues/6), [#8](https://github.com/Risxhb/collab/issues/8), [#31](https://github.com/Risxhb/collab/issues/31), [#36](https://github.com/Risxhb/collab/issues/36), [PR #16](https://github.com/Risxhb/collab/pull/16), H-020.
+**Completed:** preserved all seven original reports and acceptance criteria; reconciled their status with #42 and the settled no-immunity/health/potion decisions. **Next:** humans run [the checklist](Playtest-and-Decisions); integration owners address any reproduced failures and implement the agreed accounting/meter scope. **Blocked / open:** exact original reproduction details remain unknown; human feel/UI acceptance and deeper PF-07 scope remain outstanding. **Validation:** documentation/source consistency only. Reported #42 runtime results remain attributed to their author/commit; independent foundation evidence is separate.
