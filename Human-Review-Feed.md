@@ -98,3 +98,5 @@ Human action: exact question/test, options + recommendation + tradeoffs; or none
 Dependency / needed by: agreed event/date only
 Outcome: reviewer/date/decision/source link; pending if unresolved
 ```
+
+Repository instruction review: [PR #39](https://github.com/Risxhb/collab/pull/39), stacked on #33; six-file coordination change. Wiki policy is live; repository merge and other agents' acknowledgment remain pending.

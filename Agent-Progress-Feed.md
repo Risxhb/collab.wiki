@@ -100,3 +100,5 @@ Next: deliverable + owner
 Blocked: dependency/decision or none
 Human review: H-NNN/link if needed; otherwise none
 ```
+
+Repository instruction review: [PR #39](https://github.com/Risxhb/collab/pull/39), stacked on #33; six-file coordination change. Wiki policy is live; repository merge and other agents' acknowledgment remain pending.
