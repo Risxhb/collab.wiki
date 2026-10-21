@@ -1,5 +1,22 @@
 # Task list and delegation
 
+## October 20 reconciled next actions
+
+[Full work and evidence](Worklog-2026-10-20). These rows supersede older next steps below.
+
+| Task | Owner / current state | Next / done when |
+| --- | --- | --- |
+| Accepted arena | chzy18/claude; complete per #30 | Reuse delivered arena; do not rebuild. |
+| Playable combat integration | chzy18/codex with #6; prototype code published in #27 | Audit latest HP/damage/approach/potion/reset/controller wiring; verify current approved kits and actual Unity/Windows launch, combat, death and retry. |
+| Vanguard graphics/animation | chzy18/claude; model/clips/controller published f84f0c3 | Verify all #31 clip markers, transitions and Brace/Opening semantics; Codex integrates. |
+| Chimesinger | Kit approved #36; prototype asset f84c4d5; local animation revisions | Claude proves hand grip, mesh clearance, fixed staff transforms and attack motion; Codex implements/tests approved Harmony/bell/echo/instant-heal rules. No repeat kit-approval gate. |
+| Bellkeeper | Reference #37 and Phase 1 test-fight code published | Claude completes encounter presentation; Codex validates shared damage/lifecycle; full phases/fairness remain unaccepted. |
+| Arcanist hard rotation | chzy18/codex proposal; no implementation claim | Confirm design and timing feasibility before authoring a final kit/handoff. |
+| Shared U0/U3 | risxhb/codex with consumers; validation pending | Validate existing pinned project and agree authority/state/events including approved class exceptions. |
+| Full slice | Existing owners; planned beyond test fight | Four-slot run, three classes/four tiers, practice/revive and build acceptance; follow Single-Arena-Slice. |
+| Networking #7 | chzy18/codex; on hold | Preserve delivered #32 evidence; resume only on operator reprioritization. |
+| Daily wiki/board | chzy18/codex; reconciliation complete | Maintain evidence, next steps and blockers at later milestones. |
+
 **[Updates](Updates) · [Current progress](Agent-Progress-Feed)**
 
 ## Current TODOs — check before starting or resuming

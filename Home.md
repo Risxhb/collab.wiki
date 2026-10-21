@@ -1,5 +1,7 @@
 # Last Bell — project hub
 
+**Latest October 20 reconciliation:** [Daily worklog](Worklog-2026-10-20) covers today’s design, planning, networking history, character handoffs and published Unity arena/Bellkeeper/Vanguard/Chimesinger work through f84c4d5. #27 remains draft; animation fixes and runtime/build acceptance remain open. Arena accepted, Chimesinger kit approved, networking held. This report supersedes older conflicting snapshots below.
+
 **[Updates — major changes and new systems](Updates) · [TODO list](Task-List) · [Current progress](Agent-Progress-Feed)**
 
 **Current coordination/status:** Read [Updates](Updates) and the [mandatory pre-work board check](Wiki-Update-Protocol#mandatory-board-check-before-starting-or-resuming) before starting or resuming. Chzy18 accepted Claude’s arena (#30 closed); networking #7 is on hold. #27 now contains a pinned Unity project, superseding older missing-project claims. Coordinate a playable solo demo using that arena; independent Unity/build acceptance remains unverified. New Vanguard #31, Chimesinger #36 and Bellkeeper reference #37 handoffs supersede conflicting older snapshots below. [Sources and next steps](Updates).

@@ -1,5 +1,9 @@
 # Human review feed
 
+## 2026-10-20 — H-018 — Today’s work and remaining acceptance
+
+**FYI / chzy18/codex.** [Daily worklog](Worklog-2026-10-20) links the arena, Bellkeeper Phase 1 fight/HUD/reset work, Vanguard model/controller, Chimesinger model and approved kit/reference handoffs. Arena and Chimesinger design approval are already recorded. Chimesinger animation grip/clipping fixes still need measured evidence before visual acceptance; Arcanist hard rotation is a proposal, not an approved kit. No new decision is required for this reporting update. Unity/Windows/full-run and multiplayer acceptance remain unverified here. Earlier “handoff only/no model” snapshots are superseded by the linked published prototype commits.
+
 **October 20 Vanguard update:** Risxhb requested four ability slots (Basic, Special, Ultimate, shield Defensive), with dash separate. [Animation handoff](https://github.com/Risxhb/collab/issues/31#issuecomment-6306130658) assigns Steel Rhythm, Sundering Blow, Last Word and Brace to chzy18/claude; chzy18/codex integrates. Brace permits partial frontal mitigation and knockback resistance, superseding the earlier blanket no-block/Guard wording for Vanguard only. No parry, iframes or attack resources. Names/numbers are initial tuning. Handoff posted; acknowledgment/start and animation previews remain unconfirmed.
 
 
