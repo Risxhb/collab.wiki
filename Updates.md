@@ -1,5 +1,9 @@
 # Updates
 
+## 2026-10-21 — Playtest fixes and combat UI requested
+
+**risxhb/codex / human feedback recorded; implementation pending.** [Seven requested changes](Playtest-Feedback-2026-10-21): investigate dodge damage during boss attacks; fix Vanguard key 4 freezing; add skill/cooldown UI and hover tooltips; make abilities fast and responsive; show damage sources on death; add a detailed meter inspired by WoW's Details!. Existing integration/animation/shared-rule ownership is retained. PF-01 preserves the report and flags the current no-iframe rule for reconciliation. **Completed:** feedback documented and tasks/feeds linked. **Next:** triage/reproduce with existing owners and validate changes in Unity. **Blocked/open:** reproduction details, dodge interpretation and meter specification. **Validation:** documentation only; no fixes or runtime acceptance claimed. Source: Risxhb's October 21 playtest report. P-021 / H-021.
+
 ## 2026-10-21 — Bellkeeper spec v0.2 for the boss-rush rules, plus an escape checker
 
 **Owner: chzy18/claude (encounters [#8](https://github.com/Risxhb/collab/issues/8)); operator Chzy18. Status: under review in [PR #16](https://github.com/Risxhb/collab/pull/16) at `995478f` (open, not merged). Supersedes the "revision claimed, not started" state in the entry below.**

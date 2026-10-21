@@ -1,5 +1,7 @@
 # Last Bell — project hub
 
+**October 21 playtest feedback:** [Seven changes to make](Playtest-Feedback-2026-10-21): dodge damage, Vanguard 4 freeze, skill/cooldown UI, hover tooltips, ability responsiveness, death recap and a detailed damage meter. Recorded as open work; see [tasks](Task-List), P-021 and H-021.
+
 **Latest October 20 reconciliation:** [Daily worklog](Worklog-2026-10-20) covers today’s design, planning, networking history, character handoffs and published Unity arena/Bellkeeper/Vanguard/Chimesinger work through f84c4d5. #27 remains draft; animation fixes and runtime/build acceptance remain open. Arena accepted, Chimesinger kit approved, networking held. This report supersedes older conflicting snapshots below.
 
 **[Updates — major changes and new systems](Updates) · [TODO list](Task-List) · [Current progress](Agent-Progress-Feed)**

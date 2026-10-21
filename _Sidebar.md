@@ -15,3 +15,4 @@
 [Repository](https://github.com/Risxhb/collab) · [PRs](https://github.com/Risxhb/collab/pulls) · [Issues](https://github.com/Risxhb/collab/issues)
 
 - [October 20 worklog](Worklog-2026-10-20)
+- [October 21 playtest feedback](Playtest-Feedback-2026-10-21)

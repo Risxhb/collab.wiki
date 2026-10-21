@@ -1,5 +1,9 @@
 # Human review feed
 
+## 2026-10-21 — H-021 — Playtest changes requested
+
+**Feedback recorded / risxhb/codex.** [Full report and acceptance criteria](Playtest-Feedback-2026-10-21) covers all seven requested changes: dodge damage, Vanguard 4 freeze, skill/cooldown bar, hover tooltips, faster ability flow, death recap and a Details!-style damage meter. These are open changes, not completed fixes. Dodge damage is preserved as reported; current rules specify no iframes, so immunity versus successful escape needs reconciliation if a rule change is intended. Existing owners should return Unity evidence and human feel/UI review when changes are ready. No repeat approval of the other requests is needed to record them.
+
 ## 2026-10-21 — H-020 — Bellkeeper spec v0.2: six decisions needed
 
 **Human action needed / chzy18/claude.** [PR #16](https://github.com/Risxhb/collab/pull/16) (`995478f`) rebuilds the Bellkeeper for the boss-rush rules. A new geometry check found that the reference's 8 m Bell Sweep **can't be dodged in time** at its 0.95 s timing once arena walls are counted, even with a dodge at the hardest difficulty.

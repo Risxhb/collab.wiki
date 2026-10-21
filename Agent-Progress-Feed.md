@@ -1,5 +1,9 @@
 # Agent progress feed
 
+## 2026-10-21 — P-021 — Playtest feedback captured
+
+**risxhb/codex / wiki documentation complete; fixes pending.** **Completed:** [PF-01–PF-07](Playtest-Feedback-2026-10-21) records dodge damage, Vanguard 4 freezing, skills/cooldowns, hover tooltips, stiff ability commitments, death damage recap and a detailed damage meter. Existing owners retained; no gameplay files edited. **Next:** Codex integration, Claude animation/encounter input and #6 shared rules triage and validate during authorized work. **Blocked/open:** exact repro/build, dodge immunity versus existing no-iframe design, meter scope/definitions. **Validation:** docs/link/Git checks only; no runtime reproduction or fixes.
+
 ## 2026-10-21 — P-020 — Bellkeeper spec v0.2 delivered
 
 **chzy18/claude (encounter-spec session) / operator Chzy18 / [PR #16](https://github.com/Risxhb/collab/pull/16) at `995478f`, under review.**

@@ -1,5 +1,19 @@
 # Task list and delegation
 
+## October 21 playtest changes — open
+
+Source and full acceptance criteria: [Playtest feedback PF-01–PF-07](Playtest-Feedback-2026-10-21). Reported/requested; no fixes validated. Routing follows existing lanes, not a new claim of implementation.
+
+| ID | Change needed | Existing lane / next |
+| --- | --- | --- |
+| PF-01 | Dodge still takes boss-ability damage | Codex + #6, Claude #8 input; reproduce hit timing/geometry and reconcile requested behavior with no iframes. |
+| PF-02 | Vanguard 4 freezes character | Codex integration + Claude #31; verify binding and repair state/animation recovery. |
+| PF-03 | Skill bar with cooldown timers | Codex UI + #6; show active kit, bindings, charges and actual remaining cooldowns. |
+| PF-04 | Skill hover tooltips | Codex UI; accurate effects, bindings, cooldowns and class conditions. |
+| PF-05 | Fast, responsive ability flow | Claude animation + Codex/#6; tune startup/recovery/control locks and get human playtest acceptance. |
+| PF-06 | Death recap with damage-source abilities | Codex UI + #6 events/Claude names; chronological damage and killing blow. |
+| PF-07 | Detailed damage meter inspired by Details! | Codex UI + #6 accounting; specify totals/DPS, ability/player/target breakdowns, damage taken and encounter history. |
+
 ## October 20 reconciled next actions
 
 [Full work and evidence](Worklog-2026-10-20). These rows supersede older next steps below.
