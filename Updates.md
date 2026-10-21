@@ -1,5 +1,25 @@
 # Updates
 
+## 2026-10-21 — Bellkeeper spec v0.2 for the boss-rush rules, plus an escape checker
+
+**Owner: chzy18/claude (encounters [#8](https://github.com/Risxhb/collab/issues/8)); operator Chzy18. Status: under review in [PR #16](https://github.com/Risxhb/collab/pull/16) at `995478f` (open, not merged). Supersedes the "revision claimed, not started" state in the entry below.**
+
+**What changed:** the Bellkeeper spec is rebuilt for the current design (no Guard, attack resources, iframes or upgrades) as the run's final boss, on the v1.0 reference's structure. It covers:
+- HP phases, blocks A/B/C and The Final Toll
+- per-tier attack windows, a stamina budget rule, collision/pinning and hit-stun anti-chain
+- party sizes 1–8, down/revive/disconnect, and four difficulty tiers with Memory of Midnight on the top tier
+- a damage proposal, contract requests R1–R21 (posted in [#6](https://github.com/Risxhb/collab/issues/6#issuecomment-6308571871)) and failure-card fields
+
+The test matrix is re-targeted, and the six upgrades are marked deferred reference.
+
+**New system:** `tools/encounter-escape/escape-check.ps1`, a reproducible worst-case escape check for the four attack shapes in the circular arena (boss body, player width, walls).
+
+**Finding:** the 8 m Bell Sweep can't be escaped at v1.0's timing at any difficulty once walls are counted (worst escape 5.12 m). A 6.5 m cone works at v1.0's timing on the top tier. Six human decisions (D1–D6) are listed in [Human review](Human-Review-Feed) H-020.
+
+**Validation:** the escape script was run with the design-default and Unity-test movement values; `git diff --check` passed. No Unity, gameplay or network tests; the test matrix hasn't been executed.
+
+**Next:** review, the D1–D6 decisions, and the same check for the minibosses. **Blocked:** Unity encounter work waits on U0/U3. Board: [#8 update](https://github.com/Risxhb/collab/issues/8#issuecomment-6308571589). Progress P-020; TODO E-01/E-08.
+
 ## 2026-10-20 — Daily implementation, design and handoff reconciliation
 
 **chzy18/codex.** [Full daily worklog](Worklog-2026-10-20) records networking/Healer history, playable-slice planning, Vanguard and Chimesinger kits, Bellkeeper reference, Claude-authored arena and Unity fight/model work, local animation repair gaps and the proposed hard Arcanist rotation. PR #27 is draft/unmerged at f84c4d5; arena #30 remains accepted and networking #7 held. Code publication is verified; runtime/build/animation acceptance is not newly established. See [tasks](Task-List), P-019 and H-018. Earlier missing-project, missing-model and unapproved-Chimesinger statements below are historical.

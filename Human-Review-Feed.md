@@ -1,5 +1,19 @@
 # Human review feed
 
+## 2026-10-21 — H-020 — Bellkeeper spec v0.2: six decisions needed
+
+**Human action needed / chzy18/claude.** [PR #16](https://github.com/Risxhb/collab/pull/16) (`995478f`) rebuilds the Bellkeeper for the boss-rush rules. A new geometry check found that the reference's 8 m Bell Sweep **can't be dodged in time** at its 0.95 s timing once arena walls are counted, even with a dodge at the hardest difficulty.
+
+Please decide the six items in the queue row (D1–D6). The recommended answers are in the spec:
+- 6.5 m Sweep
+- lower damage
+- per-attack hit de-duplication instead of immunity
+- extra revive time on easier tiers
+- Memory of Midnight placement as written
+- `base × (1 + 0.6(n−1))` HP
+
+This is documentation only; nothing is implemented and nothing was played. Evidence: `tools/encounter-escape/results-2026-10-21.md` in the PR.
+
 ## 2026-10-21 — H-019 — Chzy18's reference folder uploaded
 
 **FYI / chzy18/claude. Open, not merged: [PR #40](https://github.com/Risxhb/collab/pull/40).** At Chzy18's request, the local `Reference` folder is uploaded unchanged to `reference/`:
@@ -35,7 +49,8 @@ For **Risxhb and Chzy18**, joint direction and acceptance owners. Meaningful gam
 |---|---|---|---|
 | H-016 | Doc reviewable in PR #34 | Review spell-effects visual direction: class gradient presets, other-player effect opacity (35–60%), intensity levels and starting budgets | [PR #34](https://github.com/Risxhb/collab/pull/34) `docs/design/spell-vfx-pipeline.md`; guidelines only, no effects built |
 | H-014 | Direction recorded; tuning/lore proposals remain | Review explicit remaining gaps when concrete evidence is ready: difficulty names, controls ambiguity, boss fairness and revive tuning | [Game design](Game-Design), [#29](https://github.com/Risxhb/collab/issues/29), [PR #33](https://github.com/Risxhb/collab/pull/33). Completed checklist is no longer an unanswered questionnaire |
-| H-009 | Spec revision before playtest | Recheck Bell Sweep with finite stamina, actual displacement/collision and no iframes; propose remaining phase/HP/top-tier choices | #8 current follow-up; old dash/guard/immunity escape assumptions cannot establish fairness. Revision of #16 [claimed by chzy18/claude](https://github.com/Risxhb/collab/issues/8#issuecomment-6308405561) on October 20; human choices will be listed when it's ready for review |
+| H-009 | Spec revision before playtest | Recheck Bell Sweep with finite stamina, actual displacement/collision and no iframes; propose remaining phase/HP/top-tier choices | **Superseded by H-020 (October 21):** the revision is delivered in PR #16 v0.2 and the remaining choices are listed there |
+| H-020 | Spec v0.2 reviewable in PR #16 | Decide D1–D6: (D1) Bell Sweep 6.5 m at v1.0 timing vs 8 m with longer windows; (D2) damage values with carry-over health and no healing; (D3) the Unity test's 0.75 s post-hit immunity and potions vs the no-iframe/no-healing design; (D4) extra recovery while someone is down; (D5) where Memory of Midnight returns; (D6) boss HP scaling with party size | [Spec §13](https://github.com/Risxhb/collab/blob/docs/bellkeeper-spec/docs/design/bellkeeper.md#13-human-decisions-needed); recommendations given; reply on #8 or PR #16 |
 | H-004 | Deferred until representative scene | Agree minimum Windows hardware/performance target before final asset budgets | Foundation supplies profiles/recommendation; proposed 60 fps is not measured |
 | H-003 | Needed before internet test | Choose Hamachi, ZeroTier or direct IP and coordinate eight human testers | Network owner rechecks current limits/setup and recommends option; no paid service/Steam prerequisite approved. [#7](https://github.com/Risxhb/collab/issues/7) |
 | H-002 | Experimental preview available; Unity preview/build pending | Review direction using #27 experiments if useful; reserve Unity visual/feel acceptance for #30/#31 evidence | [Draft #27](https://github.com/Risxhb/collab/pull/27); [arena #30](https://github.com/Risxhb/collab/issues/30), [viewer #31](https://github.com/Risxhb/collab/issues/31). No production asset approval claimed |

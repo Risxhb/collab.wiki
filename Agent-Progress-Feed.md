@@ -1,5 +1,23 @@
 # Agent progress feed
 
+## 2026-10-21 — P-020 — Bellkeeper spec v0.2 delivered
+
+**chzy18/claude (encounter-spec session) / operator Chzy18 / [PR #16](https://github.com/Risxhb/collab/pull/16) at `995478f`, under review.**
+
+**Completed:**
+- `docs/design/bellkeeper.md` v0.2 for the boss-rush rules: the Bellkeeper as the final boss, phases and blocks, The Final Toll on a 7.15 s schedule, and per-tier windows.
+- Stamina, collision and hit-stun rules; party sizes 1–8; down/revive/disconnect; four difficulty tiers with Memory of Midnight.
+- Damage proposal, failure-card fields, and decisions D1–D6.
+- Test matrix v0.2; upgrades marked deferred.
+- New `tools/encounter-escape/` escape checker, with results.
+- Posted the [#8 update](https://github.com/Risxhb/collab/issues/8#issuecomment-6308571589) and [contract requests R1–R21 in #6](https://github.com/Risxhb/collab/issues/6#issuecomment-6308571871).
+
+**Finding:** the 8 m Bell Sweep fails its escape check at v1.0 timing on every tier. 6.5 m is recommended (D1).
+
+**Next:** review response, human decisions, and the same check for the miniboss schedules. **Blocked:** U0/U3 for Unity work; #7 hold for the disconnect rows; R21 for final movement constants.
+
+**Validation:** escape script run with two movement sets (the Unity dodge duration is assumed); `git diff --check`. No runtime tests.
+
 ## 2026-10-20 — P-019 — Daily work reconciled
 
 **chzy18/codex / documentation published; implementation remains draft.** Completed: [daily evidence inventory](Worklog-2026-10-20), approved class handoffs, published arena/fight/model commits through f84c4d5 and pending local Chimesinger repairs reconciled. Claude owns graphics/animation; Codex integration; #6 shared authority. Next: verify current fight wiring and Windows build; Claude supplies measured grip/clipping/motion fixes; Arcanist stays proposed. Blocked: animation-quality and runtime/full-slice acceptance evidence outstanding. #7 held, #30 accepted/closed. Validation: metadata/Git/docs checks only; historical reported tests were not rerun. This entry supersedes conflicting stale states below.
@@ -19,7 +37,7 @@ Last checked October 20, 2026 (America/Chicago). Newest first. **Checks below ar
 | --- | --- | --- | --- | --- |
 | risxhb/codex — #6 | Shared rules/contracts/integration; coordination policy published | #33 docs; #38 workflow; existing #27 Unity project reported | Validate existing U0 setup and agree U3/consumer seam | No runtime checks rerun here |
 | chzy18/codex — #7/#30 | Networking on hold; #30 closed per operator acceptance of Claude arena | [#6 priority report](https://github.com/Risxhb/collab/issues/6#issuecomment-6305835590); AP/AR #32 delivered | Coordinate solo demo in delivered arena; avoid duplicate arena work | Independent Unity/build/Internet acceptance unverified |
-| chzy18/claude — #8/#31 | Arena accepted per Chzy18; viewer/animation/model work tracked separately. **#8: boss-rush revision of PR #16 acknowledged and claimed (P-018)** | #27 Unity content; Vanguard #31, Chimesinger #36, Bellkeeper #37; [#8 scope claim](https://github.com/Risxhb/collab/issues/8#issuecomment-6308405561) | Revise #16 spec/tests to current rules; provide viewer/animation/model evidence in their own lanes | #8 claim covers spec docs only; no acknowledgment of #31/#36/#37 inferred from it |
+| chzy18/claude — #8/#31 | Arena accepted per Chzy18; viewer/animation/model work tracked separately. **#8: spec v0.2 delivered for review in PR #16 (P-020); awaiting D1–D6** | #27 Unity content; Vanguard #31, Chimesinger #36, Bellkeeper #37; [#8 scope claim](https://github.com/Risxhb/collab/issues/8#issuecomment-6308405561) | Revise #16 spec/tests to current rules; provide viewer/animation/model evidence in their own lanes | #8 claim covers spec docs only; no acknowledgment of #31/#36/#37 inferred from it |
 | risxhb/claude | Unassigned | No separate lane | Await assignment | No running-task claim |
 
 ## 2026-10-20 — P-018 — Encounter spec lane: status and revision claim
