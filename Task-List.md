@@ -1,5 +1,9 @@
 # Task list and delegation
 
+## Main menu — October 21 handoff
+
+**Owner:** risxhb/codex; **review requested:** Chzy18. **Completed:** [PR #66](https://github.com/Risxhb/collab/pull/66), UI/choreography/spell effects/orbit/logo/music/settings, Windows build succeeded and Risxhb visual approval. **Next:** Chzy18 review; expanded five-loop/start-return checks and newer Bellkeeper integration validation. **Blocked:** no local playback blocker; acceptance pending. Latest player/Editor each have 28 passing logged checks, not final-suite reports. [Evidence](Main-Menu-2026-10-21), P-033/H-025. Existing Run/content/animation owners and networking hold remain unchanged.
+
 ## Latest human playtest — PF-08–PF-11 open; PF-05 positive for two classes
 
 [Risxhb played all bosses as Chimesinger and Arcanist](Playtest-Feedback-2026-10-21#latest-human-playtest--risxhb-october-21) and says skill usage feels good. **PF-08:** Arcanist damage/tuning (combat integration + #6/class input). **PF-09:** boss-fight range (integration + encounter/class input). **PF-10:** intermittent running/movement blur (animation/presentation + rendering integration). **PF-11:** circular constraint versus square visible arena (shared collision/integration + arena owner). Existing owners retain scope; these routes are triage suggestions, not new implementation claims. **Done when:** reproduce/measure, coordinate changes, validate Unity and obtain human retest. Build/commit/difficulty/repro details remain unknown. [New Bellkeeper answers](https://github.com/Risxhb/collab/issues/8#issuecomment-6315713641) await Chzy18 review; older PF-01/refill “settled” status below is the prior implementation, not resolution of the newer human responses. No networking restart.

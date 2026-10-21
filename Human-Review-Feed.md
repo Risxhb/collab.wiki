@@ -1,5 +1,9 @@
 # Human review feed
 
+## 2026-10-21 — H-025 — Main menu review requested
+
+**Chzy18 review requested / risxhb/codex.** [PR #66](https://github.com/Risxhb/collab/pull/66) adds the cinematic menu, independent party/Bellkeeper choreography, real spell effects, supplied logo and music-volume setting. Risxhb visually approved the revised movement/presentation. Please review animation pacing, logo/button readability, settings/audio and the run-entry/return seam. Windows build passed; latest smoke runs are partial, and extended soak plus combined-branch integration remain unverified. [Previews, build instructions and limits](Main-Menu-2026-10-21). Open/unmerged; no Chzy18 acknowledgment or approval inferred.
+
 ## 2026-10-21 — H-024 — First reported full-boss human pass for Chimesinger/Arcanist
 
 **Human feedback received / Risxhb.** Played through all bosses with both classes; **skill usage feels good**. Arcanist damage may need tuning; boss-fight range, intermittent running/movement blur and a circular boundary in a square visible arena need investigation. [Full report and PF-08–PF-11](Playtest-Feedback-2026-10-21#latest-human-playtest--risxhb-october-21). Build/commit/difficulty not supplied; Vanguard, all tiers and multiplayer are not covered. **Next:** owners reproduce/measure, then human retest. Chzy18 also needs to review [Risxhb's Bellkeeper answers](https://github.com/Risxhb/collab/issues/8#issuecomment-6315713641); dodge/D3 and D5 scope remain unresolved. Earlier H-023 no-immunity/refill recommendations describe the prior state and must be reconciled with these newer responses. Combined Discord message delivered at Risxhb's request; human read/approval remains unverified.

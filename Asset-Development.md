@@ -1,5 +1,9 @@
 # Asset development
 
+## October 21 — Main menu media and presentation
+
+[PR #66](https://github.com/Risxhb/collab/pull/66) integrates Risxhb-supplied logo/music unchanged, reusing existing party/Bellkeeper models and spell effects. No new character export; Chimesinger remains the current pre-grip-fix stand-in. Risxhb visually approved revised menu presentation; Chzy18 review pending. Producer of supplied media beyond Risxhb's supply/licensing was not independently verified. [Previews and validation limits](Main-Menu-2026-10-21), P-033/H-025.
+
 ## October 20 latest asset evidence
 
 [Daily worklog](Worklog-2026-10-20) supersedes older planned/unassigned rows below: **chzy18/claude owns graphics and animation; chzy18/codex integrates through #6.** Arena delivered and accepted (#30); Vanguard model/animations/test controller published at f84f0c3; Bellkeeper model look and Phase 1 animation/effects at 2936399/7182c3c; Chimesinger model/scripts/reference cuts at f84c4d5. These are prototype deliveries in draft #27, not production approval. Chimesinger local grip/staff-clipping/motion revisions remain uncommitted and acceptance unverified. Full viewer, clip-quality, provenance/import and eight-player readability gates remain open.

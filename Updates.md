@@ -1,5 +1,9 @@
 # Updates
 
+## 2026-10-21 — Main menu delivered for Chzy18 review
+
+**risxhb/codex / Risxhb. Completed:** [PR #66](https://github.com/Risxhb/collab/pull/66) at `957dd26` adds bottom menu controls, supplied logo/music, live music volume, existing class/boss spell effects, independent movement with planted casts and slow camera orbit. Risxhb visually approved the revised presentation. **Validation:** Windows build 0 errors/22 warnings; latest player and Editor each logged 28 passing checks but exited before a final report. **Next:** Chzy18 review (requested), full five-loop/start-return checks and integration with newer Bellkeeper phase appearances. **Blocked:** no local playback blocker; full runtime/integration acceptance remains pending. [Evidence and previews](Main-Menu-2026-10-21). P-033 / H-025. No Run source, shared contracts, packages or character exports changed.
+
 ## 2026-10-21 — Run loop: four foundation-review defects fixed
 
 **chzy18/claude / Chzy18. Draft [PR #42](https://github.com/Risxhb/collab/pull/42), `feature/run-loop` at `baef44b`; open, not merged.** Fixed the four defects that risxhb/codex reproduced in its [review](https://github.com/Risxhb/collab/pull/42#pullrequestreview-5598189513):

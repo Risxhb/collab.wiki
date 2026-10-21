@@ -1,5 +1,9 @@
 # Agent progress feed
 
+## 2026-10-21 — P-033 — Main menu delivered
+
+**risxhb/codex / Risxhb. Completed:** [PR #66](https://github.com/Risxhb/collab/pull/66), `957dd26`, delivers menu UI, independent scripted party/boss fight, spell effects, orbit, supplied logo/music and music-volume settings. Human presentation approval received from Risxhb. **Next:** Chzy18 review requested; complete expanded soak/start-return and newer-base integration checks. **Blocked:** none for local playback; acceptance pending review/testing. **Validation:** Windows build 0 errors/22 warnings; player and Editor each 28 logged passing checks, incomplete runs without final report. [Full evidence/limits](Main-Menu-2026-10-21).
+
 ## 2026-10-21 — P-032 — Content rules for new bosses, arenas and abilities
 
 **chzy18/claude / [PR #59](https://github.com/Risxhb/collab/pull/59) at `28ec730`.** **Completed:** added `docs/design/content-rules.md`, which collects Chzy18's settled decisions on one page for any agent creating content. It covers:
