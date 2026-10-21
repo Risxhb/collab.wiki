@@ -51,6 +51,12 @@ Updated October 20, 2026. Current requirements: [#29](https://github.com/Risxhb/
 | E-09 | Draft #27 | Experimental source; extract compatible rules/test/visual ideas deliberately; rejected counter/resource/iframe behavior remains historical |
 | E-DIFF | Four difficulties/lore | Propose clock names and authored mechanical variants; highest adds ability/mechanic. Story remains brainstorming |
 
+## Near-term complete-run plan — one arena
+
+[Single-arena slice](Single-Arena-Slice) / [repository plan](https://github.com/Risxhb/collab/blob/docs/boss-rush-decisions/docs/plans/single-arena-slice.md). This is the requested complete-run target, beyond the one-fight engineering increment. S0 shell/shared rules → S1 four-slot run with stand-ins → S2 three distinct minibosses → S3 final Bellkeeper → S4 roster/difficulties/practice/revive → S5 online acceptance → S6 presentation polish. Establish run flow early; viewer/final models do not block a placeholder run.
+
+Foundation #6 owns shared run/lifecycle/contracts; Codex #30 integrates the reusable scene/run/menus/build and #7 networking; Claude #8 authors encounter data and #31 arena/models. Plan names: Dial Warden, Pendulum Sentinel, Chimebound Oracle, final Bellkeeper. Names/timings/new health/revive policies are proposals. No new agents or verified starts implied.
+
 ## Deferred and review
 
 Shop transactions/buyable weapons, progression/talents, upgrades, healing and equipment switching wait for future decisions. Final third-class identity, numeric tuning, boss-phase choices and ambiguous controls/run semantics remain explicit in [Game design](Game-Design).

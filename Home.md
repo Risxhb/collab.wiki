@@ -40,6 +40,10 @@ Style: painterly forms, strong silhouettes, ceremonial bells/gears, brass/ivory 
 | **chzy18/claude** | Encounters/content/experimental visuals plus assigned Unity model viewer | Comparison delivered in #8; draft #27 experimental; viewer/primary arena content #31 revised, acknowledgment unconfirmed |
 | **risxhb/claude** | No separate implementation assignment | Unassigned |
 
+## Immediate single-arena slice
+
+[Full playable-slice plan](Single-Arena-Slice): Dial Warden → Pendulum Sentinel → Chimebound Oracle → future-shop intermission → final Bellkeeper, all in one reusable combat arena. Boss names/values are proposals. Prove four encounter slots/start/clear/wipe/retry/victory with stand-ins first, then replace their attacks/content. Three-class, four-tier and solo/2–8 acceptance remain explicit; one-class/one-tier builds are internal increments.
+
 ## Delivery order
 
 1. Unity bootstrap and shared C# rules/contracts for current movement, aim, combat and lifecycle.

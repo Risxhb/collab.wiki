@@ -24,6 +24,10 @@ Updated October 20, 2026. Current design [#29](https://github.com/Risxhb/collab/
 
 Shop purchases/weapons, talents/progression, upgrades and healing are deferred, not missing first-arena acceptance. Training targets are test fixtures; normal content remains boss-only.
 
+## Single-arena run gate
+
+[Slice plan](Single-Arena-Slice): prove three separate miniboss defeats, future-shop intermission, final boss and victory in one scene. Fail/retry at every encounter index; cancel boss-death warnings; reject stale callbacks and repeated Continue/Ready; define simultaneous last-player/boss death precedence; reset actor/RNG/down counts correctly between practice and new run. Check spawn capacity, wall/boss pinning, charge endpoints, jump clearance, hit-stun chains, finite-stamina routes and all four difficulty variants. Partial one-class/one-tier builds remain labeled internal increments.
+
 ## Historical evidence
 
 [#24](https://github.com/Risxhb/collab/pull/24) reports five offline suites / 220 cases / 62,276 assertions; #26/#28 real loopback/framing checks; #32 AP/AR completion is reported in [#30 acknowledgment](https://github.com/Risxhb/collab/issues/30#issuecomment-6304593747). Draft #27 reports standalone C#/JS/browser checks, not Unity delivery. Do not sum overlapping counts or claim old rules validate the new gameplay.

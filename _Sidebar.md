@@ -2,6 +2,7 @@
 
 - [Project home](Home)
 - [Current game design](Game-Design)
+- [Single-arena slice plan](Single-Arena-Slice)
 - **[Human review feed](Human-Review-Feed)**
 - **[Agent progress feed](Agent-Progress-Feed)**
 - [Tasks and delegation](Task-List)

@@ -24,6 +24,10 @@ Updated October 20, 2026 (America/Chicago). Risxhb completed [#29](https://githu
 
 Full requirements, explicit implementation interpretations and provisional numeric defaults are in [Game design](Game-Design). Delegated starting speeds: walk 6 m/s, sprint 9 m/s, dodge 3 m/0.20 s. Stamina/revive values are proposals. Four slots map provisionally to 1–4 with 5 reserved; jump/sprint/revive bindings are provisional. Three-class requirement does not settle healing or the final third-class identity.
 
+## Follow-up: one-arena playable run
+
+Risxhb requested the three-miniboss/final-boss sequence be planned entirely in one arena for now. [Single-arena slice](Single-Arena-Slice) defines proposed boss identities/teaching, a permanent arena scene, four encounter configurations and run transitions. The first complete-flow build uses stand-ins; the complete slice tracks the existing roster/difficulty/online requirements. Shop stays a nonfunctional intermission. Exact names, timing, health carryover and revive details are proposed, not newly approved balance.
+
 ## Superseded requirements
 
 Automatic targeting, Guard/parry/counters, attack-resource generation/spending, dash/post-hit iframes, spectate-only knockout and mandatory six-upgrade/two-class/two-boss/12-relic/six-modifier gates are retired. Preserve legacy specs/evidence and supplied references, but revise working adoption specs/tests. Jumping is now required; it is not general immunity or open-world platforming.

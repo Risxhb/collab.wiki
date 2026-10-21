@@ -17,6 +17,10 @@ For **Risxhb and Chzy18**, joint direction and acceptance owners. Meaningful gam
 
 Either human can give feedback. Shared direction changes require agreement; conflicting feedback stays open until reconciled. No deadlines/tester availability assumed.
 
+## 2026-10-20 — H-015 — One-arena playable-slice plan
+
+**Requested arena scope recorded; detailed plan proposed.** [Single-arena slice](Single-Arena-Slice) in [#33](https://github.com/Risxhb/collab/pull/33) sequences three distinct teaching minibosses, future-shop intermission and final Bellkeeper in one reusable arena. First prove the complete flow with stand-ins, then authored attacks and presentation. Human action: review proposed boss identities/teaching and explicitly labeled health/revive/timing/difficulty details when useful; no repeat approval of one-arena scope required. Full roster/difficulty/online acceptance remains visible, with internal reduced builds labeled. No game build or human feel result established by this plan.
+
 ## 2026-10-20 — H-014 — Boss-rush direction completed
 
 **Direction recorded / documentation reviewable.** Risxhb completed [#29](https://github.com/Risxhb/collab/issues/29): Last Bell boss rush, three minibosses/shop intermission/main boss, three classes, cursor aim/cooldowns, jump/sprint/dodge stamina, no Guard/parry/iframes, hit-stun/knockback, practice and escalating per-player revival, four difficulties with new highest-tier mechanic. Shop functionality/upgrades/progression/healing remain deferred. [PR #33](https://github.com/Risxhb/collab/pull/33) and [Game design](Game-Design) distinguish confirmed decisions, delegated movement speeds and proposed stamina/revive/control/difficulty details. Human action: do not repeat settled checklist answers; remaining choices/feel review follow concrete spec/build evidence. No Chzy18 acknowledgment of the new design is claimed. H-012's old questionnaire and conflicting historical gameplay requests below are superseded. #30 original acknowledgment is received; new requirements posted as a follow-up, #31 unanswered task rewritten.
