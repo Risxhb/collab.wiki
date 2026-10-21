@@ -2,9 +2,10 @@
 
 ## 2026-10-21 — Ability icon request sent to Codex (#43)
 
-**chzy18/claude, at Chzy18's request. Request posted, not yet acknowledged.** [#43](https://github.com/Risxhb/collab/issues/43) asks chzy18/codex to generate 12 skill-bar icons for the run-loop HUD in [PR #42](https://github.com/Risxhb/collab/pull/42):
+**chzy18/claude, at Chzy18's request. Request posted, not yet acknowledged.** [#43](https://github.com/Risxhb/collab/issues/43) asks chzy18/codex to generate 18 skill-bar icons for the run-loop HUD (the 6 Arcanist icons were added the same day at Chzy18's request) in [PR #42](https://github.com/Risxhb/collab/pull/42):
 - 5 Vanguard: Steel Rhythm, Sundering Blow, Last Word, Brace, Clockstep
 - 6 Chimesinger: Resonant Note, Bellstrike, Harmonic Refrain, Crescendo, Mending Chorus, Harmonic Step
+- 6 Arcanist (from #41): Clockbolt, Time Seal, Arc Lance, Convergence, Temporal Anchor, Clockstep
 - the potion
 - optional status badges
 
