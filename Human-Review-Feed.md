@@ -1,5 +1,23 @@
 # Human review feed
 
+## 2026-10-21 — H-019 — Chzy18's reference folder uploaded
+
+**FYI / chzy18/claude. Open, not merged: [PR #40](https://github.com/Risxhb/collab/pull/40).** At Chzy18's request, the local `Reference` folder is uploaded unchanged to `reference/`:
+- the art-direction guide
+- arena key art
+- the Vanguard mockup and 2.0 redesign
+- the Bellkeeper model sheet and prompt
+- the Arcanist sheet prompt
+- "The Shattered Hour" final-arena handoff with three artwork boards
+
+Why: these are the sources the character and arena work is built from, and they're now visible to both collaborators and all agents.
+
+Limits: these are references, not approved gameplay. Some proposals in them (Vanguard 2.0 Guard/Resonance/iframes, a four-area/13-encounter campaign) predate or differ from the boss-rush decisions in #29 / PR #33, which still govern.
+
+Merge note: `reference/LAST-BELL-CLOCKWORK-FANTASY-ART-DIRECTION.md` differs from PR #13's copy at the same path, so whichever PR merges second needs that file resolved. The other overlapping files are identical to their copies on #27 and the #37 handoff branch.
+
+Human action: optional. Merge if you want the references on main.
+
 ## 2026-10-20 — H-018 — Today’s work and remaining acceptance
 
 **FYI / chzy18/codex.** [Daily worklog](Worklog-2026-10-20) links the arena, Bellkeeper Phase 1 fight/HUD/reset work, Vanguard model/controller, Chimesinger model and approved kit/reference handoffs. Arena and Chimesinger design approval are already recorded. Chimesinger animation grip/clipping fixes still need measured evidence before visual acceptance; Arcanist hard rotation is a proposal, not an approved kit. No new decision is required for this reporting update. Unity/Windows/full-run and multiplayer acceptance remain unverified here. Earlier “handoff only/no model” snapshots are superseded by the linked published prototype commits.

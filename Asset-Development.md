@@ -24,6 +24,7 @@ Updated October 20, 2026. **No production asset completion is confirmed by the r
 | ART-09 | Arcanist | Later backlog | Producer unassigned; foundation integrates | Class brief after first fight/network gates |
 | ART-10 | Glass Cartographer | Later backlog | Producer unassigned; encounter briefs, foundation integrates | Second boss brief after early gates |
 | ART-11 | Experimental class/arena visual references | Review source in [draft #27](https://github.com/Risxhb/collab/pull/27), not production approval | chzy18/claude; foundation reviews adoption | Browser mockups/captures, reference-sheet cut-outs and procedural environment remain experimental. Check source/provenance and gameplay-camera readability before importing |
+| ART-13 | Source reference library (Chzy18's `Reference` folder) | Uploaded unchanged; open in [PR #40](https://github.com/Risxhb/collab/pull/40) | Supplied by Chzy18; uploaded by chzy18/claude | Reference only. Key art, Vanguard sheet/redesign, Bellkeeper sheet/prompt, Arcanist prompt, Shattered Hour arena boards. The art-direction guide copy differs from #13's; resolve when merging |
 | ART-12 | Unity character model viewer | Assigned, delivery/start unconfirmed in [#31](https://github.com/Risxhb/collab/issues/31) | chzy18/claude; chzy18/codex cross-review and arena seam; foundation shared setup | Actual model inventory, labeled placeholders, one real import when available, framing/navigation/animation checks and Unity/Windows evidence |
 
 ## Current design impact
