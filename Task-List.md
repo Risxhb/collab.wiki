@@ -1,5 +1,8 @@
 # Task list and delegation
 
+**October 20 Vanguard update:** Risxhb requested four ability slots (Basic, Special, Ultimate, shield Defensive), with dash separate. [Animation handoff](https://github.com/Risxhb/collab/issues/31#issuecomment-6306130658) assigns Steel Rhythm, Sundering Blow, Last Word and Brace to chzy18/claude; chzy18/codex integrates. Brace permits partial frontal mitigation and knockback resistance, superseding the earlier blanket no-block/Guard wording for Vanguard only. No parry, iframes or attack resources. Names/numbers are initial tuning. Handoff posted; acknowledgment/start and animation previews remain unconfirmed.
+
+
 [Home](Home) · [Game design](Game-Design) · [Progress](Agent-Progress-Feed) · [Human review](Human-Review-Feed)
 
 Updated October 20, 2026. Current requirements: [#29](https://github.com/Risxhb/collab/issues/29), [PR #33](https://github.com/Risxhb/collab/pull/33). Older task gates that require Guard/resources/iframes/upgrades are superseded. Under review does not mean merged/implemented.

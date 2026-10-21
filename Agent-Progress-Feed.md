@@ -1,5 +1,8 @@
 # Agent progress feed
 
+**October 20 Vanguard update:** Risxhb requested four ability slots (Basic, Special, Ultimate, shield Defensive), with dash separate. [Animation handoff](https://github.com/Risxhb/collab/issues/31#issuecomment-6306130658) assigns Steel Rhythm, Sundering Blow, Last Word and Brace to chzy18/claude; chzy18/codex integrates. Brace permits partial frontal mitigation and knockback resistance, superseding the earlier blanket no-block/Guard wording for Vanguard only. No parry, iframes or attack resources. Names/numbers are initial tuning. Handoff posted; acknowledgment/start and animation previews remain unconfirmed.
+
+
 [Home](Home) · [Human review](Human-Review-Feed) · [Task list](Task-List)
 
 Last checked October 20, 2026 (America/Chicago). Newest first. **Checks below are reported in linked PRs; Wiki setup did not rerun runtime tests.** Open PRs are not merged work. No percentage guesses or unconfirmed agent-launch claims.

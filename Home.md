@@ -1,5 +1,8 @@
 # Last Bell — project hub
 
+**October 20 Vanguard update:** Risxhb requested four ability slots (Basic, Special, Ultimate, shield Defensive), with dash separate. [Animation handoff](https://github.com/Risxhb/collab/issues/31#issuecomment-6306130658) assigns Steel Rhythm, Sundering Blow, Last Word and Brace to chzy18/claude; chzy18/codex integrates. Brace permits partial frontal mitigation and knockback resistance, superseding the earlier blanket no-block/Guard wording for Vanguard only. No parry, iframes or attack resources. Names/numbers are initial tuning. Handoff posted; acknowledgment/start and animation previews remain unconfirmed.
+
+
 **[Human review feed](Human-Review-Feed) · [Agent progress feed](Agent-Progress-Feed) · [Task list](Task-List) · [Asset development](Asset-Development)**
 
 Last checked **October 20, 2026 (America/Chicago)** by `risxhb/codex`. Pages are dated snapshots; linked issues/PRs may contain newer evidence. Repository and Wiki are public; project writing access is held by Risxhb and Chzy18.

@@ -1,5 +1,8 @@
 # Asset development
 
+**October 20 Vanguard update:** Risxhb requested four ability slots (Basic, Special, Ultimate, shield Defensive), with dash separate. [Animation handoff](https://github.com/Risxhb/collab/issues/31#issuecomment-6306130658) assigns Steel Rhythm, Sundering Blow, Last Word and Brace to chzy18/claude; chzy18/codex integrates. Brace permits partial frontal mitigation and knockback resistance, superseding the earlier blanket no-block/Guard wording for Vanguard only. No parry, iframes or attack resources. Names/numbers are initial tuning. Handoff posted; acknowledgment/start and animation previews remain unconfirmed.
+
+
 [Home](Home) · [Human review](Human-Review-Feed) · [Tasks](Task-List)
 
 Updated October 20, 2026. **No production asset completion is confirmed by the reviewed PRs.** Legacy demo shapes/text are placeholders. Missing evidence and unassigned producers are explicit.
@@ -8,7 +11,7 @@ Updated October 20, 2026. **No production asset completion is confirmed by the r
 |---|---|---|---|---|
 | ART-01 | Clockwork-fantasy guide | Style adopted; docs under review #13 | Foundation maintains | [Guide](https://github.com/Risxhb/collab/blob/docs/2-5d-isometric-direction/reference/LAST-BELL-CLOCKWORK-FANTASY-ART-DIRECTION.md); humans review deviations |
 | ART-02 | Vanguard model/material/rig | Planned | Producer unassigned; foundation integrates | Silhouette/concept, gameplay blockout and validated Unity import |
-| ART-03 | Vanguard animation | Planned | Producer unassigned; foundation integrates | Idle/walk/sprint/jump/Basic/secondary/dodge/optional fourth/hit/down/revive clips; no Guard/parry |
+| ART-03 | Vanguard animation | Handoff posted; acknowledgment pending | chzy18/claude #31; chzy18/codex #30 integrates | Three-hit Basic, normal/empowered Special, Ultimate, Brace raise/hold/hit/lower and slow locomotion; separate dash; gameplay-camera preview and event markers |
 | ART-04 | Bellkeeper model/material/animation | Model planned; encounter specs/reference #16/#17 under review | Producer unassigned; foundation+encounter coordinate | Reconciled design, boss silhouette/core, idle/windup/resolve/recovery/defeat; design docs are not model evidence |
 | ART-05 | Arena/environment | Planned | Primary content chzy18/claude #31; chzy18/codex #30 integrates | Quiet floor, original bell motif, visible corners/occlusion checks |
 | ART-06 | Hazard meshes/lock cues | Legacy placeholders; Unity port planned | Foundation | Exact cone/donut, real safe hole, tracking/lock and overlap fixtures |

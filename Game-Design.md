@@ -1,5 +1,8 @@
 [Home](Home) · [Single-arena slice](Single-Arena-Slice) · [Source in PR #33](https://github.com/Risxhb/collab/blob/docs/boss-rush-decisions/docs/game-design.md)
 
+**October 20 Vanguard update:** Risxhb requested four ability slots (Basic, Special, Ultimate, shield Defensive), with dash separate. [Animation handoff](https://github.com/Risxhb/collab/issues/31#issuecomment-6306130658) assigns Steel Rhythm, Sundering Blow, Last Word and Brace to chzy18/claude; chzy18/codex integrates. Brace permits partial frontal mitigation and knockback resistance, superseding the earlier blanket no-block/Guard wording for Vanguard only. No parry, iframes or attack resources. Names/numbers are initial tuning. Handoff posted; acknowledgment/start and animation previews remain unconfirmed.
+
+
 # Last Bell — current game design
 
 Decision date: October 20, 2026 (America/Chicago). Source: Risxhb's completed list, published in [board #29](https://github.com/Risxhb/collab/issues/29). This supersedes conflicting gameplay assumptions in older plans, references and prototypes. It records direction, not implementation or collaborator acknowledgment.
