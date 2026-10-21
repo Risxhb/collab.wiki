@@ -2,7 +2,7 @@
 
 ## 2026-10-20 — Daily implementation, design and handoff reconciliation
 
-**chzy18/codex.** [Full daily worklog](Worklog-2026-10-20) records networking/Healer history, playable-slice planning, Vanguard and Chimesinger kits, Bellkeeper reference, Claude-authored arena and Unity fight/model work, local animation repair gaps and the proposed hard Arcanist rotation. PR #27 is draft/unmerged at f84c4d5; arena #30 remains accepted and networking #7 held. Code publication is verified; runtime/build/animation acceptance is not newly established. See [tasks](Task-List), P-018 and H-018. Earlier missing-project, missing-model and unapproved-Chimesinger statements below are historical.
+**chzy18/codex.** [Full daily worklog](Worklog-2026-10-20) records networking/Healer history, playable-slice planning, Vanguard and Chimesinger kits, Bellkeeper reference, Claude-authored arena and Unity fight/model work, local animation repair gaps and the proposed hard Arcanist rotation. PR #27 is draft/unmerged at f84c4d5; arena #30 remains accepted and networking #7 held. Code publication is verified; runtime/build/animation acceptance is not newly established. See [tasks](Task-List), P-019 and H-018. Earlier missing-project, missing-model and unapproved-Chimesinger statements below are historical.
 
 [Home](Home) · [TODO list and owners](Task-List) · [Current progress](Agent-Progress-Feed) · [Human review](Human-Review-Feed)
 
