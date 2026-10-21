@@ -1,5 +1,9 @@
 # Updates
 
+## 2026-10-21 — Chzy18 reference folder merged locally
+
+**risxhb/codex / local integration only.** At Risxhb's request, downloaded [PR #40](https://github.com/Risxhb/collab/pull/40), source commit 16d743c, and merged it into the local feature/class-test-arena checkout as e71b781. Ten files added; the two existing Vanguard references were already identical. All 12 source blobs match after merge. Unity changes were preserved; the merge changes only reference/. **Next:** use the reference material within current approved gameplay decisions. **Blocked:** none. **Validation:** clean merge preview, all source blob IDs checked, existing substantive local changes hash-checked; no runtime tests needed for reference-only additions. The game branch has not been pushed and PR #40 remains open. P-022.
+
 ## 2026-10-21 — Playtest fixes and combat UI requested
 
 **risxhb/codex / human feedback recorded; implementation pending.** [Seven requested changes](Playtest-Feedback-2026-10-21): investigate dodge damage during boss attacks; fix Vanguard key 4 freezing; add skill/cooldown UI and hover tooltips; make abilities fast and responsive; show damage sources on death; add a detailed meter inspired by WoW's Details!. Existing integration/animation/shared-rule ownership is retained. PF-01 preserves the report and flags the current no-iframe rule for reconciliation. **Completed:** feedback documented and tasks/feeds linked. **Next:** triage/reproduce with existing owners and validate changes in Unity. **Blocked/open:** reproduction details, dodge interpretation and meter specification. **Validation:** documentation only; no fixes or runtime acceptance claimed. Source: Risxhb's October 21 playtest report. P-021 / H-021.

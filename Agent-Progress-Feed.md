@@ -1,5 +1,9 @@
 # Agent progress feed
 
+## 2026-10-21 — P-022 — Reference upload integrated locally
+
+**risxhb/codex. Completed:** merged Chzy18's [#40](https://github.com/Risxhb/collab/pull/40) at 16d743c into local feature/class-test-arena as e71b781; all 12 reference blobs match, 10 newly added files, no conflicts. Unity working changes preserved. **Next:** reference use under existing design/ownership rules. **Blocked:** none. **Validation:** merge and blob/hash checks only; no runtime change. Local game merge is unpushed; upstream PR remains open.
+
 ## 2026-10-21 — P-021 — Playtest feedback captured
 
 **risxhb/codex / wiki documentation complete; fixes pending.** **Completed:** [PF-01–PF-07](Playtest-Feedback-2026-10-21) records dodge damage, Vanguard 4 freezing, skills/cooldowns, hover tooltips, stiff ability commitments, death damage recap and a detailed damage meter. Existing owners retained; no gameplay files edited. **Next:** Codex integration, Claude animation/encounter input and #6 shared rules triage and validate during authorized work. **Blocked/open:** exact repro/build, dodge immunity versus existing no-iframe design, meter scope/definitions. **Validation:** docs/link/Git checks only; no runtime reproduction or fixes.
