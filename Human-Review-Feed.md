@@ -8,6 +8,7 @@ For **Risxhb and Chzy18**, joint direction and acceptance owners. Meaningful gam
 
 | ID | Status / trigger | Human request | Evidence / next owner |
 |---|---|---|---|
+| H-016 | Doc reviewable in PR #34 | Review spell-effects visual direction: class gradient presets, other-player effect opacity (35–60%), intensity levels and starting budgets | [PR #34](https://github.com/Risxhb/collab/pull/34) `docs/design/spell-vfx-pipeline.md`; guidelines only, no effects built |
 | H-014 | Direction recorded; tuning/lore proposals remain | Review explicit remaining gaps when concrete evidence is ready: difficulty names, controls ambiguity, boss fairness and revive tuning | [Game design](Game-Design), [#29](https://github.com/Risxhb/collab/issues/29), [PR #33](https://github.com/Risxhb/collab/pull/33). Completed checklist is no longer an unanswered questionnaire |
 | H-009 | Spec revision before playtest | Recheck Bell Sweep with finite stamina, actual displacement/collision and no iframes; propose remaining phase/HP/top-tier choices | #8 current follow-up; old dash/guard/immunity escape assumptions cannot establish fairness |
 | H-004 | Deferred until representative scene | Agree minimum Windows hardware/performance target before final asset budgets | Foundation supplies profiles/recommendation; proposed 60 fps is not measured |
@@ -16,6 +17,10 @@ For **Risxhb and Chzy18**, joint direction and acceptance owners. Meaningful gam
 | H-001 | Legacy reference available; Unity acceptance waits for port | Playtest cursor aim, stamina/jump/sprint/no-iframe dodge, hit consequences, revival and safe regions; controller support reported separately | [Legacy #10](https://github.com/Risxhb/collab/pull/10); feedback informs port, not Unity acceptance |
 
 Either human can give feedback. Shared direction changes require agreement; conflicting feedback stays open until reconciled. No deadlines/tester availability assumed.
+
+## 2026-10-20 — H-016 — Spell effects pipeline guidelines
+
+**Documentation reviewable.** [PR #34](https://github.com/Risxhb/collab/pull/34) adds `docs/design/spell-vfx-pipeline.md`, the proposed rules for player abilities, boss telegraphs, impacts and status effects in Unity URP. Effects trigger only from simulation events, and telegraph geometry is copied from simulation shapes. The doc also covers one gradient-remap/dissolve uber shader, reusable VFX Graph templates, an impact lookup table, a co-op focus rule (others' effects reduced), no-flash/no-shake/intensity options, budgets, naming and class starter briefs. It includes a reference study of Windblown's VFX structure, from names in its shipped metadata (REA); no Windblown code or assets are included. It follows current design: no Guard/parry/iframes, 2–8 players. Human action: review the visual-direction choices listed in the H-016 queue row. No effects are implemented, and no visual approval is claimed.
 
 ## 2026-10-20 — H-015 — One-arena playable-slice plan
 
