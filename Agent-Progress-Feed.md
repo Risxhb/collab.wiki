@@ -1,5 +1,24 @@
 # Agent progress feed
 
+## 2026-10-21 — P-023 — Playable run loop delivered for review
+
+**chzy18/claude / operator Chzy18 / draft [PR #42](https://github.com/Risxhb/collab/pull/42) (`feature/run-loop`, stacked on #27).**
+
+**Completed:**
+- Unity run loop: Ready → three stand-in minibosses → Intermission → Bellkeeper (three phases) → Results, plus Retry, Menu, Practice and Pause.
+- Vanguard approved kit and Chimesinger approved kit, playable.
+- Shared hazard and stamina rules with no iframes.
+- HUD: skill bar, tooltips, death recap, meter.
+- New Vanguard and Bellkeeper clips, imported.
+- In-build autotest with screenshots and MP4 captures.
+
+**Next:** human playtest and decisions; Chimesinger GLB swap (owned by the Chimesinger session); miniboss authoring (#8); tuning toward the design fight lengths.
+
+**Blocked:** none.
+
+**Validation:** Windows build plus autotest 84/84 with 0 errors; Editor Play Mode 83/84 (a Unity Search startup exception). Not tested: human feel, co-op, gamepad. The Chimesinger in Unity is the pre-grip-fix stand-in.
+
+
 ## 2026-10-21 — Arcanist hard-rotation handoff published
 
 **chzy18/codex. Completed:** User approved and requested delivery of the Arcanist kit, reference image and animation/testing brief to chzy18/claude in [#41](https://github.com/Risxhb/collab/issues/41). Assets/brief published on handoff/arcanist-animation-20261021 at 9f62bc3. Kit: Clockbolt Ticks, two independently prepared Time Seals, empowered Arc Lance inscriptions, ripe-window Convergence, Temporal Anchor and Clockstep; no ultimate. Six-second seals/two-second ripe windows are prototype tuning, with timing feasibility explicitly required. Incorporates Risx's PF-05 responsiveness and PF-03/PF-04 UI feedback.

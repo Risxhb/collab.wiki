@@ -21,6 +21,7 @@ Source and full acceptance criteria: [Playtest feedback PF-01–PF-07](Playtest-
 | Task | Owner / current state | Next / done when |
 | --- | --- | --- |
 | Accepted arena | chzy18/claude; complete per #30 | Reuse delivered arena; do not rebuild. |
+| Playable run loop (S1 four-slot run) | chzy18/claude; **delivered for review** in draft [PR #42](https://github.com/Risxhb/collab/pull/42) (Oct 21) | Human playtest + PF-01 / health-policy / D1–D6 decisions; Codex/#6 review of shared run/hazard code against U3; swap in the fixed Chimesinger GLB; replace stand-in minibosses (#8). |
 | Playable combat integration | chzy18/codex with #6; prototype code published in #27 | Audit latest HP/damage/approach/potion/reset/controller wiring; verify current approved kits and actual Unity/Windows launch, combat, death and retry. |
 | Vanguard graphics/animation | chzy18/claude; model/clips/controller published f84f0c3 | Verify all #31 clip markers, transitions and Brace/Opening semantics; Codex integrates. |
 | Chimesinger | Kit approved #36; prototype asset f84c4d5; local animation revisions | Claude proves hand grip, mesh clearance, fixed staff transforms and attack motion; Codex implements/tests approved Harmony/bell/echo/instant-heal rules. No repeat kit-approval gate. |

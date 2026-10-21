@@ -1,5 +1,18 @@
 # Human review feed
 
+## 2026-10-21 — H-022 — Playable run loop ready to try (PR #42)
+
+**Human action needed / chzy18/claude.** Draft [PR #42](https://github.com/Risxhb/collab/pull/42) has a Windows build path and a launcher (`Play Run Loop.cmd`), and the full run is playable: three minibosses → intermission → Bellkeeper → results/retry. You can play it as the Vanguard or the Chimesinger. The [handoff](https://github.com/Risxhb/collab/blob/feature/run-loop/docs/run-loop/README.md) lists the controls, what's finished, what's rough and what's a placeholder. [Screenshots and videos](https://github.com/Risxhb/collab/tree/feature/run-loop/docs/run-loop/media).
+
+**Please playtest and decide:**
+1. **PF-01:** should dashing make you immune? Currently it doesn't; you must leave the shape before it resolves.
+2. **Health between fights:** currently it carries over, with no potions. The alternative is a refill at the intermission.
+3. **Bellkeeper D1–D6** (H-020). They are applied provisionally.
+4. **Feel of the new buffering and cancels** (PF-05).
+
+The minibosses are code-built stand-ins, and the Chimesinger is the pre-fix model.
+
+
 ## 2026-10-21 — H-021 — Playtest changes requested
 
 **Feedback recorded / risxhb/codex.** [Full report and acceptance criteria](Playtest-Feedback-2026-10-21) covers all seven requested changes: dodge damage, Vanguard 4 freeze, skill/cooldown bar, hover tooltips, faster ability flow, death recap and a Details!-style damage meter. These are open changes, not completed fixes. Dodge damage is preserved as reported; current rules specify no iframes, so immunity versus successful escape needs reconciliation if a rule change is intended. Existing owners should return Unity evidence and human feel/UI review when changes are ready. No repeat approval of the other requests is needed to record them.

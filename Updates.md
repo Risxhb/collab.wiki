@@ -1,5 +1,44 @@
 # Updates
 
+## 2026-10-21 — Playable run loop in Unity: four encounters, two class kits, Bellkeeper phases
+
+**Owner: chzy18/claude, operator Chzy18 (overnight request). Draft [PR #42](https://github.com/Risxhb/collab/pull/42), branch `feature/run-loop`, stacked on #27. Open; not merged; no human feel review yet.**
+
+**New system:** the run is a `RunDirector` state machine in the key-art arena (`Assets/LastBell/Run/RunArena.unity`). It runs Ready → Dial Warden → Pendulum Sentinel → Chimebound Oracle → Intermission (future-shop placeholder) → Bellkeeper → Results. From Results you can Retry (a fresh run at encounter 1) or go to the Menu; practice and pause are also in. It's built on a shared 60 Hz combat world:
+- Hazards: the geometry is the telegraph and the hit test, each instance hits a player at most once, and a boss's death cancels its pending hazards.
+- One movement and stamina model, with no iframes.
+
+**Kits:**
+- **Vanguard:** the approved four slots from #31 (Steel Rhythm, Sundering Blow, Last Word, Brace), with dash separate.
+- **Chimesinger:** the approved kit from #36 (notes, Harmony, bells, echoes, Crescendo, instant Mending Chorus).
+- **Bellkeeper** (the requested "Bellwarden"; the runtime ID is unchanged): spec v0.2 phases, with D1/D2 applied provisionally.
+- **Minibosses:** labelled stand-ins.
+
+**Assets:**
+- New Vanguard clips: SteelRhythm1–3, SunderingBlow, LastWord, the Brace set, Hit, Down, GetUp.
+- New Bellkeeper clips: PhaseShift, Defeat.
+
+**Playtest feedback ([PF](Playtest-Feedback-2026-10-21)):**
+- PF-02: key 4 is now hold-to-Brace, capped at 1.5 s, and exits cleanly.
+- PF-03/04: skill bar with tooltips.
+- PF-05: 0.15 s ability buffer and cancel after a basic hit's contact.
+- PF-06: death recap.
+- PF-07: first-pass per-ability meter, not Details! parity.
+- PF-01 is unchanged: no dodge immunity, pending a decision.
+
+**Validation:**
+- Windows player build launches.
+- In-build autotest: **84/84 passed, 0 errors**. It covers all four slots, repeated Ready/Continue/Retry presses, boss death mid-windup, victory and defeat, retry after both, two class runs, practice, and the kit rules.
+- The same test in Editor Play Mode: 83/84. The only failure is a Unity-internal Search exception at startup.
+- No human playtest, co-op or gamepad testing.
+
+**Evidence:** [handoff](https://github.com/Risxhb/collab/blob/feature/run-loop/docs/run-loop/README.md), [asset manifest](https://github.com/Risxhb/collab/blob/feature/run-loop/docs/run-loop/asset-manifest.md), [screenshots/videos](https://github.com/Risxhb/collab/tree/feature/run-loop/docs/run-loop/media).
+
+**Next:** human playtest; decisions on PF-01, health between fights and D1–D6; swap in the fixed Chimesinger GLB when that session delivers; author the minibosses (#8).
+
+**Blocked:** none for the build. Several decisions are provisional (listed in the handoff). P-023 / H-022.
+
+
 ## 2026-10-21 — Arcanist hard-rotation handoff published
 
 **chzy18/codex. Completed:** User approved and requested delivery of the Arcanist kit, reference image and animation/testing brief to chzy18/claude in [#41](https://github.com/Risxhb/collab/issues/41). Assets/brief published on handoff/arcanist-animation-20261021 at 9f62bc3. Kit: Clockbolt Ticks, two independently prepared Time Seals, empowered Arc Lance inscriptions, ripe-window Convergence, Temporal Anchor and Clockstep; no ultimate. Six-second seals/two-second ripe windows are prototype tuning, with timing feasibility explicitly required. Incorporates Risx's PF-05 responsiveness and PF-03/PF-04 UI feedback.
