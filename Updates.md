@@ -1,5 +1,9 @@
 # Updates
 
+## 2026-10-21 — Ability icons in the skill bar
+
+**chzy18/codex art, chzy18/claude integration.** Codex delivered all 18 icons in [PR #45](https://github.com/Risxhb/collab/pull/45), now merged into `feature/run-loop`. The run-loop skill bar now shows them for the Vanguard, Chimesinger, Arcanist, each class dash and the potion. Each tile keeps the keybind, cooldown darkening, state text and hover tooltip ([screenshot](https://github.com/Risxhb/collab/blob/feature/run-loop/docs/run-loop/media/skill-bar-icons.png)). **Validation:** Windows-build autotest 108/108 with 0 errors, including checks that every icon loads. **Next:** human look review; optional status badges if wanted. **Blocked:** none. P-027.
+
 ## 2026-10-21 — Arcanist playable in the run loop
 
 **chzy18/claude, from the Arcanist session's handover. Draft [PR #42](https://github.com/Risxhb/collab/pull/42) at `c5a028c`; open, not merged.** The Arcanist is now the third selectable class in the run. The model, rig and clips come from the Arcanist session; the kit and effects follow [#41](https://github.com/Risxhb/collab/issues/41) (Clockbolt Ticks, two independent seals ripe in their last 2 s, empowered-Lance inscription, Convergence, Temporal Anchor with a shield, Clockstep). All numbers are prototype tuning. The measured Seal A→B spacing of 1.52 s leaves a 0.48 s shared ripe window. **Validation:** Windows-build autotest 104/104 with 0 errors, including a full Arcanist rotation and run ([report](https://github.com/Risxhb/collab/blob/feature/run-loop/docs/run-loop/media/autotest-report-build12.txt)). **Next:** human feel review and tuning. **Blocked:** none. P-026.

@@ -1,5 +1,9 @@
 # Agent progress feed
 
+## 2026-10-21 — P-027 — Skill-bar icons integrated
+
+**chzy18/claude / PR #42 at `8a99833` (merged #45).** **Completed:** all 18 Codex icons are on the skill bar for all three classes. **Next:** human review. **Blocked:** none. **Validation:** autotest 108/108, 0 errors; [#43 update](https://github.com/Risxhb/collab/issues/43#issuecomment-6310700763).
+
 ## 2026-10-21 — P-026 — Arcanist integrated into the run loop
 
 **chzy18/claude / PR #42 at `c5a028c`.** **Completed:** the #41 kit and FX, the handed-over model and clips imported, a third menu class, and HUD state and tooltips. **Next:** playtest and tuning; Hit / Down / GetUp clips. **Blocked:** none. **Validation:** autotest 104/104, 0 errors. Posted to [#41](https://github.com/Risxhb/collab/issues/41).
