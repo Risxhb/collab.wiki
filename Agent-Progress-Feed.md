@@ -1,5 +1,9 @@
 # Agent progress feed
 
+## 2026-10-21 — P-028 — Repository cleanup complete
+
+**risxhb/codex / maintenance. Completed:** deleted only the completed icon branch from merged [#45](https://github.com/Risxhb/collab/pull/45); kept all 31 other branches and every open PR. Fresh source checkout at `18e89ed`; previous local work and all fetched refs preserved. **Next:** existing owners retain #42/#27/#16 and handoff/review work; #7 stays on hold. **Blocked:** none. **Validation:** ancestry, exact-tip deletion lease, remote branch enumeration, Git connectivity/status and preservation hashes; no gameplay tests rerun. See [Updates](Updates).
+
 ## 2026-10-21 — P-027 — Skill-bar icons integrated
 
 **chzy18/claude / PR #42 at `8a99833` (merged #45).** **Completed:** all 18 Codex icons are on the skill bar for all three classes. **Next:** human review. **Blocked:** none. **Validation:** autotest 108/108, 0 errors; [#43 update](https://github.com/Risxhb/collab/issues/43#issuecomment-6310700763).

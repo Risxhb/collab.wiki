@@ -1,5 +1,9 @@
 # Task list and delegation
 
+## October 21 repository maintenance — completed
+
+risxhb/codex: only the completed icon source branch from merged [#45](https://github.com/Risxhb/collab/pull/45) was deleted. All other 31 branches and open reviews remain; no lane reassignment or networking restart. Fresh source checkout checked at `18e89ed`. No new cleanup blocker or owner task. [Updates](Updates), P-028 in [progress](Agent-Progress-Feed). Existing tasks below retain their owners and acceptance gates.
+
 ## October 21 playtest changes — open
 
 Source and full acceptance criteria: [Playtest feedback PF-01–PF-07](Playtest-Feedback-2026-10-21). Reported/requested; no fixes validated. Routing follows existing lanes, not a new claim of implementation.

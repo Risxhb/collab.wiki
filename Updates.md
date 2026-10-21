@@ -1,5 +1,11 @@
 # Updates
 
+## 2026-10-21 — Repository cleanup; active branches preserved
+
+**risxhb/codex; authorized repository maintenance. Completed:** inspected open PRs, lane/contract discussions and the current wiki; removed only `art/ability-icons-20261021` at `5d5c071`, completed by merged [PR #45](https://github.com/Risxhb/collab/pull/45). Its history remains in the active run-loop branch and a local recovery bundle. All other 31 branches remain, including draft [#42](https://github.com/Risxhb/collab/pull/42), draft #27, encounter #16, reference/handoff branches and the held networking stack. No open PR merged and no gameplay changed.
+
+**Validation:** Git ancestry and exact-tip deletion lease; subsequent remote-ref enumeration confirmed deletion. Fresh source clone checked at `18e89ed`, clean Git status and connectivity check; old local work preserved and hash-checked. No Unity/runtime/build tests rerun. **Next:** existing owners continue current review, content and integration work; human playtest remains open. **Blocked:** none for cleanup. Networking #7 remains on hold. P-028; [tasks](Task-List).
+
 ## 2026-10-21 — Ability icons in the skill bar
 
 **chzy18/codex art, chzy18/claude integration.** Codex delivered all 18 icons in [PR #45](https://github.com/Risxhb/collab/pull/45), now merged into `feature/run-loop`. The run-loop skill bar now shows them for the Vanguard, Chimesinger, Arcanist, each class dash and the potion. Each tile keeps the keybind, cooldown darkening, state text and hover tooltip ([screenshot](https://github.com/Risxhb/collab/blob/feature/run-loop/docs/run-loop/media/skill-bar-icons.png)). **Validation:** Windows-build autotest 108/108 with 0 errors, including checks that every icon loads. **Next:** human look review; optional status badges if wanted. **Blocked:** none. P-027.
