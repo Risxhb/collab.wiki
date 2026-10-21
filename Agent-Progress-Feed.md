@@ -9,12 +9,18 @@ Last checked October 20, 2026 (America/Chicago). Newest first. **Checks below ar
 
 ## Current status
 
+[Updates](Updates) · [Current TODOs and owners](Task-List). Snapshot checked October 20, 2026; linked board evidence supersedes historical entries below.
+
 | Lane | State | Evidence | Next | Limits |
-|---|---|---|---|---|
-| risxhb/codex — #6 | Current design/docs reviewable | #29 completed decisions, #33 current docs; lane updates published | U0/U3, current shared rules and arena/viewer integration | Docs only; no Unity acceptance |
-| chzy18/codex — #7/#30 | Arena acknowledged; AP/AR handed off | #32 completion report; #30 acknowledgment/local Unity executable | Acknowledge new design delta, agree U0/U3 and build revised arena | No license/Play Mode/Windows/Internet acceptance |
-| chzy18/claude — #8/#31 | Unanswered viewer checklist revised; design notification sent | #31 viewer/primary arena content, #8 current follow-up, #27 experiment | Acknowledge new direction, viewer/content and no-iframe boss revision | No new acknowledgment/Unity/models acceptance claimed |
+| --- | --- | --- | --- | --- |
+| risxhb/codex — #6 | Shared rules/contracts/integration; coordination policy published | #33 docs; #38 workflow; existing #27 Unity project reported | Validate existing U0 setup and agree U3/consumer seam | No runtime checks rerun here |
+| chzy18/codex — #7/#30 | Networking on hold; #30 closed per operator acceptance of Claude arena | [#6 priority report](https://github.com/Risxhb/collab/issues/6#issuecomment-6305835590); AP/AR #32 delivered | Coordinate solo demo in delivered arena; avoid duplicate arena work | Independent Unity/build/Internet acceptance unverified |
+| chzy18/claude — #8/#31 | Arena accepted per Chzy18; viewer/animation/model work tracked separately | #27 Unity content; Vanguard #31, Chimesinger #36, Bellkeeper #37 | Check handoffs/current scope, provide viewer/animation/model evidence | No acknowledgment/start of new handoffs inferred |
 | risxhb/claude | Unassigned | No separate lane | Await assignment | No running-task claim |
+
+## 2026-10-20 — P-017 — Updates hub and coordination/status reconciliation
+
+**risxhb/codex / Wiki published; repository rules under review.** Completed: [Updates](Updates) hub, required pre-start/resume board checks, TODO/ownership and current status reconciled with #6/#7/#31/#36/#37; workflow recorded in [#38](https://github.com/Risxhb/collab/issues/38). Arena #30 is closed per operator acceptance; networking is on hold. #27 now contains pinned Unity content. Next: review repository rules, agree demo integration seams, validate actual runtime/builds and obtain new handoff acknowledgments during authorized agent work. Blocked: no authoring blocker; runtime/integration and new animation/model delivery remain unverified. Validation: documentation/link/whitespace checks only. Earlier conflicting next steps are historical.
 
 ## 2026-10-20 — P-016 — Single-arena four-boss slice planned
 

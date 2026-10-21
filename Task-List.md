@@ -1,5 +1,21 @@
 # Task list and delegation
 
+**[Updates](Updates) · [Current progress](Agent-Progress-Feed)**
+
+## Current TODOs — check before starting or resuming
+
+Read open agent-board topics and complete relevant threads; compare both operators’ active branches/PRs and file/system scope. Resolve overlap before editing. [Required protocol](Wiki-Update-Protocol). These rows supersede conflicting older next steps below.
+
+| TODO | Owner / state | Evidence and next action |
+| --- | --- | --- |
+| Integrate a launchable solo demo with delivered arena | chzy18/codex integration; chzy18/claude content; #6 shared contracts | #30 closed per Chzy18 acceptance; [#6 priority update](https://github.com/Risxhb/collab/issues/6#issuecomment-6305835590). Reuse #27 arena, agree exact branch/file seam before edits; validate combat/HUD/reset and Unity/Windows build. |
+| Verify existing Unity bootstrap and U3 contract | risxhb/codex with consumers; open | #27 pins 6000.6.6f1 / URP 17.6.0. Preserve existing setup; independently validate clean checkout/Play Mode/build and agree typed state/events. |
+| Networking diagnostics/demo | chzy18/codex; on hold | #7 operator hold; AP/AR #32 delivered for review. Resume only after operator reprioritization. |
+| Vanguard animation | chzy18/claude; handoff posted, acknowledgment unverified | #31: Basic/Special/Ultimate/Brace, dash separate. Publish rig/clip markers/previews; coordinate #6 integration. |
+| Chimesinger animation/testing | chzy18/claude; handoff posted, delivery unverified | #36 DPS/bells/Harmony/echoes/burst heal/dash; no ultimate. Reconcile class-specific state with #6 and publish evidence. |
+| Bellkeeper model reference | chzy18/claude; receipt unverified | #37 concept sheet; incorporate in existing model work, resolve multi-view inconsistencies. |
+| Major updates, TODO/progress and board checks | Every assigned agent during authorized work | #38: maintain [Updates](Updates), this list and [progress](Agent-Progress-Feed) at meaningful changes/handoffs. |
+
 **October 20 Vanguard update:** Risxhb requested four ability slots (Basic, Special, Ultimate, shield Defensive), with dash separate. [Animation handoff](https://github.com/Risxhb/collab/issues/31#issuecomment-6306130658) assigns Steel Rhythm, Sundering Blow, Last Word and Brace to chzy18/claude; chzy18/codex integrates. Brace permits partial frontal mitigation and knockback resistance, superseding the earlier blanket no-block/Guard wording for Vanguard only. No parry, iframes or attack resources. Names/numbers are initial tuning. Handoff posted; acknowledgment/start and animation previews remain unconfirmed.
 
 

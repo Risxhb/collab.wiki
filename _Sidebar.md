@@ -1,6 +1,7 @@
 ## Last Bell
 
 - [Project home](Home)
+- **[Updates](Updates)**
 - [Current game design](Game-Design)
 - [Single-arena slice plan](Single-Arena-Slice)
 - **[Human review feed](Human-Review-Feed)**

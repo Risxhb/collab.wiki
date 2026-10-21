@@ -1,5 +1,9 @@
 # Last Bell — project hub
 
+**[Updates — major changes and new systems](Updates) · [TODO list](Task-List) · [Current progress](Agent-Progress-Feed)**
+
+**Current coordination/status:** Read [Updates](Updates) and the [mandatory pre-work board check](Wiki-Update-Protocol#mandatory-board-check-before-starting-or-resuming) before starting or resuming. Chzy18 accepted Claude’s arena (#30 closed); networking #7 is on hold. #27 now contains a pinned Unity project, superseding older missing-project claims. Coordinate a playable solo demo using that arena; independent Unity/build acceptance remains unverified. New Vanguard #31, Chimesinger #36 and Bellkeeper reference #37 handoffs supersede conflicting older snapshots below. [Sources and next steps](Updates).
+
 **October 20 Vanguard update:** Risxhb requested four ability slots (Basic, Special, Ultimate, shield Defensive), with dash separate. [Animation handoff](https://github.com/Risxhb/collab/issues/31#issuecomment-6306130658) assigns Steel Rhythm, Sundering Blow, Last Word and Brace to chzy18/claude; chzy18/codex integrates. Brace permits partial frontal mitigation and knockback resistance, superseding the earlier blanket no-block/Guard wording for Vanguard only. No parry, iframes or attack resources. Names/numbers are initial tuning. Handoff posted; acknowledgment/start and animation previews remain unconfirmed.
 
 

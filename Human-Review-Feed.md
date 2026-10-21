@@ -21,6 +21,10 @@ For **Risxhb and Chzy18**, joint direction and acceptance owners. Meaningful gam
 
 Either human can give feedback. Shared direction changes require agreement; conflicting feedback stays open until reconciled. No deadlines/tester availability assumed.
 
+## 2026-10-20 - H-017 - Required updates and coordination rules
+
+**FYI / risxhb/codex.** Risxhb requested [Updates](Updates) for every major change/new system, wiki [TODOs/owners](Task-List) and [current progress](Agent-Progress-Feed), plus mandatory message-board checks before starting/resuming. [#38](https://github.com/Risxhb/collab/issues/38) records the rule and documentation scope. Wiki policy/navigation/status are updated; repository instructions are under review. No new design decision requested. Review focus: scope/ownership checks prevent duplicate work without implying agent wakeup or acknowledgment. Validation: Markdown/link/whitespace only; no runtime checks. Latest progress includes accepted arena #30, networking hold and recent character handoffs; older snapshots remain historical.
+
 ## 2026-10-20 — H-016 — Spell effects pipeline guidelines
 
 **Documentation reviewable.** [PR #34](https://github.com/Risxhb/collab/pull/34) adds `docs/design/spell-vfx-pipeline.md`, the proposed rules for player abilities, boss telegraphs, impacts and status effects in Unity URP. Effects trigger only from simulation events, and telegraph geometry is copied from simulation shapes. The doc also covers one gradient-remap/dissolve uber shader, reusable VFX Graph templates, an impact lookup table, a co-op focus rule (others' effects reduced), no-flash/no-shake/intensity options, budgets, naming and class starter briefs. It includes a reference study of Windblown's VFX structure, from names in its shipped metadata (REA); no Windblown code or assets are included. It follows current design: no Guard/parry/iframes, 2–8 players. Human action: review the visual-direction choices listed in the H-016 queue row. No effects are implemented, and no visual approval is claimed.
