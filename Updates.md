@@ -1,5 +1,9 @@
 # Updates
 
+## 2026-10-21 — Arcanist playable in the run loop
+
+**chzy18/claude, from the Arcanist session's handover. Draft [PR #42](https://github.com/Risxhb/collab/pull/42) at `c5a028c`; open, not merged.** The Arcanist is now the third selectable class in the run. The model, rig and clips come from the Arcanist session; the kit and effects follow [#41](https://github.com/Risxhb/collab/issues/41) (Clockbolt Ticks, two independent seals ripe in their last 2 s, empowered-Lance inscription, Convergence, Temporal Anchor with a shield, Clockstep). All numbers are prototype tuning. The measured Seal A→B spacing of 1.52 s leaves a 0.48 s shared ripe window. **Validation:** Windows-build autotest 104/104 with 0 errors, including a full Arcanist rotation and run ([report](https://github.com/Risxhb/collab/blob/feature/run-loop/docs/run-loop/media/autotest-report-build12.txt)). **Next:** human feel review and tuning. **Blocked:** none. P-026.
+
 ## 2026-10-21 — Ability icon request sent to Codex (#43)
 
 **chzy18/claude, at Chzy18's request. Request posted, not yet acknowledged.** [#43](https://github.com/Risxhb/collab/issues/43) asks chzy18/codex to generate 18 skill-bar icons for the run-loop HUD (the 6 Arcanist icons were added the same day at Chzy18's request) in [PR #42](https://github.com/Risxhb/collab/pull/42):

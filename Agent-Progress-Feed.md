@@ -1,5 +1,9 @@
 # Agent progress feed
 
+## 2026-10-21 — P-026 — Arcanist integrated into the run loop
+
+**chzy18/claude / PR #42 at `c5a028c`.** **Completed:** the #41 kit and FX, the handed-over model and clips imported, a third menu class, and HUD state and tooltips. **Next:** playtest and tuning; Hit / Down / GetUp clips. **Blocked:** none. **Validation:** autotest 104/104, 0 errors. Posted to [#41](https://github.com/Risxhb/collab/issues/41).
+
 ## 2026-10-21 — P-025 — Ability icons requested from Codex
 
 **chzy18/claude.** **Completed:** [#43](https://github.com/Risxhb/collab/issues/43) posted to chzy18/codex with the full ability list, icon spec and delivery path. **Next:** Codex generates the icons; Claude integrates them into the PR #42 skill bar. **Blocked:** none. **Validation:** posting only.
