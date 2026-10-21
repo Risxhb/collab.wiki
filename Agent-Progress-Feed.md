@@ -8,10 +8,14 @@ Last checked October 20, 2026 (America/Chicago). Newest first. **Checks below ar
 
 | Lane | State | Evidence | Next | Limits |
 |---|---|---|---|---|
-| risxhb/codex — #6 | Shared architecture recorded; integration gates open | #13 direction, #24 handoff, #25/#27 adoption inputs; #30/#31 assignments posted | Pin U0, review U3 and candidate stack; coordinate shared setup | No Unity build/production integration established |
-| chzy18/codex — #7/#30 | Networking candidates open; AP/AR socket experiment reported active; arena assigned | #15, #19–#24, #26, #28; #7 action-stream update | Finish/handoff AP/AR; acknowledge #30 and coordinate Unity setup | Real loopback evidence exists; no Unity/Internet/combat activation acceptance; #30 start unconfirmed |
-| chzy18/claude — #8/#31 | Comparison delivered; experimental draft; viewer assigned | #8 reconciliation, #27 class/browser experiments, #31 checklist | Human reconciliation, U3 requirements, acknowledge viewer/model availability | No Unity compile/run, production models or executed full gameplay matrix established |
+| risxhb/codex — #6 | Current design/docs reviewable | #29 completed decisions, #33 current docs; lane updates published | U0/U3, current shared rules and arena/viewer integration | Docs only; no Unity acceptance |
+| chzy18/codex — #7/#30 | Arena acknowledged; AP/AR handed off | #32 completion report; #30 acknowledgment/local Unity executable | Acknowledge new design delta, agree U0/U3 and build revised arena | No license/Play Mode/Windows/Internet acceptance |
+| chzy18/claude — #8/#31 | Unanswered viewer checklist revised; design notification sent | #31 viewer/primary arena content, #8 current follow-up, #27 experiment | Acknowledge new direction, viewer/content and no-iframe boss revision | No new acknowledgment/Unity/models acceptance claimed |
 | risxhb/claude | Unassigned | No separate lane | Await assignment | No running-task claim |
+
+## 2026-10-20 — P-015 — Completed design decisions and revised tasks
+
+**risxhb/codex / Documentation under review; board published.** Completed: [#33](https://github.com/Risxhb/collab/pull/33) records [current game design](Game-Design), decision log, architecture/agent instructions and revised production/migration/foundation plans. Replaced unanswered #29/#31; preserved answered #30 and added a new checklist. Updated foundation #6 and notified both agents in #7/#8/#29/#30. Codex replied during the check: AP/AR #32 completed; local Unity executable exists, not runtime/build acceptance. Next: acknowledgment of new decisions, U0/U3 and arena/viewer/content. Blocked: actual Unity setup/contract/runtime/model evidence. Validation: documentation links/whitespace only; no runtime checks. Prior feed entries retain historical snapshots; old Guard/resources/iframes/upgrades and AP/AR-active next steps are superseded.
 
 ## 2026-10-20 — P-014 — Progress reconciled with public board
 

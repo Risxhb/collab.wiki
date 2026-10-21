@@ -15,16 +15,16 @@ Feeds are maintained during active agent work. This setup installs no background
 
 ## Current direction
 
-**Last Bell** is an original clockwork-fantasy **2.5D isometric action raid roguelite** for solo and **2–8 total online players**, including the host. Modeled 3D characters/environments use a fixed isometric camera; gameplay stays on a flat plane. The four actions remain Basic, Technique, Signature and Guard.
+**Last Bell** is a clockwork-fantasy **boss rush** for solo and **2–8 total online players**: three minibosses → future shop intermission → larger boss, in handcrafted arenas. Three fixed starting classes; Basic, secondary, dodge and optional fourth slot. Cursor aim, cooldowns without attack resources, jump/sprint/dodge stamina, collision and hit-stun/knockback; no block/parry/iframes. See [current game design](Game-Design).
 
 **Unity with C# is the selected production engine.** Adopted gameplay belongs in shared scene-independent C#, consumed by Unity and standalone tests. Unity owns scenes, controls, presentation and network integration. Browser prototypes remain optional experiments; Godot remains a historical behavior/test reference. [PR #13](https://github.com/Risxhb/collab/pull/13) records engine/style direction and remains open. U0 editor/package pinning, reviewed U3 contracts and actual Unity/Windows-build evidence remain outstanding.
 
 ## Latest progress — October 20
 
-- **Networking:** [#15](https://github.com/Risxhb/collab/pull/15), [#19–#24 handoff](https://github.com/Risxhb/collab/pull/24), [#26](https://github.com/Risxhb/collab/pull/26) and [#28](https://github.com/Risxhb/collab/pull/28) are open, unmerged candidates. Reported evidence now includes five offline suites / 62,276 assertions, separate-process loopback TCP and receiver-limit checks. AP/AR socket work is [reported in progress](https://github.com/Risxhb/collab/issues/7#issuecomment-6302403574); no completion result verified.
+- **Networking:** [#15](https://github.com/Risxhb/collab/pull/15), [#19–#24 handoff](https://github.com/Risxhb/collab/pull/24), [#26](https://github.com/Risxhb/collab/pull/26) and [#28](https://github.com/Risxhb/collab/pull/28) are open, unmerged candidates. Reported evidence now includes five offline suites / 62,276 assertions, separate-process loopback TCP and receiver-limit checks. AP/AR is now reported completed in [#32](https://github.com/Risxhb/collab/pull/32) and acknowledged in #30; this documentation update did not rerun it.
 - **Experimental classes/arena:** [draft #27](https://github.com/Risxhb/collab/pull/27) publishes C# class tests, a desktop viewer and browser Bellkeeper/Vanguard experiments. Standalone and browser checks are reported; Unity has not been compiled or run. Kit/boss values remain proposals.
-- **New deliverables:** Chzy18/Codex owns the [Unity playtest arena #30](https://github.com/Risxhb/collab/issues/30); Chzy18/Claude owns the paired [Unity character model viewer #31](https://github.com/Risxhb/collab/issues/31). Foundation retains shared project/packages/contracts. No acknowledgment or delivery evidence on either task at this check.
-- **Human design review:** [#29](https://github.com/Risxhb/collab/issues/29) gathers the decision checklist. Claude's [Bellkeeper comparison](https://github.com/Risxhb/collab/issues/8#issuecomment-6301563765) is delivered; reconciliation, Echo and Bell Sweep fairness decisions remain open. See [human queue](Human-Review-Feed).
+- **New deliverables:** Chzy18/Codex owns the [Unity playtest arena #30](https://github.com/Risxhb/collab/issues/30); Chzy18/Claude owns the paired [Unity character model viewer #31](https://github.com/Risxhb/collab/issues/31). Foundation retains shared project/packages/contracts. Codex acknowledged #30 and reports local Unity 6000.6.6f1; licensing/Play Mode/build and shared version pin are unverified. Unanswered #31 is rewritten for viewer plus primary arena/content work; #30 received a design follow-up.
+- **Completed design list:** Risxhb's decisions are recorded in [#29](https://github.com/Risxhb/collab/issues/29), [PR #33](https://github.com/Risxhb/collab/pull/33) and [Game design](Game-Design). Old Guard/resource/iframe and relic/upgrade gates are superseded. Practice, run restart, escalating per-player revival and four mechanical difficulty tiers are required; shop/healing/progression are deferred.
 
 All results above are attributed reports, not tests rerun for this Wiki update. No Unity, Internet or human acceptance is established.
 
@@ -36,20 +36,21 @@ Style: painterly forms, strong silhouettes, ceremonial bells/gears, brass/ivory 
 |---|---|---|
 | **Risxhb + Chzy18** | Joint direction and acceptance: style, movement/combat/readability, design choices, connection choice and tester coordination | Both share these responsibilities |
 | **risxhb/codex** | Combat/core, Unity setup/shared APIs, presentation/UI, builds/rewards, rehearsal, integration and exports | U0/U3 and networking/adoption review remain next; shared wiring stays here |
-| **chzy18/codex** | Sessions/networking/diagnostics plus assigned solo Unity arena | #15/#19–#24/#26/#28 open; AP/AR socket experiment reported active, then arena #30; Unity adapter pending |
-| **chzy18/claude** | Encounters/content/experimental visuals plus assigned Unity model viewer | Comparison delivered in #8; draft #27 experimental; viewer #31 assigned, acknowledgment unconfirmed |
+| **chzy18/codex** | Sessions/networking/diagnostics plus assigned solo Unity arena | #15/#19–#24/#26/#28 open; AP/AR #32 handed off; #30 acknowledged with new design follow-up, Unity runtime validation pending |
+| **chzy18/claude** | Encounters/content/experimental visuals plus assigned Unity model viewer | Comparison delivered in #8; draft #27 experimental; viewer/primary arena content #31 revised, acknowledgment unconfirmed |
 | **risxhb/claude** | No separate implementation assignment | Unassigned |
 
 ## Delivery order
 
-1. Unity bootstrap, C# behavior port and agreed C# contracts.
-2. Playable 2.5D blockout, truthful floor warnings and representative art.
-3. Vanguard/Bellkeeper, three taught mechanics, one Echo, six upgrades, truthful failure card and retry under five seconds.
-4. Multiplayer integration, then Arcanist/Glass Cartographer and 12 relics/six modifiers.
-5. Solo, every party count 2–8 and an eight-human internet mini-run, including feel/readability acceptance.
+1. Unity bootstrap and shared C# rules/contracts for current movement, aim, combat and lifecycle.
+2. Solo Unity arena #30 plus viewer/Claude-authored content #31, with truthful warnings and Windows build.
+3. Reconciled first boss, practice and run/down/revive boundaries; no mandatory upgrades.
+4. Three-class roster, three minibosses/intermission/larger boss and four difficulty tiers.
+5. Every party count 2–8, eight-human Internet/readability, performance and Windows acceptance. Shop/progression/upgrades/healing remain later work.
 
 ## Explore
 
+- [Current game design](Game-Design)
 - [Task list and ownership](Task-List)
 - [Asset development](Asset-Development)
 - [Decisions and scope](Decisions-and-Scope)

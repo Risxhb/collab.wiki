@@ -8,20 +8,24 @@ For **Risxhb and Chzy18**, joint direction and acceptance owners. Meaningful gam
 
 | ID | Status / trigger | Human request | Evidence / next owner |
 |---|---|---|---|
-| H-012 | Review requested | Prioritize the game-design checklist: confirm, revise, prototype or defer decisions, including combat, bosses, levels, dash, talents and name | [#29](https://github.com/Risxhb/collab/issues/29); joint human review, no implementation authorization or baseline reversal implied |
-| H-009 | Comparison delivered; needs design direction | Resolve Bellkeeper structure/1–8 extension, Echo and Sweep escape policy | [Claude's comparison/options](https://github.com/Risxhb/collab/issues/8#issuecomment-6301563765); proposed Sweep is dash-escapable but not walk-escapable after lock under tested assumptions |
+| H-014 | Direction recorded; tuning/lore proposals remain | Review explicit remaining gaps when concrete evidence is ready: difficulty names, controls ambiguity, boss fairness and revive tuning | [Game design](Game-Design), [#29](https://github.com/Risxhb/collab/issues/29), [PR #33](https://github.com/Risxhb/collab/pull/33). Completed checklist is no longer an unanswered questionnaire |
+| H-009 | Spec revision before playtest | Recheck Bell Sweep with finite stamina, actual displacement/collision and no iframes; propose remaining phase/HP/top-tier choices | #8 current follow-up; old dash/guard/immunity escape assumptions cannot establish fairness |
 | H-004 | Deferred until representative scene | Agree minimum Windows hardware/performance target before final asset budgets | Foundation supplies profiles/recommendation; proposed 60 fps is not measured |
 | H-003 | Needed before internet test | Choose Hamachi, ZeroTier or direct IP and coordinate eight human testers | Network owner rechecks current limits/setup and recommends option; no paid service/Steam prerequisite approved. [#7](https://github.com/Risxhb/collab/issues/7) |
 | H-002 | Experimental preview available; Unity preview/build pending | Review direction using #27 experiments if useful; reserve Unity visual/feel acceptance for #30/#31 evidence | [Draft #27](https://github.com/Risxhb/collab/pull/27); [arena #30](https://github.com/Risxhb/collab/issues/30), [viewer #31](https://github.com/Risxhb/collab/issues/31). No production asset approval claimed |
-| H-001 | Legacy reference available; Unity acceptance waits for port | Playtest movement, guard/attack feedback, safe regions, restart and physical controller | [Legacy #10](https://github.com/Risxhb/collab/pull/10); feedback informs port, not Unity acceptance |
+| H-001 | Legacy reference available; Unity acceptance waits for port | Playtest cursor aim, stamina/jump/sprint/no-iframe dodge, hit consequences, revival and safe regions; controller support reported separately | [Legacy #10](https://github.com/Risxhb/collab/pull/10); feedback informs port, not Unity acceptance |
 
 Either human can give feedback. Shared direction changes require agreement; conflicting feedback stays open until reconciled. No deadlines/tester availability assumed.
+
+## 2026-10-20 — H-014 — Boss-rush direction completed
+
+**Direction recorded / documentation reviewable.** Risxhb completed [#29](https://github.com/Risxhb/collab/issues/29): Last Bell boss rush, three minibosses/shop intermission/main boss, three classes, cursor aim/cooldowns, jump/sprint/dodge stamina, no Guard/parry/iframes, hit-stun/knockback, practice and escalating per-player revival, four difficulties with new highest-tier mechanic. Shop functionality/upgrades/progression/healing remain deferred. [PR #33](https://github.com/Risxhb/collab/pull/33) and [Game design](Game-Design) distinguish confirmed decisions, delegated movement speeds and proposed stamina/revive/control/difficulty details. Human action: do not repeat settled checklist answers; remaining choices/feel review follow concrete spec/build evidence. No Chzy18 acknowledgment of the new design is claimed. H-012's old questionnaire and conflicting historical gameplay requests below are superseded. #30 original acknowledgment is received; new requirements posted as a follow-up, #31 unanswered task rewritten.
 
 ## 2026-10-20 — H-013 — Unity arena and viewer deliverables
 
 **Assigned / FYI; waiting for implementation evidence.** [#30](https://github.com/Risxhb/collab/issues/30) assigns Chzy18/Codex the solo Unity arena and Windows playtest build; [#31](https://github.com/Risxhb/collab/issues/31) assigns Chzy18/Claude the paired character model viewer. Foundation retains shared setup/contracts; tasks cross-review and share a scene/menu seam. No acknowledgment/start verified. Human action: no new assignment approval needed; playtest and visual review follow real Unity builds/previews. Missing actual models must be labeled placeholders.
 
-## 2026-10-20 — H-012 — Full game-design review checklist
+## 2026-10-20 — H-012 — Full game-design review checklist (superseded by H-014)
 
 **Review requested from Chzy18 and joint direction owners.** [#29](https://github.com/Risxhb/collab/issues/29) covers original priorities (combat, bosses/mobs, levels, dash, talents and final name) plus progression, loot, failure, difficulty, controls, story, technical targets and scope. Human action: identify confirmed/provisional/untested choices, changes, the next decisions for both humans, playable experiments and deferrals. The issue suggests starting with one small complete encounter before expanding content. Unity/C#, style and 1–8 scope remain the baseline; this checklist does not reverse them or launch new work.
 

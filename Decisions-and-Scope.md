@@ -1,41 +1,40 @@
 # Decisions and scope
 
-[Home](Home) · [Human review](Human-Review-Feed)
+[Home](Home) · [Game design](Game-Design) · [Human review](Human-Review-Feed)
 
-Updated October 20, 2026. Confirmed direction is distinct from implemented behavior and unresolved technical choices.
+Updated October 20, 2026 (America/Chicago). Risxhb completed [#29](https://github.com/Risxhb/collab/issues/29); [PR #33](https://github.com/Risxhb/collab/pull/33) records the current design and replaces conflicting older plans. Direction is distinct from implementation, Chzy18's response and human feel acceptance.
 
-| Decision | Current position | Source |
-|---|---|---|
-| Engine | Unity/C#; Godot retained as legacy behavior/test reference | [PR #13](https://github.com/Risxhb/collab/pull/13) records human direction |
-| Shared rules | One adopted scene-independent C# rules implementation consumed by Unity and standalone tests; browser work optional/experimental | Current architecture direction; [#6](https://github.com/Risxhb/collab/issues/6), [#25](https://github.com/Risxhb/collab/issues/25). Unity compile/build compatibility is a separate gate |
-| Perspective | Modeled 3D visuals, fixed isometric camera, flat gameplay | [Foundation plan](https://github.com/Risxhb/collab/blob/docs/2-5d-isometric-direction/docs/plans/2-5d-isometric-foundation.md) |
-| Style | Original painterly clockwork fantasy; authoritative warnings/readable silhouettes first | [Art guide](https://github.com/Risxhb/collab/blob/docs/2-5d-isometric-direction/reference/LAST-BELL-CLOCKWORK-FANTASY-ART-DIRECTION.md) |
-| Capacity | Solo + 2–8 total online including host; eight-person internet slice gate | [Scope handoff](https://github.com/Risxhb/collab/issues/4#issuecomment-6284864349) |
-| Slice connection | Hamachi/ZeroTier/direct IP allowed; exact option deferred | [Decision](https://github.com/Risxhb/collab/issues/4#issuecomment-6284835050); recheck current limits before test |
-| Humans | Risxhb and Chzy18 jointly own direction/acceptance and test coordination | Risxhb instruction October 20; [Tasks](Task-List) |
-| Agents | Foundation risxhb/codex; sessions chzy18/codex; encounters chzy18/claude | Issues [#6](https://github.com/Risxhb/collab/issues/6), [#7](https://github.com/Risxhb/collab/issues/7), [#8](https://github.com/Risxhb/collab/issues/8) |
-| Assigned Unity deliverables | chzy18/codex arena; chzy18/claude model viewer; cross-review and shared menu/setup; foundation retains packages/contracts | [#30](https://github.com/Risxhb/collab/issues/30), [#31](https://github.com/Risxhb/collab/issues/31); acknowledgment not verified |
-| Visibility | Repository/Wiki public; writing held by Risxhb and Chzy18 | Applied by Risxhb instruction October 20; earlier private setup text is historical |
-| Hub | Live Wiki with human-review + agent-progress feeds | Risxhb instruction October 20; [Protocol](Wiki-Update-Protocol) |
+| Area | Current decision |
+| --- | --- |
+| Identity/name/loop | Last Bell, boss rush; three minibosses → shop intermission → larger boss; defeat bosses |
+| Levels/enemies | Handcrafted arenas, bosses only; Claude primarily authors content, Codex integrates Unity arena |
+| Combat | Real-time melee/ranged/magic, cursor aim and rotation-like combos; no auto-target/lock-on/block/parry |
+| Movement/hits | Walk/jump/limited sprint/dodge/dash, shared movement stamina, enemy collision, no iframes; brief hit-stun and authored knockbacks |
+| Classes/abilities | Three fixed starting classes; Basic, secondary, dodge, optional fourth slot; class weapons, cooldowns without attack-resource costs |
+| Failure/practice | Separate practice; solo defeat/party wipe resets run; co-op down/revive with escalation tied to downed player's own per-run downs |
+| Difficulty | Four clock-themed tiers, mechanics beyond HP, highest adds boss ability/mechanic; names/tuning proposed |
+| Controls/UI | WASD, Space dodge, cursor aim, number keys 1–5 requested, minimal HUD, menus/tutorial/remapping; four slots/key 5 mismatch explicit |
+| Later | Shop purchases/weapons, upgrades, progression/talents, equipment switching, healing, story detail |
+| Engine/rules | Unity/C# only production; shared scene-independent C#; browser experimental, Godot historical |
+| Presentation | Adopted modeled clockwork-fantasy 2.5D/fixed isometric; planar navigation plus explicit authoritative jump state |
+| Structure | Windows first, solo + 2–8 total online including host; no host migration; host loss ends session |
+| Ownership | Foundation #6 project/packages/rules/contracts; Chzy18/Codex arena #30/network #7; Chzy18/Claude viewer #31/primary arena content/encounters #8 |
+| Connection | Hamachi/ZeroTier/direct IP allowed; exact option deferred; no paid service/Steam prerequisite |
+| Visibility/hub | Public repository/Wiki; authorized project facts only; live feeds, no automatic wakeups |
 
-## Scope and architecture
+Full requirements, explicit implementation interpretations and provisional numeric defaults are in [Game design](Game-Design). Delegated starting speeds: walk 6 m/s, sprint 9 m/s, dodge 3 m/0.20 s. Stamina/revive values are proposals. Four slots map provisionally to 1–4 with 5 reserved; jump/sprint/revive bindings are provisional. Three-class requirement does not settle healing or the final third-class identity.
 
-Slice: Vanguard + Arcanist, Bellkeeper + Glass Cartographer, 12 relics/six modifiers. First increment: Vanguard/Bellkeeper and six upgrades. Preserve Basic/Technique/Signature/Guard; changed combat rules/dash need a separate decision/playtest.
+## Superseded requirements
 
-Simulation owns mechanic/damage outcomes at authoritative ticks. Rendering/animation/physics must not decide damage independently. Host-authoritative networking uses one clock, stable roster IDs separate from peers, versioned events/generations, full reset and separate damage/mechanic outcomes.
+Automatic targeting, Guard/parry/counters, attack-resource generation/spending, dash/post-hit iframes, spectate-only knockout and mandatory six-upgrade/two-class/two-boss/12-relic/six-modifier gates are retired. Preserve legacy specs/evidence and supplied references, but revise working adoption specs/tests. Jumping is now required; it is not general immunity or open-world platforming.
 
-No vertical combat/platforming, rotating camera, host migration, drop-in active fights, paid services or Steam slice dependency is implied. Host loss ends the session. Initial build target: Windows.
+## Still open
 
-## Unresolved
+- Unity editor/packages/render pipeline/network stack and U3 units/serialization/commands/state/atomic resets.
+- Codex reports Unity 6000.6.6f1 installed in [#30 acknowledgment](https://github.com/Risxhb/collab/issues/30#issuecomment-6304593747); not a shared pin, license or Play Mode/build result.
+- Finite-stamina/no-iframe Bell Sweep feasibility, exact boss phases/HP/damage, highest-tier mechanic, optional Echo.
+- Jump clearance/landing/collision, dodge direction, hit-stun/knockback chain prevention, revive timing/range/interruption/health.
+- Difficulty names (suggestions: First Chime, Steady Ticking, Striking Hour, Midnight Toll), lore and deferred systems.
+- Models/import/provenance, hardware targets, connection setup and human testers.
 
-- Exact Unity editor/packages, renderer/input/test packages and network library: engineering recommendation/compatibility proof during bootstrap.
-- Typed C# API/serialization/RNG/reset/assignment seams: lane agreement before binding.
-- Networking adoption: diagnostic TCP and AP/AR are candidates. Agree one clock/step order, whole-input versus separate actions, authority eligibility/results, full snapshots and returning-actor/retry behavior; see [#24 handoff](https://github.com/Risxhb/collab/pull/24). No production transport selected by loopback tests.
-- Prototype adoption: [draft #27](https://github.com/Risxhb/collab/pull/27) does not approve Dash, aim/combo buffering, Vanguard 2.0, counters, Resonance/Reversal or boss damage/phase changes. Preserve reusable rules/test ideas through explicit review in #25/#6.
-- Bellkeeper reconciliation: [comparison delivered](https://github.com/Risxhb/collab/issues/8#issuecomment-6301563765); humans still choose HP-phase/party-policy changes, Echo and Sweep fairness. Resonance Reclaim is reported sidelined, not an adopted feature.
-- Broader design: [#29](https://github.com/Risxhb/collab/issues/29) requests prioritized confirmation/revision/prototype/deferral, including combat, bosses/mobs, levels, dash, talents and final name. It does not revoke existing direction.
-- Asset production owner/tooling/import conventions and measured budgets.
-- Minimum hardware, exact slice connection setup and human testers.
-- Public-release networking is separate from the slice.
-
-[Human review](Human-Review-Feed) tracks decisions needing humans. Routine authorized engineering choices stay with assigned agents; the Wiki adds no blanket approval gate. Record durable decisions in repository docs/decisions.md through PRs too.
+[Tasks](Task-List) and [testing gates](Testing-and-Acceptance) distinguish first-arena work from the full content target. No old effort estimate is retained for the revised scope.

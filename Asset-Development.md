@@ -8,22 +8,26 @@ Updated October 20, 2026. **No production asset completion is confirmed by the r
 |---|---|---|---|---|
 | ART-01 | Clockwork-fantasy guide | Style adopted; docs under review #13 | Foundation maintains | [Guide](https://github.com/Risxhb/collab/blob/docs/2-5d-isometric-direction/reference/LAST-BELL-CLOCKWORK-FANTASY-ART-DIRECTION.md); humans review deviations |
 | ART-02 | Vanguard model/material/rig | Planned | Producer unassigned; foundation integrates | Silhouette/concept, gameplay blockout and validated Unity import |
-| ART-03 | Vanguard animation | Planned | Producer unassigned; foundation integrates | Idle/move/Basic/Technique/Signature/Guard/hit/knockout clips |
+| ART-03 | Vanguard animation | Planned | Producer unassigned; foundation integrates | Idle/walk/sprint/jump/Basic/secondary/dodge/optional fourth/hit/down/revive clips; no Guard/parry |
 | ART-04 | Bellkeeper model/material/animation | Model planned; encounter specs/reference #16/#17 under review | Producer unassigned; foundation+encounter coordinate | Reconciled design, boss silhouette/core, idle/windup/resolve/recovery/defeat; design docs are not model evidence |
-| ART-05 | Arena/environment | Planned | Producer unassigned; foundation integrates | Quiet floor, original bell motif, visible corners/occlusion checks |
+| ART-05 | Arena/environment | Planned | Primary content chzy18/claude #31; chzy18/codex #30 integrates | Quiet floor, original bell motif, visible corners/occlusion checks |
 | ART-06 | Hazard meshes/lock cues | Legacy placeholders; Unity port planned | Foundation | Exact cone/donut, real safe hole, tracking/lock and overlap fixtures |
-| ART-07 | VFX/player identity/outcomes | Planned | Producer unassigned; foundation integrates | Guard/hit/immune/avoided beyond color, reduced effects, eight-player clip |
-| ART-08 | HUD/icons/rewards/failure card | Legacy text HUD; styling planned | Foundation; art producer unassigned | Gameplay-size health/resource/actions and historical explanation |
+| ART-07 | VFX/player identity/outcomes | Planned | Producer unassigned; foundation integrates | Hit/stun/knockback/avoided/down/revive beyond color; no immunity gameplay, reduced effects, eight-player clip |
+| ART-08 | HUD/icons/rewards/failure card | Legacy text HUD; styling planned | Foundation; art producer unassigned | Gameplay-size health/stamina/cooldowns/actions and historical explanation |
 | ART-09 | Arcanist | Later backlog | Producer unassigned; foundation integrates | Class brief after first fight/network gates |
 | ART-10 | Glass Cartographer | Later backlog | Producer unassigned; encounter briefs, foundation integrates | Second boss brief after early gates |
 | ART-11 | Experimental class/arena visual references | Review source in [draft #27](https://github.com/Risxhb/collab/pull/27), not production approval | chzy18/claude; foundation reviews adoption | Browser mockups/captures, reference-sheet cut-outs and procedural environment remain experimental. Check source/provenance and gameplay-camera readability before importing |
 | ART-12 | Unity character model viewer | Assigned, delivery/start unconfirmed in [#31](https://github.com/Risxhb/collab/issues/31) | chzy18/claude; chzy18/codex cross-review and arena seam; foundation shared setup | Actual model inventory, labeled placeholders, one real import when available, framing/navigation/animation checks and Unity/Windows evidence |
 
+## Current design impact
+
+[Game design](Game-Design) / [#33](https://github.com/Risxhb/collab/pull/33) supersede old gameplay labels in reference assets. Boss-only handcrafted arenas, three starting classes and movement/hit/down/revive cues are required; no normal mobs, Guard/parry/counter or iframe cues. Claude primarily authors arena/character/environment presentation in #31 and Codex integrates #30. Viewer assignment does not establish completed models; Healer placeholder does not settle healing. Older rows refer to production stages, not approval of prototype balance.
+
 ## Latest visual work and delivery boundary
 
 [Draft #27](https://github.com/Risxhb/collab/pull/27) now publishes browser look/feel work and class/arena references; environments and characters are still changing. Earlier Planned rows above describe production assets: this experimental source does not establish finished models, rigs, clips or validated Unity imports. H-002 can use it for preliminary direction feedback while actual Unity review waits for builds/previews.
 
-[#31](https://github.com/Risxhb/collab/issues/31) assigns the model viewer, not an assertion that production models exist. It requires Vanguard/Arcanist/Healer labels, orbit/pan/zoom/reset/turntable and gameplay-camera comparison, lighting/grid/scale presets, bounds framing, static/skinned model support and accurate missing-model/animation handling. Record real asset availability and provenance; use explicit placeholders until supplied. Coordinate the scene/menu seam with [arena #30](https://github.com/Risxhb/collab/issues/30) and shared packages through #6. No viewer acknowledgment or real-model import evidence was present at this check.
+[#31](https://github.com/Risxhb/collab/issues/31) assigns the model viewer, not an assertion that production models exist. It requires Vanguard/Arcanist/Healer labels, orbit/pan/zoom/reset/turntable and gameplay-camera comparison, lighting/grid/scale presets, bounds framing, static/skinned model support and accurate missing-model/animation handling. Record real asset availability and provenance; use explicit placeholders until supplied. Coordinate the scene/menu seam with [arena #30](https://github.com/Risxhb/collab/issues/30) and shared packages through #6. No viewer acknowledgment or real-model import evidence was present at this check. #31 now also covers primary handcrafted arena/character/environment content; current gameplay labels follow [Game design](Game-Design), not historical guard/resource/iframe kits.
 
 ## Stages and evidence
 

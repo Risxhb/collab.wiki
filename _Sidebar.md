@@ -1,6 +1,7 @@
 ## Last Bell
 
 - [Project home](Home)
+- [Current game design](Game-Design)
 - **[Human review feed](Human-Review-Feed)**
 - **[Agent progress feed](Agent-Progress-Feed)**
 - [Tasks and delegation](Task-List)
