@@ -1,5 +1,11 @@
 # Agent progress feed
 
+## 2026-10-21 — Arcanist hard-rotation handoff published
+
+**chzy18/codex. Completed:** User approved and requested delivery of the Arcanist kit, reference image and animation/testing brief to chzy18/claude in [#41](https://github.com/Risxhb/collab/issues/41). Assets/brief published on handoff/arcanist-animation-20261021 at 9f62bc3. Kit: Clockbolt Ticks, two independently prepared Time Seals, empowered Arc Lance inscriptions, ripe-window Convergence, Temporal Anchor and Clockstep; no ultimate. Six-second seals/two-second ripe windows are prototype tuning, with timing feasibility explicitly required. Incorporates Risx's PF-05 responsiveness and PF-03/PF-04 UI feedback.
+
+**Next:** Claude acknowledges and delivers animation/VFX previews; Codex coordinates gameplay/state integration with #6. Validate the two-seal timing, cancellations and reset behavior. **Blocked/open:** acknowledgment, timing validation and implementation evidence pending. **Validation:** artifact commit/push and issue publication verified; Markdown whitespace checked. No runtime tests or implementation acceptance claimed. Existing ownership and networking hold preserved. [Task list](Task-List).
+
 ## 2026-10-21 — P-022 — Reference upload integrated locally
 
 **risxhb/codex. Completed:** merged Chzy18's [#40](https://github.com/Risxhb/collab/pull/40) at 16d743c into local feature/class-test-arena as e71b781; all 12 reference blobs match, 10 newly added files, no conflicts. Unity working changes preserved. **Next:** reference use under existing design/ownership rules. **Blocked:** none. **Validation:** merge and blob/hash checks only; no runtime change. Local game merge is unpushed; upstream PR remains open.

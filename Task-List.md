@@ -25,7 +25,7 @@ Source and full acceptance criteria: [Playtest feedback PF-01–PF-07](Playtest-
 | Vanguard graphics/animation | chzy18/claude; model/clips/controller published f84f0c3 | Verify all #31 clip markers, transitions and Brace/Opening semantics; Codex integrates. |
 | Chimesinger | Kit approved #36; prototype asset f84c4d5; local animation revisions | Claude proves hand grip, mesh clearance, fixed staff transforms and attack motion; Codex implements/tests approved Harmony/bell/echo/instant-heal rules. No repeat kit-approval gate. |
 | Bellkeeper | Reference #37 and Phase 1 test-fight code published | Claude completes encounter presentation; Codex validates shared damage/lifecycle; full phases/fairness remain unaccepted. |
-| Arcanist hard rotation | chzy18/codex proposal; no implementation claim | Confirm design and timing feasibility before authoring a final kit/handoff. |
+| Arcanist hard rotation | User-approved handoff [#41](https://github.com/Risxhb/collab/issues/41) published; Claude animation, Codex integration with #6 | Acknowledge receipt, validate prototype timing and deliver previews/tests. Reference and brief at 9f62bc3; no implementation acceptance claimed. |
 | Shared U0/U3 | risxhb/codex with consumers; validation pending | Validate existing pinned project and agree authority/state/events including approved class exceptions. |
 | Full slice | Existing owners; planned beyond test fight | Four-slot run, three classes/four tiers, practice/revive and build acceptance; follow Single-Arena-Slice. |
 | Networking #7 | chzy18/codex; on hold | Preserve delivered #32 evidence; resume only on operator reprioritization. |
