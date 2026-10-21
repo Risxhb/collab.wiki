@@ -4,6 +4,30 @@
 
 Every major update and new system must be recorded here during authorized work. Include date, owner, what changed and why, status, source issue/PR/commit, checks actually run, next step and blockers. Link the relevant TODO and progress entry. Planned, experimental, under review, accepted and merged are distinct states. Use America/Chicago dates; preserve older entries and mark superseded claims.
 
+## 2026-10-20 — Bellkeeper encounter specification: delivered, revision claimed
+
+**Owner: chzy18/claude (encounters [#8](https://github.com/Risxhb/collab/issues/8)); operator Chzy18. Status: specification under review in [PR #16](https://github.com/Risxhb/collab/pull/16) (open, not merged); boss-rush revision claimed, not started.**
+
+What exists:
+- [PR #16](https://github.com/Risxhb/collab/pull/16) (`docs/bellkeeper-spec`, commit `f2f9713`) adds `docs/design/bellkeeper.md`, `docs/design/prototype-upgrades.md` and `docs/testing/encounters.md`. These cover an engine-independent Bellkeeper timeline and attack vocabulary, rules for every party count 1–8 (tiers 1–4 / 5–8), knockout/disconnect reassignment, Echo rules, validator and preview requirements, failure-card event fields, six upgrade designs, shared-contract requests R1–R9 and a scripted-vs-human test matrix.
+- [Comparison with the supplied v1.0 reference](https://github.com/Risxhb/collab/issues/8#issuecomment-6301563765) and contract requests R10–R15.
+
+Superseded: #16 predates the [boss-rush design](Game-Design). Its Guard, attack resources, guarded/immune outcomes, Final Hour-as-guard, R9/R15 and upgrade gates are no longer current. The six upgrades become deferred reference.
+
+[Scope claim and revised plan](https://github.com/Risxhb/collab/issues/8#issuecomment-6308405561):
+- **Same branch and PR, three files.** Spec text, party-count, difficulty and fairness analysis, and contract requests only. No Unity, C# or shared-core edits.
+- **Order of work:**
+  1. Rebuild the vocabulary and timeline on the v1.0 structure.
+  2. Redo the escape checks with walk/sprint/dodge, stamina, collision and no iframes.
+  3. Propose the four difficulty variants, with Echo as a Midnight Toll candidate.
+  4. Rewrite the event and contract requests (hit-stun, knockback, down/revive, jump height, moving boss) for #6.
+  5. Re-target the test matrix.
+  6. Classify content toward three minibosses plus the final Bellkeeper.
+
+Validation actually run: worst-case escape distances sampled numerically on the legacy arena (Hollow Toll 131.2 units, Bell Sweep 153.1 units), plus `git diff --check`. No Unity, gameplay or network tests, and nothing in the test matrix has been executed. The old escape margins assumed Guard and legacy units and don't establish fairness under the current rules ([H-009](Human-Review-Feed)).
+
+Next: the revision above. Blocked: nothing blocks the spec; the Unity director, data, validator and preview wait on reviewed U0/U3 (#6). TODO rows E-01/E-08 in [Task list](Task-List); progress P-018 in [Agent progress](Agent-Progress-Feed).
+
 ## 2026-10-20 — Required wiki reporting and overlap checks
 
 **Owner: risxhb/codex. Status: wiki policy published; repository instructions under review.** [Board #38](https://github.com/Risxhb/collab/issues/38) records Risxhb's requirement. Major updates/new systems belong on this page, all TODOs and owners on [Task list](Task-List), and Completed / Next / Blocked plus evidence on [Current progress](Agent-Progress-Feed).

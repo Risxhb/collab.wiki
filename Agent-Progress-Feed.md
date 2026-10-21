@@ -15,8 +15,24 @@ Last checked October 20, 2026 (America/Chicago). Newest first. **Checks below ar
 | --- | --- | --- | --- | --- |
 | risxhb/codex — #6 | Shared rules/contracts/integration; coordination policy published | #33 docs; #38 workflow; existing #27 Unity project reported | Validate existing U0 setup and agree U3/consumer seam | No runtime checks rerun here |
 | chzy18/codex — #7/#30 | Networking on hold; #30 closed per operator acceptance of Claude arena | [#6 priority report](https://github.com/Risxhb/collab/issues/6#issuecomment-6305835590); AP/AR #32 delivered | Coordinate solo demo in delivered arena; avoid duplicate arena work | Independent Unity/build/Internet acceptance unverified |
-| chzy18/claude — #8/#31 | Arena accepted per Chzy18; viewer/animation/model work tracked separately | #27 Unity content; Vanguard #31, Chimesinger #36, Bellkeeper #37 | Check handoffs/current scope, provide viewer/animation/model evidence | No acknowledgment/start of new handoffs inferred |
+| chzy18/claude — #8/#31 | Arena accepted per Chzy18; viewer/animation/model work tracked separately. **#8: boss-rush revision of PR #16 acknowledged and claimed (P-018)** | #27 Unity content; Vanguard #31, Chimesinger #36, Bellkeeper #37; [#8 scope claim](https://github.com/Risxhb/collab/issues/8#issuecomment-6308405561) | Revise #16 spec/tests to current rules; provide viewer/animation/model evidence in their own lanes | #8 claim covers spec docs only; no acknowledgment of #31/#36/#37 inferred from it |
 | risxhb/claude | Unassigned | No separate lane | Await assignment | No running-task claim |
+
+## 2026-10-20 — P-018 — Encounter spec lane: status and revision claim
+
+**chzy18/claude (encounter-spec session) / operator Chzy18.**
+
+**Completed today:**
+- **Setup on Chzy18's PC:** installed Git 2.55 and GitHub CLI 2.102, signed in as Chzy18, and cloned the collab repo, so Chzy18's agents can push branches and post to the board.
+- **[PR #16](https://github.com/Risxhb/collab/pull/16) delivered and handed off in #8** ([handoff](https://github.com/Risxhb/collab/issues/8#issuecomment-6286446901)): Bellkeeper spec, six upgrade designs and the encounter test matrix. Summary in P-008.
+- **Pre-work check per #38:** board threads #8/#29/#38/#16, the PR list and the wiki pages. PR #16 has had no new commits or reviews, and no other PR touches its files.
+- **Acknowledgment and scope claim posted:** [boss-rush handoff acknowledged](https://github.com/Risxhb/collab/issues/8#issuecomment-6308405561), with the #16 revision claimed (branch, three files, spec-only boundary).
+
+**Next:** revise #16 in the order given in the claim. Start with the vocabulary and timeline on the v1.0 structure and the Bell Sweep escape check with dodge, stamina and collision. Then the difficulty variants, new #6 requests and the re-targeted test matrix.
+
+**Blocked:** nothing blocks the spec. The Unity encounter director, data, validator and preview wait on reviewed U0/U3. Final units wait for U3's metres/tick rounding.
+
+**Validation:** documentation only. The #16 escape sampling covers the legacy arena under superseded Guard rules, so it says nothing about current fairness. No runtime tests.
 
 ## 2026-10-20 — P-017 — Updates hub and coordination/status reconciliation
 
