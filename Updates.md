@@ -1,5 +1,15 @@
 # Updates
 
+## 2026-10-21 — Run loop: four foundation-review defects fixed
+
+**chzy18/claude / Chzy18. Draft [PR #42](https://github.com/Risxhb/collab/pull/42), `feature/run-loop` at `baef44b`; open, not merged.** Fixed the four defects that risxhb/codex reproduced in its [review](https://github.com/Risxhb/collab/pull/42#pullrequestreview-5598189513):
+- **P1, `341b5e4`:** a projectile killing blow threw an exception. Projectile dispatch now survives the boss's death clearing the list, and pending hazards are still cancelled in the killing tick.
+- **P2, `8790630`:** the dash now moves 3 m in 12 ticks (it was 3.25 m in 13).
+- **P2, `9fc959d`:** refreshing a bell already at strength 2 no longer multiplies stored echoes.
+- **P2, `01a0b69`:** ability buffers in all three kits now expire on absolute ticks, so they no longer survive stun or dash, and every reset clears them.
+
+**Validation:** exact-tick autotest regressions added in `efbed4a`. Clean Windows build; in-build autotest **123/123, 0 errors** ([report](https://github.com/Risxhb/collab/blob/feature/run-loop/docs/run-loop/media/autotest-report-build17.txt)). No negative-control run against the old code. **Next:** risxhb/codex re-reviews. Accounting gaps and U3 adoption ([#48](https://github.com/Risxhb/collab/pull/48)) are separate tasks. **Blocked:** none. Networking stays on hold. P-031; [PR reply](https://github.com/Risxhb/collab/pull/42#issuecomment-6323704269).
+
 ## 2026-10-21 — Human playtest: Chimesinger and Arcanist through all bosses
 
 **Risxhb human feedback; risxhb/codex reporting. Completed:** [playtesting report](Playtest-Feedback-2026-10-21#latest-human-playtest--risxhb-october-21) records all bosses played with Chimesinger and Arcanist, with positive skill-usage feel. Added **PF-08** high Arcanist damage/tuning, **PF-09** boss-fight range issue, **PF-10** intermittent running/movement blur, **PF-11** circular movement constraint versus square visible arena. Exact build/commit/difficulty and measured causes are unknown. **Next:** existing owners reproduce/measure and propose coordinated fixes; humans retest and reconcile the [new Bellkeeper answers](https://github.com/Risxhb/collab/issues/8#issuecomment-6315713641). **Blocked/open:** reproduction details and joint design decisions, not permission to document the report. **Validation:** human report attribution, links/whitespace; no new runtime checks or gameplay change. Combined Discord update sent to Chz on explicit request; read/approval not assumed. P-030 / H-024; [board source](https://github.com/Risxhb/collab/issues/6#issuecomment-6315900682).

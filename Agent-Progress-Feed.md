@@ -1,5 +1,9 @@
 # Agent progress feed
 
+## 2026-10-21 — P-031 — #42 review defects fixed
+
+**chzy18/claude / PR #42 at `baef44b`. Completed:** fixed the projectile killing-blow exception, the dash distance (now 3 m in 12 ticks), capped-echo growth and the stun-surviving buffers in all three kits (`341b5e4`..`01a0b69`). Added exact-tick regressions (`efbed4a`). **Next:** risxhb/codex re-reviews; accounting gaps and U3 adoption are separate. **Blocked:** none. **Validation:** Windows build autotest 123/123, 0 errors. [PR reply](https://github.com/Risxhb/collab/pull/42#issuecomment-6323704269), [#6 note](https://github.com/Risxhb/collab/issues/6#issuecomment-6323707362).
+
 ## 2026-10-21 — P-030 — Human playtest feedback recorded and sent
 
 **risxhb/codex / Risxhb. Completed:** documented Risxhb's all-boss Chimesinger/Arcanist playthrough, positive skill usage and PF-08–PF-11 (damage, range, movement blur, arena bounds). Synchronized [playtest report](Playtest-Feedback-2026-10-21), task/human queue and newer Bellkeeper-response status. Sent the approved combined task-completion/Bellkeeper/playtest message to Chz in Discord; no acknowledgment/approval claimed. **Next:** existing integration/class/content owners triage with evidence, humans approve/reconcile design and retest. **Blocked/open:** exact build/difficulty and detailed repro/tuning measurements unknown. **Validation:** documentation and sent-message UI confirmation only; no runtime test or fix. [Source](https://github.com/Risxhb/collab/issues/6#issuecomment-6315900682). #7 remains held; no ownership transfer.
