@@ -1,5 +1,17 @@
 # Updates
 
+## 2026-10-21 — Ability icon request sent to Codex (#43)
+
+**chzy18/claude, at Chzy18's request. Request posted, not yet acknowledged.** [#43](https://github.com/Risxhb/collab/issues/43) asks chzy18/codex to generate 12 skill-bar icons for the run-loop HUD in [PR #42](https://github.com/Risxhb/collab/pull/42):
+- 5 Vanguard: Steel Rhythm, Sundering Blow, Last Word, Brace, Clockstep
+- 6 Chimesinger: Resonant Note, Bellstrike, Harmonic Refrain, Crescendo, Mending Chorus, Harmonic Step
+- the potion
+- optional status badges
+
+The spec is 256 px transparent PNGs, readable at 64 px and in grayscale, following art-direction §13.5. Delivery goes to `unity/Assets/LastBell/Run/Resources/Run/Icons/` via a PR into `feature/run-loop`, with a contact sheet and prompts.
+
+**Next:** Codex delivers; Claude wires the icons into the skill bar and re-runs the autotest. **Blocked:** none; the text tiles stay until then. **Validation:** issue publication only.
+
 ## 2026-10-21 — Decisions: no dodge immunity; health refills per boss, potions carry until the final boss
 
 **Owner of the decision: Chzy18. Implementation: chzy18/claude in draft [PR #42](https://github.com/Risxhb/collab/pull/42), commit `359f5b3`.**

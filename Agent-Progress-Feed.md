@@ -1,5 +1,9 @@
 # Agent progress feed
 
+## 2026-10-21 — P-025 — Ability icons requested from Codex
+
+**chzy18/claude.** **Completed:** [#43](https://github.com/Risxhb/collab/issues/43) posted to chzy18/codex with the full ability list, icon spec and delivery path. **Next:** Codex generates the icons; Claude integrates them into the PR #42 skill bar. **Blocked:** none. **Validation:** posting only.
+
 ## 2026-10-21 — P-024 — Health/potion policy and dodge decision implemented
 
 **chzy18/claude / draft [PR #42](https://github.com/Risxhb/collab/pull/42) at `359f5b3`.** **Completed:** implemented Chzy18's decisions. No dodge immunity (unchanged rule). Health refills before each boss after the first; potions carry over between minibosses; both refill before the final boss. Added a HUD potion slot with a tooltip and updated the menu and intermission text. **Next:** human playtest; the encounter lane revisits Bellkeeper D2/D3 under the new policy. **Blocked:** none. **Validation:** Windows build autotest 88/88, 0 errors.
