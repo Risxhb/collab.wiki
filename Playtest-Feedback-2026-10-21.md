@@ -2,6 +2,25 @@
 
 [Updates](Updates) · [Tasks](Task-List) · [Progress](Agent-Progress-Feed)
 
+## Latest human playtest — Risxhb, October 21
+
+**Human report, recorded by risxhb/codex at Risxhb's request.** [Board source](https://github.com/Risxhb/collab/issues/6#issuecomment-6315900682). Risxhb reports playing through **all bosses with Chimesinger and Arcanist**. Exact build/commit, difficulty, fight times and damage measurements were not supplied. This records actual human play, not a new automated reproduction or acceptance of all classes/difficulties/multiplayer.
+
+**Positive feedback / PF-05:** skill usage feels good for the two tested classes. This is partial human feedback on ability feel; Vanguard, all input/cancel edge cases and final balance remain unverified by this report.
+
+| ID | Human observation | Existing lane / next check |
+| --- | --- | --- |
+| PF-08 | Arcanist does a lot of damage and may need tuning. | Codex combat integration + #6, class owner input. Measure effective per-ability damage/DPS and fight duration against the intended boss HP, check accounting and rotation correctness, then propose tuning. No damage values changed or imbalance magnitude measured here. |
+| PF-09 | Range is an issue when fighting the bosses. | Codex combat integration + Claude encounter/class input. Capture class, ability, target boss, position/distance, aim and expected/actual hit; compare reach, hurtbox/body collision and readable feedback. Exact range failure/cause remains unspecified. |
+| PF-10 | Running animation and movement look blurry at times. | Claude animation/presentation + Codex rendering integration. Reproduce at the gameplay camera while running/turning; inspect animation/camera/rendering settings and compare captures. Cause is unconfirmed; do not assume motion blur, antialiasing or a rig problem. |
+| PF-11 | Movement is locked to a circle although the visible arena is square; reported boundary mismatch needs investigation. | Codex collision/#6 + Claude arena owner. Confirm intended playable ground versus decorative floor, compare visible edges with the circular movement constraint, and align bounds/cues with that decision. Recheck boss collision, edge escape and knockback after any bounds change; do not silently adopt a square collision region solely from this report. |
+
+**Done when:** existing owners provide concrete reproduction/measurements, coordinated changes where needed, actual Unity checks and a human retest. These are reported issues, not confirmed causes or delivered fixes. No new file ownership or networking restart is implied.
+
+**Pending human design reconciliation:** [Risxhb's Bellkeeper D1–D6 answers](https://github.com/Risxhb/collab/issues/8#issuecomment-6315713641) request 8 m at the same warning, doubled attack damage, D3 “leave as is”, no extra downed recovery, propose wider/more frequent AoE chains, and accept the stated party HP scaling. His preceding responses request a brief correctly timed dodge grace, carry-over health for testing and no shortened test boss HP. Chzy18's approval and D3/D5 clarification remain pending. Earlier “settled no-immunity/refill” statements below describe the prior decision/build; they do not resolve this newer human discussion. [Decision queue](Playtest-and-Decisions).
+
+**Completed:** feedback documented; combined completion/Bellkeeper/playtest message sent to Chz in Discord at Risxhb's explicit request. Delivery does not establish that Chzy18 has read or approved it. **Next:** owner triage and human response/retest. **Validation:** report attribution and documentation checks only; no gameplay code or runtime test was changed/run for this feedback entry.
+
 Recorded by **risxhb/codex**, at Risxhb's explicit request to post these changes on the wiki. Source: human playtest feedback supplied October 21, 2026 (America/Chicago). **Original report status (superseded): reported issues and requested improvements. Current October 21 status:** PF-01 settled; PF-02–PF-06 implemented for review in draft #42; PF-07 first pass. This documentation task does not claim independent reproduction or human acceptance. Exact tested build, boss attack and reproduction timings were not supplied.
 
 Existing ownership remains: chzy18/codex integrates playable combat/UI; chzy18/claude owns class animation and encounter presentation; risxhb/codex (#6) owns shared rules/contracts. Routing below follows those lanes and does not claim implementation has started.

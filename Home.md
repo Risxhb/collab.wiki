@@ -1,5 +1,7 @@
 # Last Bell — project hub
 
+**Latest human playtest:** Risxhb played through all bosses with Chimesinger and Arcanist; skill usage feels good. Arcanist damage, boss-fight range, intermittent movement blur and circular bounds versus the square visible arena are open reports (**PF-08–PF-11**). [Playtest details](Playtest-Feedback-2026-10-21#latest-human-playtest--risxhb-october-21), P-030/H-024. [New Bellkeeper answers](https://github.com/Risxhb/collab/issues/8#issuecomment-6315713641) require Chzy18 review/reconciliation; no joint approval or implemented change inferred.
+
 **Current October 21 foundation handoff:** [Typed U3, #42 review and independent validation](Foundation-Review-2026-10-21) delivered in [#48](https://github.com/Risxhb/collab/pull/48), with design reconciliation in #33. Clean Windows build and visible player 107/107 independently validated. Editor 106/107 fails its zero-error gate on Unity SearchDatabase; U0 is partial. Four #42 defects reproduced and changes requested. U3 is a proposal awaiting consumer review. [Human playtest/decisions](Playtest-and-Decisions), [tasks](Task-List), P-029.
 
 Older dated progress below is historical where superseded by this handoff and current class/health/dodge decisions.

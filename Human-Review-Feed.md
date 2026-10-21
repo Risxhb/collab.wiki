@@ -1,5 +1,9 @@
 # Human review feed
 
+## 2026-10-21 — H-024 — First reported full-boss human pass for Chimesinger/Arcanist
+
+**Human feedback received / Risxhb.** Played through all bosses with both classes; **skill usage feels good**. Arcanist damage may need tuning; boss-fight range, intermittent running/movement blur and a circular boundary in a square visible arena need investigation. [Full report and PF-08–PF-11](Playtest-Feedback-2026-10-21#latest-human-playtest--risxhb-october-21). Build/commit/difficulty not supplied; Vanguard, all tiers and multiplayer are not covered. **Next:** owners reproduce/measure, then human retest. Chzy18 also needs to review [Risxhb's Bellkeeper answers](https://github.com/Risxhb/collab/issues/8#issuecomment-6315713641); dodge/D3 and D5 scope remain unresolved. Earlier H-023 no-immunity/refill recommendations describe the prior state and must be reconciled with these newer responses. Combined Discord message delivered at Risxhb's request; human read/approval remains unverified.
+
 ## 2026-10-21 — H-023 — Foundation review, playtest and decision queue
 
 **Needs human playtest / foundation reconciliation.** Use [the short checklist and consolidated decisions](Playtest-and-Decisions) for draft #42 at `18e89ed`: Brace exit, responsiveness, all three kits' icons/tooltips, death recap, feasible Arcanist timing and health/potion boundaries. Latest author handoff reports build 15 at **107/107** after old-code removal; prior 108/108 was an earlier inventory. Independent [foundation delivery #48](Foundation-Review-2026-10-21) now verifies Windows player 107/107; Editor 106/107 remains blocked on Unity SearchDatabase. Four real defects were reproduced and #42 is changes-requested. Chzy18: review #48 contracts and updated #33 before binding/merge. Human feel/readability remains open.

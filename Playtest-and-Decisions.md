@@ -1,5 +1,21 @@
 # Run-loop playtest and remaining decisions
 
+## Latest human response — pending joint reconciliation
+
+[Risxhb's posted D1–D6 answers and earlier dodge/health/HP feedback](https://github.com/Risxhb/collab/issues/8#issuecomment-6315713641) now supersede the assumption that these questions have no human answer. Chzy18's approval/changes remain pending; no implementation or joint decision is inferred.
+
+| Item | Risxhb's answer / clarification needed |
+| --- | --- |
+| D1 | **8 m, same warning.** Confirm which tier/lock windows; re-evaluate the existing wall-aware escape result against the eventual dodge rule. |
+| D2 | **Double each ability's damage.** From the discussed baseline this would be Sweep 60, Toll 50, Charge 60, marker 30, Final Toll Sweep 90; confirm baseline/scope before implementation. |
+| D3 | **“Leave as is.”** Referent remains unclear against the immediately preceding request for brief correctly timed dodge grace; do not infer a final immunity/healing rule or grace duration. |
+| D4 | **No** extra downed recovery. |
+| D5 | **Proposal:** wider AoEs and more frequent chains. Confirm whether it replaces or modifies Memory of Midnight, applicable patterns/tiers and exact sizes/cadence. |
+| D6 | Accepts **base × (1 + 0.6 × (players − 1))** from Risxhb's side. |
+| Testing health / boss HP | Requests carry-over health for testing and rejects shortened test boss HP. This differs from the latest refill implementation; exact intended base HP remains tuning. |
+
+Risxhb has also now played through all bosses with Chimesinger and Arcanist: **skill usage feels good**, while Arcanist damage, range, movement blur and circular bounds versus a square visible arena need review. [Full human report / PF-08–PF-11](Playtest-Feedback-2026-10-21#latest-human-playtest--risxhb-october-21). Build/commit/difficulty were not supplied; no full-slice/class/network acceptance is inferred. Older recommendations below remain recommendations/history where they conflict with these newer answers.
+
 October 21, 2026; foundation #6 documentation review. Current target: draft [#42](https://github.com/Risxhb/collab/pull/42), `feature/run-loop` at `18e89ed`, scene `Assets/LastBell/Run/RunArena.unity`. This checklist is prepared for humans; it records no completed human playtest. The [current handoff](https://github.com/Risxhb/collab/blob/18e89ed264eb3ba2cd0f18b50dfb7eaacc6f3149/docs/run-loop/README.md) reports build 15 **107/107**, after old-code removal. The earlier task-list snapshot's 108/108 belongs to an earlier test inventory. Independent foundation runtime evidence is recorded separately.
 
 ## Short playtest (record pass / fail / unclear)

@@ -1,5 +1,9 @@
 # Task list and delegation
 
+## Latest human playtest — PF-08–PF-11 open; PF-05 positive for two classes
+
+[Risxhb played all bosses as Chimesinger and Arcanist](Playtest-Feedback-2026-10-21#latest-human-playtest--risxhb-october-21) and says skill usage feels good. **PF-08:** Arcanist damage/tuning (combat integration + #6/class input). **PF-09:** boss-fight range (integration + encounter/class input). **PF-10:** intermittent running/movement blur (animation/presentation + rendering integration). **PF-11:** circular constraint versus square visible arena (shared collision/integration + arena owner). Existing owners retain scope; these routes are triage suggestions, not new implementation claims. **Done when:** reproduce/measure, coordinate changes, validate Unity and obtain human retest. Build/commit/difficulty/repro details remain unknown. [New Bellkeeper answers](https://github.com/Risxhb/collab/issues/8#issuecomment-6315713641) await Chzy18 review; older PF-01/refill “settled” status below is the prior implementation, not resolution of the newer human responses. No networking restart.
+
 ## October 21 foundation delivery — review and acceptance gates
 
 **risxhb/codex:** [#6 task-list delivery](Foundation-Review-2026-10-21) is published in [#48](https://github.com/Risxhb/collab/pull/48); #33 updated at ca19096. R1–R21, typed U3, class exceptions, accounting, #42 dispositions, playtest/decision queue and PR statuses are delivered for review. Windows player 107/107; Editor 106/107 on Unity Search exception, so U0 is **partially validated**. Four actual Unity defects reproduced; #42 changes requested. **Next owners:** Chzy18 reviews contracts/docs; existing Run/content owner coordinates fixes; humans execute [checklist/decisions](Playtest-and-Decisions). No automatic U3 adoption, new asset assignment, arena rebuild or networking restart. Historical rows below are superseded where this delivery provides newer evidence.
