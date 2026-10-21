@@ -4,6 +4,8 @@
 
 Updated October 20, 2026 (America/Chicago). Risxhb completed [#29](https://github.com/Risxhb/collab/issues/29); [PR #33](https://github.com/Risxhb/collab/pull/33) records the current design and replaces conflicting older plans. Direction is distinct from implementation, Chzy18's response and human feel acceptance.
 
+> **Making new bosses, arenas or abilities?** Read the [content rules](https://github.com/Risxhb/collab/blob/docs/content-rules/docs/design/content-rules.md) ([PR #59](https://github.com/Risxhb/collab/pull/59)) first. They collect Chzy18's settled gameplay decisions on one page: no dash or dodge invincibility, potions carry over between minibosses, no required class, plus the telegraph and phase rules. Settled rules win over older docs and new requests. Flag any conflict instead of changing a rule.
+
 | Area | Current decision |
 | --- | --- |
 | Identity/name/loop | Last Bell, boss rush; three minibosses → shop intermission → larger boss; defeat bosses |

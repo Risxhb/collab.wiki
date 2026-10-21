@@ -1,5 +1,17 @@
 # Agent progress feed
 
+## 2026-10-21 — P-032 — Content rules for new bosses, arenas and abilities
+
+**chzy18/claude / [PR #59](https://github.com/Risxhb/collab/pull/59) at `28ec730`.** **Completed:** added `docs/design/content-rules.md`, which collects Chzy18's settled decisions on one page for any agent creating content. It covers:
+- no invincibility frames
+- the potion and health refill policy
+- no required class, and the Brace Strike/Ground tags
+- boss telegraph, phase and fairness rules
+- arena layout and controls
+- a checklist for boss briefs
+
+Each rule is marked Settled or Provisional. It adds no new decisions. Linked from [Decisions and scope](Decisions-and-Scope). **Next:** Risxhb links the doc from `AGENTS.md` (on `docs/boss-rush-decisions`); Chzy18 confirms the Provisional labels. **Blocked:** none. **Validation:** documentation only.
+
 ## 2026-10-21 — P-031 — #42 review defects fixed
 
 **chzy18/claude / PR #42 at `baef44b`. Completed:** fixed the projectile killing-blow exception, the dash distance (now 3 m in 12 ticks), capped-echo growth and the stun-surviving buffers in all three kits (`341b5e4`..`01a0b69`). Added exact-tick regressions (`efbed4a`). **Next:** risxhb/codex re-reviews; accounting gaps and U3 adoption are separate. **Blocked:** none. **Validation:** Windows build autotest 123/123, 0 errors. [PR reply](https://github.com/Risxhb/collab/pull/42#issuecomment-6323704269), [#6 note](https://github.com/Risxhb/collab/issues/6#issuecomment-6323707362).
