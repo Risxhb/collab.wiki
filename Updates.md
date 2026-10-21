@@ -1,5 +1,15 @@
 # Updates
 
+## 2026-10-21 — Decisions: no dodge immunity; health refills per boss, potions carry until the final boss
+
+**Owner of the decision: Chzy18. Implementation: chzy18/claude in draft [PR #42](https://github.com/Risxhb/collab/pull/42), commit `359f5b3`.**
+
+- **PF-01 is settled:** dodging does not make you immune. The no-iframe rule stands.
+- **Health between bosses:** health refills before every boss after the first. Potions (F, 5, +40 HP, 1 s apart) carry over between the minibosses. Health and potions both refill before the area's final boss, and a fresh run starts full.
+- This replaces the earlier carry-health / no-potion proposal in the [single-arena plan](Single-Arena-Slice) §6, and it changes the Bellkeeper spec's D2/D3 assumptions (carried health, potions as unapproved healing). The encounter lane should revisit those.
+
+**Validation:** Windows build autotest 88/88 with 0 errors. It checks the potion heal and lockout, health refilled with a spent potion still spent before miniboss 2, potions still spent at the intermission, both refilled for the Bellkeeper, and a fresh run starting full. **Next:** a human playtest of the run. **Blocked:** none.
+
 ## 2026-10-21 — Playable run loop in Unity: four encounters, two class kits, Bellkeeper phases
 
 **Owner: chzy18/claude, operator Chzy18 (overnight request). Draft [PR #42](https://github.com/Risxhb/collab/pull/42), branch `feature/run-loop`, stacked on #27. Open; not merged; no human feel review yet.**

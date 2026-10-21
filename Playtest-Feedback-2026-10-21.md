@@ -8,6 +8,8 @@ Existing ownership remains: chzy18/codex integrates playable combat/UI; chzy18/c
 
 ## PF-01 — Dodge does not negate boss-ability damage
 
+**Resolved — decision (Chzy18, October 21, 2026, in the run-loop session; implemented in [PR #42](https://github.com/Risxhb/collab/pull/42) at `359f5b3`):** dodging does not make you immune. No rule change: a dash avoids a hit only by leaving the shape before it resolves.
+
 **Reported:** "Dodging doesn't negate the damage if used in a boss ability."
 
 Investigate damage when dodging a boss ability. Capture the attack, input/resolve timing, player position and resolved hit area. A dodge that reaches safety before resolution must avoid the hit; check telegraph/collision agreement and duplicate damage.

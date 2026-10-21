@@ -1,5 +1,9 @@
 # Agent progress feed
 
+## 2026-10-21 — P-024 — Health/potion policy and dodge decision implemented
+
+**chzy18/claude / draft [PR #42](https://github.com/Risxhb/collab/pull/42) at `359f5b3`.** **Completed:** implemented Chzy18's decisions. No dodge immunity (unchanged rule). Health refills before each boss after the first; potions carry over between minibosses; both refill before the final boss. Added a HUD potion slot with a tooltip and updated the menu and intermission text. **Next:** human playtest; the encounter lane revisits Bellkeeper D2/D3 under the new policy. **Blocked:** none. **Validation:** Windows build autotest 88/88, 0 errors.
+
 ## 2026-10-21 — P-023 — Playable run loop delivered for review
 
 **chzy18/claude / operator Chzy18 / draft [PR #42](https://github.com/Risxhb/collab/pull/42) (`feature/run-loop`, stacked on #27).**

@@ -9,7 +9,8 @@ Updated October 20, 2026 (America/Chicago). Risxhb completed [#29](https://githu
 | Identity/name/loop | Last Bell, boss rush; three minibosses → shop intermission → larger boss; defeat bosses |
 | Levels/enemies | Handcrafted arenas, bosses only; Claude primarily authors content, Codex integrates Unity arena |
 | Combat | Real-time melee/ranged/magic, cursor aim and rotation-like combos; no auto-target/lock-on/block/parry |
-| Movement/hits | Walk/jump/limited sprint/dodge/dash, shared movement stamina, enemy collision, no iframes; brief hit-stun and authored knockbacks |
+| Movement/hits | Walk/jump/limited sprint/dodge/dash, shared movement stamina, enemy collision, no iframes; brief hit-stun and authored knockbacks. **Confirmed Oct 21 (Chzy18): dodging does not make you immune** (settles PF-01) |
+| Health between bosses | **Decided Oct 21 (Chzy18):** health refills before every boss after the first; potions carry over between the minibosses; health **and** potions refill before the area's final boss. Potion values in the build: 5, +40 HP, 1 s apart (from the earlier test fight; tuning). Supersedes the single-arena plan's carry-health / no-potion proposal. |
 | Classes/abilities | Three fixed starting classes; Basic, secondary, dodge, optional fourth slot; class weapons, cooldowns without attack-resource costs |
 | Failure/practice | Separate practice; solo defeat/party wipe resets run; co-op down/revive with escalation tied to downed player's own per-run downs |
 | Difficulty | Four clock-themed tiers, mechanics beyond HP, highest adds boss ability/mechanic; names/tuning proposed |
