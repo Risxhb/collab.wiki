@@ -1,0 +1,48 @@
+PASS four real models
+PASS no combat authority in menu
+PASS supplied logo loaded
+PASS menu music plays and loops
+PASS exactly three main buttons
+PASS initial focus
+PASS keyboard right selects Settings
+PASS keyboard submit opens settings
+PASS settings traps primary input
+PASS fight continues behind settings
+PASS music slider changes live volume and persists
+PASS music slider can mute
+PASS Apply saves actual display and quality settings
+PASS resolution list opens
+PASS Escape closes settings and restores focus
+PASS gamepad submit opens settings
+PASS gamepad Back closes settings
+PASS mouse opens Settings
+PASS camera slowly orbits
+PASS bottom row fits (1920, 1080)
+PASS rendered capture menu-1920x1080.png
+PASS bottom row fits (2560, 1440)
+PASS rendered capture menu-2560x1440.png
+PASS bottom row fits (2560, 1080)
+PASS rendered capture menu-2560x1080.png
+PASS rendered capture settings.png
+PASS rendered capture party-spell-release.png
+PASS rendered capture orbit-072-degrees.png
+PASS rendered capture orbit-144-degrees.png
+PASS rendered capture orbit-216-degrees.png
+PASS rendered capture orbit-288-degrees.png
+PASS rendered capture orbit-360-degrees.png
+PASS five complete choreography loops
+PASS all four actors travel independently
+PASS casters plant without sliding during attacks
+PASS all choreography clips available
+PASS actual class and boss spell effects play
+PASS fixed actor/effect population
+PASS bounded materials over five loops
+PASS rendered capture after-five-loops.png
+PASS duplicate start guarded
+PASS Start enters existing class/map selection
+PASS menu music stops when starting run
+PASS fresh session starts through existing API
+PASS return creates one clean choreography
+PASS return creates one menu music source
+PASS zero runtime errors
+RESULT: 47 passed, 0 failed

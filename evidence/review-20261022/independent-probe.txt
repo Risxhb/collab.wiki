@@ -1,0 +1,6 @@
+INDEPENDENT FIX VERIFICATION: disposable diagnostic; passing means the four original reproductions now satisfy corrected expectations.
+PASS: dash totals 3m with no 13th displacement | expected=3m; after13steps=3.0000m/13ticks; stamina=70.00
+PASS: echo stops amplifying at strength cap | seeded capped strength=2/echo=20; refreshed=20,20; capped expectation=20,20
+PASS: stale buffer cannot activate after stun | elapsed=16 ticks; ticksPastExpiryAfter15=6; actionAfterRecovery=None; TTL=9
+PASS: projectile killing blow safe and clears all | bossDead=True; remainingProjectiles=0; exception=none
+Failed correction checks: 0

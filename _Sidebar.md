@@ -19,3 +19,5 @@
 - [Foundation review and U3 — October 21](Foundation-Review-2026-10-21)
 - [Playtest and decision checklist](Playtest-and-Decisions)
 - [Main menu — October 21](Main-Menu-2026-10-21)
+
+- [October 22 independent validation](Independent-Validation-2026-10-22)

@@ -1,0 +1,425 @@
+RESULT: ALL PASSED · 223 passed, 0 failed · errors logged: 0
+      Last Bell autotest · 0.1.0 · Unity 6000.6.6f1 · NVIDIA GeForce RTX 3060 · 2026-10-22 05:47
+PASS  boots into the menu on a run map (Test Map)
+PASS  map selectable: Test Map  — Assets/LastBell/Run/RunArena.unity
+PASS  map selectable: Skyward Spire  — Assets/LastBell/Run/Maps/Run_SkywardSpire.unity
+PASS  map selectable: Brass Foundry  — Assets/LastBell/Run/Maps/Run_BrassFoundry.unity
+PASS  map selectable: Verdant Chimes  — Assets/LastBell/Run/Maps/Run_VerdantChimes.unity
+PASS  map selectable: Shattered Hour  — Assets/LastBell/Run/Maps/Run_ShatteredHour.unity
+      screenshot 01_menu.png
+PASS  Vanguard skill-bar icons load (5 incl. dash)  — 5/5
+PASS  Chimesinger skill-bar icons load (6 incl. dash)  — 6/6
+PASS  Arcanist skill-bar icons load (6 incl. dash)  — 6/6
+PASS  potion icon loads
+PASS  difficulty starts at Medium in the autotest
+PASS  difficulty damage scales 0.6 / 1 / 1.3
+PASS  difficulty can be chosen in the menu
+      screenshot 02_menu_difficulty_easy.png
+PASS  Easy: practice copies the menu difficulty
+PASS  Easy: difficulty can't change outside the menu
+PASS  Easy: a 50-damage boss hit deals 30  — 100 -> 70
+PASS  Easy: retry keeps the level
+PASS  Medium: practice copies the menu difficulty
+PASS  Medium: difficulty can't change outside the menu
+PASS  Medium: a 50-damage boss hit deals 50  — 100 -> 50
+PASS  Medium: retry keeps the level
+PASS  Hard: practice copies the menu difficulty
+PASS  Hard: difficulty can't change outside the menu
+PASS  Hard: a 50-damage boss hit deals 65  — 100 -> 35
+PASS  Hard: retry keeps the level
+PASS  difficulty back on Medium for the rest of the test
+PASS  StartRun accepted once
+      screenshot 03_ready_vanguard.png
+PASS  repeated Ready starts exactly one encounter  — starts 1
+PASS  the run fights only real bosses: one fight, the Bellkeeper
+PASS  run starts at full health and potions  — hp 100, potions 5
+      screenshot 04_combat_vanguard_opening.png
+PASS  Vanguard strikes damage the boss through the kit  — 3600 -> 3104
+PASS  Steel Rhythm hit 3 granted Opening
+      clips seen: Run, SteelRhythm1, SteelRhythm2, SteelRhythm3, Idle, SunderingBlow, BraceRaise, BraceHold, BraceLower, LastWord
+PASS  Vanguard plays SteelRhythm1
+PASS  Vanguard plays SteelRhythm2
+PASS  Vanguard plays SteelRhythm3
+PASS  Vanguard plays SunderingBlow
+PASS  Vanguard plays LastWord
+PASS  Vanguard plays the Brace set
+PASS  Vanguard approved-kit clips need no placeholder
+      video frames vanguard_kit: 330
+PASS  dash before release cancels Sundering Blow without cooldown
+PASS  Last Word cooldown is running  — 37.6 s left
+PASS  empowered Sundering Blow consumes Opening and cuts Last Word by 2 s  — ult 36.33 -> 33.73
+PASS  Brace: frontal strike reduced by 60 %  — took 8 of 20
+PASS  Brace: no knockback from a mitigated hit
+PASS  Brace absorption grants Opening
+PASS  Brace: rear strike bypasses  — took 20
+PASS  one hazard instance hits at most once
+PASS  F potion heals +40 and spends one  — hp 90, potions 4
+PASS  potion lockout: no second drink within 1 s
+PASS  Bellkeeper resumes in Last Guardian after the kit checks  — Last Guardian
+PASS  Bellkeeper uses its model
+PASS  Bellkeeper 2.0 rig has the shell halves and three rings
+      screenshot 05_combat_bellkeeper.png
+PASS  phase 1 records a footprint and shows its inactive outline
+PASS  Last Guardian look: shell closed, rings compact  — shell 0°, rings 0.00 m
+      screenshot 06_bellkeeper_memory_outline.png
+      video frames bellkeeper_fight: 300
+PASS  phase 1 replays the memory as an isolated echo  — echo True, live hazards 1
+PASS  the echo warns for 90 ticks
+      screenshot 07_bellkeeper_unfinished_hour.png
+PASS  the echo resolves once and the memory is erased
+PASS  the chest opens after the echo  — recovery
+PASS  phase 2 queued and entered
+PASS  Bellkeeper plays PhaseShift on the transition  — PhaseShift
+      screenshot 08_bellkeeper_phase2.png
+PASS  Broken Hour look: shell parted, rings offset  — shell 14°, rings 0.18 m
+PASS  phase 3 queued and entered
+      screenshot 09_bellkeeper_final_toll.png
+PASS  Final Toll look: chest open, rings spread  — shell 42°, rings 0.40 m
+PASS  the Final Toll replays its March lane
+PASS  the echo stays where the March started, not on the boss  — 6.4 m
+PASS  the paired Bell Sweep resolves on the same tick as the echo  — echo 68, sweep 68
+PASS  never more than two damaging patterns at once  — 2
+      screenshot 10_bellkeeper_final_toll_pairing.png
+      screenshot 11_bellkeeper_windup.png
+PASS  bellkeeper: boss death cancels pending hazards  — 1 pending (Pendulum March) -> 0
+PASS  bellkeeper: defeated boss stops colliding
+PASS  bellkeeper: no damage after boss death  — hp 100 -> 100
+PASS  bellkeeper: nothing resolved after boss death
+PASS  Bellkeeper plays Defeat  — Defeat
+PASS  defeat erases the memory and every hazard
+      screenshot 12_bellkeeper_defeat.png
+PASS  defeat opens the chest fully  — shell 70°
+PASS  victory after the Bellkeeper, the run's only encounter  — victory True, cleared 1, starts 1, ends 1
+      screenshot 13_results_victory.png
+      video frames bellkeeper_defeat: 200
+PASS  repeated Retry starts exactly one fresh run  — runs +1, state Ready
+PASS  fresh run after victory: full health/stamina/potions, encounter 1
+PASS  fresh run after victory: cooldowns and class state reset
+PASS  fresh run after victory: no stale bosses, hazards or projectiles
+PASS  fresh run after victory: one player only
+PASS  Vanguard plays Down  — Down
+PASS  player goes down from a real hazard  — state Downed, cause Bell Sweep
+      screenshot 14_downed.png
+PASS  defeat result shows the cause  — Bell Sweep
+PASS  no hazards or attacks after defeat
+      screenshot 15_results_defeat.png
+PASS  retry after defeat starts one fresh run
+PASS  fresh run after defeat: full health/stamina/potions, encounter 1
+PASS  fresh run after defeat: cooldowns and class state reset
+PASS  fresh run after defeat: no stale bosses, hazards or projectiles
+PASS  fresh run after defeat: one player only
+      screenshot 16_paused.png
+PASS  return to menu leaves no run objects
+      screenshot 17_ready_chimesinger.png
+PASS  Bellstrike rings a bell on the boss  — HARMONY 0/5   BELL 7.7s  strength base  echoes 0/2
+PASS  Bellstrike spends one of two charges
+PASS  early Crescendo detonates and clears the bell  — damage 50
+PASS  Refrain on a ringing bell stores an echo  — HARMONY 3/5   BELL 5.9s  strength base  echoes 1/2
+PASS  Mending Chorus heals immediately and includes the caster  — hp 80
+PASS  healing keeps Harmony, bell and echoes  — HARMONY 3/5   BELL 5.8s  strength base  echoes 1/2
+PASS  Harmonic Step keeps Harmony, bell and echoes  — HARMONY 3/5   BELL 5.5s  strength base  echoes 1/2
+PASS  Bellstrike on an existing bell refreshes and strengthens it  — HARMONY 3/5   BELL 7.7s  strength +  echoes 1/2
+PASS  second Refrain fills the two-echo cap  — HARMONY 5/5   BELL 4.4s  strength +  echoes 2/2
+      screenshot 18_chimesinger_full_setup.png
+PASS  full-sequence Crescendo out-damages early detonation  — full 196 vs early 50
+PASS  Crescendo resolves exactly once  — boss lost 196, crescendo 196
+PASS  Crescendo spends Harmony and clears the bell
+      video frames chimesinger_rotation: 540
+      screenshot 19_chimesinger_bellkeeper.png
+PASS  dash moves 3 m over 12 ticks  — 3.000 m in 12 ticks
+PASS  bell strengthens up to twice  — HARMONY 5/5   BELL 7.5s  strength ++  echoes 1/2
+PASS  refreshing a capped bell leaves stored echoes unchanged  — echo 20 -> 30 -> 45 -> 45
+PASS  buffered press expires during stun instead of firing on recovery  — stunned 15 ticks, charges 2 -> 2
+PASS  Resonant Note killing blow kills the boss without an exception  — dead True
+PASS  projectile kill cancels pending hazards and notes in the same tick  — hazards 0, notes 0 (max in flight 1)
+PASS  Chimesinger run reaches victory
+      screenshot 20_ready_arcanist.png
+PASS  Arcanist uses its model
+PASS  Clockbolt builds Ticks and caps at 3  — TICKS ●●●
+PASS  Clockstep cancels an unfinished Arc Lance and keeps Ticks  — TICKS ●●●
+PASS  Time Seal places a seal and spends a charge  — TICKS ●●●   SEAL A 5.7s
+PASS  early Convergence detonates and clears seals  — damage 30
+PASS  three Clockbolts reach 3 Ticks  — TICKS ●●●   SEAL A 5.0s
+PASS  empowered Arc Lance spends Ticks and inscribes the oldest seal  — TICKS ○○○   SEAL A 4.6s +INSCRIBED
+      Seal A -> Seal B spacing: 1.52 s (must be < 2 s for a shared ripe window)
+PASS  Seal B is a separate seal on the same target  — TICKS ○○○   SEAL A 4.4s +INSCRIBED   SEAL B 5.9s
+PASS  second empowered Lance inscribes seal B  — TICKS ○○○   SEAL A 3.1s +INSCRIBED   SEAL B 4.6s +INSCRIBED
+PASS  the two-seal schedule fits inside the shared ripe window  — TICKS ○○○   SEAL A 0.5s RIPE +INSCRIBED   SEAL B 2.0s RIPE +INSCRIBED
+      screenshot 21_arcanist_two_ripe_seals.png
+PASS  perfect Convergence out-damages early detonation  — perfect 300 vs early 30
+PASS  Convergence resolves exactly once  — boss lost 300, convergence 300
+PASS  Temporal Anchor records the position
+PASS  recast returns to the anchor  — 0.00 m away
+PASS  Anchor shield absorbs the next hit  — hp 100 -> 100, shield 10
+      video frames arcanist_rotation: 480
+      screenshot 22_arcanist_bellkeeper.png
+PASS  Arcanist run reaches victory
+PASS  practice starts the chosen encounter
+PASS  practice clear ends in a practice result, not a run victory
+PASS  practice retry repeats the same encounter
+PASS  map Skyward Spire: loads into the menu with its arena  — arena scripts 1
+      screenshot 23_map_skyward-spire_menu.png
+      screenshot 24_map_skyward-spire_combat.png
+PASS  map Skyward Spire: Bellkeeper fight runs (boss takes damage, player stays on the floor)  — boss hp 3600 -> 3400
+PASS  map Skyward Spire: player walks up to the wall (bound 13.9 m)  — reached x = 13.79
+      screenshot 25_map_skyward-spire_wall.png
+PASS  map Brass Foundry: loads into the menu with its arena  — arena scripts 1
+      screenshot 26_map_brass-foundry_menu.png
+      screenshot 27_map_brass-foundry_combat.png
+PASS  map Brass Foundry: Bellkeeper fight runs (boss takes damage, player stays on the floor)  — boss hp 3600 -> 3400
+PASS  map Brass Foundry: player walks up to the wall (bound 13.7 m)  — reached x = 13.59
+      screenshot 28_map_brass-foundry_wall.png
+PASS  map Verdant Chimes: loads into the menu with its arena  — arena scripts 1
+      screenshot 29_map_verdant-chimes_menu.png
+      screenshot 30_map_verdant-chimes_combat.png
+PASS  map Verdant Chimes: Bellkeeper fight runs (boss takes damage, player stays on the floor)  — boss hp 3600 -> 3400
+PASS  map Verdant Chimes: player walks up to the wall (bound 13.5 m)  — reached x = 13.40
+      screenshot 31_map_verdant-chimes_wall.png
+PASS  map Shattered Hour: loads into the menu with its arena  — arena scripts 1
+      screenshot 32_map_shattered-hour_menu.png
+      screenshot 33_map_shattered-hour_combat.png
+PASS  map Shattered Hour: Bellkeeper fight runs (boss takes damage, player stays on the floor)  — boss hp 3600 -> 3400
+PASS  map Shattered Hour: player walks up to the wall (bound 13 m)  — reached x = 13.00
+      screenshot 34_map_shattered-hour_wall.png
+PASS  map Test Map: loads into the menu with its arena  — arena scripts 1
+      screenshot 35_map_test_menu.png
+      screenshot 36_map_test_combat.png
+PASS  map Test Map: Bellkeeper fight runs (boss takes damage, player stays on the floor)  — boss hp 3600 -> 3400
+PASS  map Test Map: player walks up to the wall (bound 12.5 m)  — reached x = 12.50
+      screenshot 37_map_test_wall.png
+PASS  map tour returns to the starting map
+      ---------- Aurelion, the Meridian Regent (practice) ----------
+PASS  Aurelion practice accepted from the menu
+PASS  Aurelion practice loads the Skyward Spire arena  — Skyward Spire
+PASS  Aurelion practice: Ready names the boss
+PASS  route proof 4.2 m/s: Processional Thrust escapable on foot  — walk 1.35 m = 0.57 s incl. reaction, window 1.70 s, spare 1.13 s (worst start 1.8 m from centre)
+PASS  route proof 6.0 m/s: Processional Thrust escapable on foot  — walk 1.35 m = 0.48 s incl. reaction, window 1.70 s, spare 1.23 s (worst start 1.8 m from centre)
+PASS  route proof 4.2 m/s: Crown Reversal escapable on foot  — walk 2.25 m = 0.79 s incl. reaction, window 1.50 s, spare 0.71 s (worst start 2.0 m from centre)
+PASS  route proof 6.0 m/s: Crown Reversal escapable on foot  — walk 2.25 m = 0.62 s incl. reaction, window 1.50 s, spare 0.88 s (worst start 2.0 m from centre)
+PASS  route proof 4.2 m/s: Meridian Alignment I escapable on foot  — walk 2.35 m = 0.81 s incl. reaction, window 2.00 s, spare 1.19 s (worst start 6.0 m from centre)
+PASS  route proof 6.0 m/s: Meridian Alignment I escapable on foot  — walk 2.35 m = 0.64 s incl. reaction, window 2.00 s, spare 1.36 s (worst start 6.0 m from centre)
+PASS  route proof 4.2 m/s: Meridian Alignment II escapable on foot  — walk 1.30 m = 0.56 s incl. reaction, window 1.80 s, spare 1.24 s (worst start 3.6 m from centre)
+PASS  route proof 6.0 m/s: Meridian Alignment II escapable on foot  — walk 1.30 m = 0.47 s incl. reaction, window 1.80 s, spare 1.33 s (worst start 3.6 m from centre)
+PASS  Alignment II: the pocket hugging his body is safe all the way round  — 72/72 directions, pocket 1.55–2.30 m from his centre
+PASS  dash check: Meridian Cut cannot be walked or sprinted out of from the worst spot  — exit 2.60 m: walk 6 m/s 0.68 s, sprint 9 m/s 0.54 s, window 0.50 s (worst start 3.8 m from centre)
+PASS  dash check 4.2 m/s: Meridian Cut escapable with one dash (no immunity)  — 0.42 s incl. reaction, window 0.50 s, spare 0.08 s
+PASS  dash check 6.0 m/s: Meridian Cut escapable with one dash (no immunity)  — 0.42 s incl. reaction, window 0.50 s, spare 0.08 s
+PASS  dash check: Zenith Pins cannot be walked or sprinted out of from the worst spot  — exit 2.15 m: walk 6 m/s 0.61 s, sprint 9 m/s 0.49 s, window 0.45 s (circle on the player at lock)
+PASS  dash check 4.2 m/s: Zenith Pins escapable with one dash (no immunity)  — 0.39 s incl. reaction, window 0.45 s, spare 0.06 s
+PASS  dash check 6.0 m/s: Zenith Pins escapable with one dash (no immunity)  — 0.39 s incl. reaction, window 0.45 s, spare 0.06 s
+PASS  route proof 4.2 m/s: Pins -> Cut has a route (walk + one dash each) from every start  — 54/54
+PASS  route proof 6.0 m/s: Pins -> Cut has a route (walk + one dash each) from every start  — 54/54
+PASS  Aurelion practice starts the Aurelion encounter
+PASS  Aurelion uses its rigged model
+      screenshot 38_aurelion_phase1.png
+      screenshot 39_aurelion_alignment_ring1.png
+      screenshot 40_aurelion_alignment_ring2.png
+PASS  Aurelion P1: taught Cut, Pins and Alignment  — cuts 3, pins 3, alignments 2
+PASS  Aurelion P1: kiting at range draws Processional Thrust  — thrusts 1
+PASS  Aurelion P1: no Crown Reversal before Misalignment
+PASS  Aurelion P1: Pins never lead into Cut
+PASS  Aurelion P2 queued and entered (one transition)  — phase 2, events 1
+      screenshot 41_aurelion_phase2.png
+PASS  Aurelion P2: Pins lead into Cut  — combos 1
+PASS  Aurelion P2: whenever both are live, the pins resolve before the cut  — order violations 0, ticks both live 26
+PASS  Aurelion P2: rear camping triggers Crown Reversal  — reversals 1
+PASS  Aurelion P2: Reversal only after > 3 s behind  — 0 early (min behind 7.67 s)
+PASS  Aurelion P3 entered  — phase 3, events 2
+      screenshot 42_aurelion_phase3.png
+PASS  Aurelion P3: Alignment, then after its full 3 s recovery a Thrust  — 1 follow-ups, gap 180 ticks
+PASS  Aurelion: ring II only warns after ring I resolved
+PASS  Aurelion: never more than two damaging patterns live  — max patterns 2, max hazards 2
+PASS  Aurelion: phase transformations deal and warn nothing  — 0 ticks
+PASS  Aurelion: hits use the short 0.15 s stun
+PASS  Aurelion plays every fight clip  — missing: 
+      dodge bot (4.2 m/s walk, 0.25 s reaction, dashes only when walking can't make it) damage taken: none
+      dodge bot dashes by attack: Meridian Cut 8, Zenith Pins 14
+PASS  Aurelion: every pattern avoided at 4.2 m/s without immunity (dodge bot takes no damage)  — 0 damage
+PASS  Aurelion: the dash checks needed dashes (Cut and Pins)  — Meridian Cut, Zenith Pins
+PASS  Aurelion: the dodge bot is still standing
+PASS  withdrawn hazard leaves without resolving or hitting
+PASS  Aurelion: a burst through 65 % and 30 % plays one transition  — events 1, Exposed Meridian
+         thrust probe t 2 s: player 8.4 m from him at (3.1,9.7), hp 100, boss 'Zenith Pins', thrusts 0, lane -
+         thrust probe t 4 s: player 9.0 m from him at (4.4,9.7), hp 88, boss 'recovery', thrusts 0, lane -
+         thrust probe t 6 s: player 9.0 m from him at (4.4,9.7), hp 88, boss 'Processional Thrust', thrusts 1, lane 48
+PASS  Thrust: standing in the lane, the blade hits during his travel (not at the warning's end)  — hit at lane age 130 (warning ends 102, travel ends 132)
+         thrust probe t 2 s: player 8.5 m from him at (-4.7,8.8), hp 72, boss 'Meridian Alignment', thrusts 1, lane -
+         thrust probe t 4 s: player 8.5 m from him at (-4.7,8.8), hp 72, boss 'Meridian Alignment', thrusts 1, lane -
+         thrust probe t 6 s: player 8.5 m from him at (-4.7,8.8), hp 72, boss 'open chest', thrusts 1, lane -
+         thrust probe t 8 s: player 8.5 m from him at (-4.7,8.8), hp 72, boss 'Processional Thrust', thrusts 2, lane 56
+PASS  Thrust: a sidestep after he starts moving still avoids it  — thrusts 1, hits 0
+      Vanguard sustained DPS on Aurelion (moving, dodging): 91.8 -> 150 s solo target = 13770 HP (current MaxHp 13500)
+      screenshot 43_Aurelion_windup.png
+PASS  Aurelion: boss death cancels pending hazards  — 1 pending (Zenith Pins) -> 0
+PASS  Aurelion: defeated boss stops colliding
+PASS  Aurelion: no damage after boss death  — hp 60 -> 60
+PASS  Aurelion: nothing resolved after boss death
+PASS  Aurelion practice clear is a practice result
+PASS  Sylvara practice accepted from the menu
+PASS  Sylvara practice loads the Verdant Chimes arena  — Verdant Chimes
+PASS  Sylvara practice keeps the chosen class across the map load
+PASS  Sylvara practice starts her encounter
+PASS  Sylvara: full health and potions (area final boss)
+PASS  Sylvara uses her rigged model with all clips
+      screenshot 44_sylvara_body.png
+      screenshot 45_sylvara_rootscript.png
+      video frames sylvara_arc: 210
+      screenshot 46_sylvara_bloom.png
+      Sylvara phase 1 order: Pruning Arc → Rootscript → Seed of the Refrain → Briar Procession → Pruning Arc → Threefold Bloom
+PASS  Sylvara phase 1 uses Pruning Arc
+PASS  Sylvara phase 1 uses Rootscript
+PASS  Sylvara phase 1 uses Seed of the Refrain
+PASS  Sylvara phase 1 uses Briar Procession
+PASS  Sylvara phase 1 uses Threefold Bloom
+PASS  Threefold Bloom resolves I → II → III  — 1, 2, 3
+PASS  Bloom flowers: 72-tick stagger, 18-tick active period (resolve tick + 17)  — 1486->1503 | 1558->1575 | 1630->1647
+      video frames sylvara_bloom: 240
+PASS  standing in a flower for its whole active period: hit exactly once for 13  — hits 1, hp 87
+PASS  no knockback: the player is still where the flower hit them
+PASS  entering a flower during its active period: hit once  — hits 1
+PASS  a spent flower is safe: no further hits
+PASS  Sylvara enters Awakening Bloom below 65 %
+      screenshot 47_sylvara_phase2.png
+PASS  Sylvara enters Hollow Refrain below 30 %
+      screenshot 48_sylvara_phase3.png
+PASS  Sylvara: each hazard instance hits at most once (R16)  — 7 instances hit
+PASS  Sylvara: hits stun 0.15 s with no knockback (D6)
+PASS  Sylvara: never more than one damaging pattern live (Steady Ticking)  — max 1
+      Sylvara: bot took 93 damage over the fight (7 hits), healed by the test to keep the schedule running
+      screenshot 49_sylvara_windup.png
+PASS  sylvara: boss death cancels pending hazards  — 1 pending (Seed of the Refrain) -> 0
+PASS  sylvara: defeated boss stops colliding
+PASS  sylvara: no damage after boss death  — hp 100 -> 100
+PASS  sylvara: nothing resolved after boss death
+PASS  Sylvara practice clear ends in a practice result
+PASS  Sylvara: no Bloom props left after defeat  — 0 left
+PASS  no errors or exceptions logged  — 0 logged
+
+Director transitions:
+  120: difficulty Easy
+  121: Menu -> Ready (enc 0, gen 1)
+  145: Ready -> Ready (enc 0, gen 2)
+  146: Ready -> Menu (enc 0, gen 3)
+  147: difficulty Medium
+  147: Menu -> Ready (enc 0, gen 4)
+  183: Ready -> Ready (enc 0, gen 5)
+  184: Ready -> Menu (enc 0, gen 6)
+  185: difficulty Hard
+  185: Menu -> Ready (enc 0, gen 7)
+  221: Ready -> Ready (enc 0, gen 8)
+  222: Ready -> Menu (enc 0, gen 9)
+  223: difficulty Medium
+  223: Menu -> Ready (enc 0, gen 10)
+  296: Ready -> Intro (enc 0, gen 11)
+  encounter start boss.bellkeeper
+  531: Intro -> Combat (enc 0, gen 12)
+  encounter end boss.bellkeeper defeated=True
+  6425: Combat -> Cleared (enc 0, gen 13)
+  6605: Cleared -> Results (enc 0, gen 14)
+  6606: Results -> Ready (enc 0, gen 15)
+  6654: Ready -> Intro (enc 0, gen 16)
+  encounter start boss.bellkeeper
+  6893: Intro -> Combat (enc 0, gen 17)
+  encounter end boss.bellkeeper defeated=False
+  7042: Combat -> Downed (enc 0, gen 18)
+  7234: Downed -> Results (enc 0, gen 19)
+  7235: Results -> Ready (enc 0, gen 20)
+  7238: Ready -> Intro (enc 0, gen 21)
+  encounter start boss.bellkeeper
+  7477: Intro -> Combat (enc 0, gen 22)
+  7658: Combat -> Menu (enc 0, gen 23)
+  7660: Menu -> Ready (enc 0, gen 24)
+  7706: Ready -> Intro (enc 0, gen 25)
+  encounter start boss.bellkeeper
+  7945: Intro -> Combat (enc 0, gen 26)
+  encounter end boss.bellkeeper defeated=True
+  9560: Combat -> Cleared (enc 0, gen 27)
+  9920: Cleared -> Results (enc 0, gen 28)
+  9920: Results -> Menu (enc 0, gen 29)
+  9921: Menu -> Ready (enc 0, gen 30)
+  9967: Ready -> Intro (enc 0, gen 31)
+  encounter start boss.bellkeeper
+  10206: Intro -> Combat (enc 0, gen 32)
+  encounter end boss.bellkeeper defeated=True
+  12077: Combat -> Cleared (enc 0, gen 33)
+  12437: Cleared -> Results (enc 0, gen 34)
+  12437: Results -> Menu (enc 0, gen 35)
+  12438: Menu -> Ready (enc 0, gen 36)
+  12438: Ready -> Intro (enc 0, gen 37)
+  encounter start boss.bellkeeper
+  12678: Intro -> Combat (enc 0, gen 38)
+  encounter end boss.bellkeeper defeated=True
+  12800: Combat -> Cleared (enc 0, gen 39)
+  13160: Cleared -> Results (enc 0, gen 40)
+  13160: Results -> Ready (enc 0, gen 41)
+  13160: Ready -> Menu (enc 0, gen 42)
+  13342: Menu -> Ready (enc 0, gen 1)
+  13342: Ready -> Intro (enc 0, gen 2)
+  encounter start boss.bellkeeper
+  13582: Intro -> Combat (enc 0, gen 3)
+  encounter end boss.bellkeeper defeated=True
+  14417: Combat -> Cleared (enc 0, gen 4)
+  14777: Cleared -> Results (enc 0, gen 5)
+  14777: Results -> Menu (enc 0, gen 6)
+  14959: Menu -> Ready (enc 0, gen 1)
+  14959: Ready -> Intro (enc 0, gen 2)
+  encounter start boss.bellkeeper
+  15199: Intro -> Combat (enc 0, gen 3)
+  encounter end boss.bellkeeper defeated=True
+  16035: Combat -> Cleared (enc 0, gen 4)
+  16395: Cleared -> Results (enc 0, gen 5)
+  16395: Results -> Menu (enc 0, gen 6)
+  16576: Menu -> Ready (enc 0, gen 1)
+  16576: Ready -> Intro (enc 0, gen 2)
+  encounter start boss.bellkeeper
+  16816: Intro -> Combat (enc 0, gen 3)
+  encounter end boss.bellkeeper defeated=True
+  17650: Combat -> Cleared (enc 0, gen 4)
+  18010: Cleared -> Results (enc 0, gen 5)
+  18010: Results -> Menu (enc 0, gen 6)
+  18191: Menu -> Ready (enc 0, gen 1)
+  18191: Ready -> Intro (enc 0, gen 2)
+  encounter start boss.bellkeeper
+  18431: Intro -> Combat (enc 0, gen 3)
+  encounter end boss.bellkeeper defeated=True
+  19269: Combat -> Cleared (enc 0, gen 4)
+  19629: Cleared -> Results (enc 0, gen 5)
+  19629: Results -> Menu (enc 0, gen 6)
+  19810: Menu -> Ready (enc 0, gen 1)
+  19810: Ready -> Intro (enc 0, gen 2)
+  encounter start boss.bellkeeper
+  20050: Intro -> Combat (enc 0, gen 3)
+  encounter end boss.bellkeeper defeated=True
+  20885: Combat -> Cleared (enc 0, gen 4)
+  21245: Cleared -> Results (enc 0, gen 5)
+  21245: Results -> Menu (enc 0, gen 6)
+  21245: load map skyward-spire
+  21246: Menu -> Ready (enc 1, gen 1)
+  21247: Ready -> Intro (enc 1, gen 2)
+  encounter start boss.aurelion
+  21484: Intro -> Combat (enc 1, gen 3)
+  32325: Combat -> Ready (enc 1, gen 4)
+  32325: Ready -> Intro (enc 1, gen 5)
+  encounter start boss.aurelion
+  32565: Intro -> Combat (enc 1, gen 6)
+  32807: Combat -> Ready (enc 1, gen 7)
+  32807: Ready -> Intro (enc 1, gen 8)
+  encounter start boss.aurelion
+  33047: Intro -> Combat (enc 1, gen 9)
+  35341: Combat -> Ready (enc 1, gen 10)
+  35341: Ready -> Intro (enc 1, gen 11)
+  encounter start boss.aurelion
+  35581: Intro -> Combat (enc 1, gen 12)
+  encounter end boss.aurelion defeated=True
+  37985: Combat -> Cleared (enc 1, gen 13)
+  38345: Cleared -> Results (enc 1, gen 14)
+  38345: Results -> Menu (enc 1, gen 15)
+  38346: load map verdant-chimes
+  38347: Menu -> Ready (enc 2, gen 1)
+  38347: Ready -> Intro (enc 2, gen 2)
+  encounter start boss.sylvara
+  38585: Intro -> Combat (enc 2, gen 3)
+  encounter end boss.sylvara defeated=True
+  47663: Combat -> Cleared (enc 2, gen 4)
+  48023: Cleared -> Results (enc 2, gen 5)
+  48023: Results -> Menu (enc 2, gen 6)
