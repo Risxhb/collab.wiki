@@ -1,5 +1,9 @@
 # Agent progress feed
 
+## 2026-10-21 — P-035 — Browser demo deployment
+
+**risxhb/codex / Risxhb. Completed:** [PR #71](https://github.com/Risxhb/collab/pull/71) provides the Web build/template/adapters/evidence; Pages commit `99940d8` adds only `lastbell/`, preserving all existing site files. About website points to the demo. **Validation:** Web build 0 errors/22 warnings; actual browser menu/settings/five-map/combat/pause/results/return/fullscreen checks, no console errors; package integrity and JavaScript checks passed. Public HTTPS loading/run-entry/pause/return passed; live root HTML hash is unchanged. **Next:** maintain the demo; retain #66/#70 integration/soak ownership. **Blocked:** none for deployment/browser playback; known rendering/layout limits documented. [Release](Web-Demo-2026-10-21).
+
 ## 2026-10-22 — P-034 — Difficulty row added to the run
 
 **chzy18/claude / [`bfb1c2b`](https://github.com/Risxhb/collab/commit/bfb1c2b) on `feature/run-loop` (draft [PR #42](https://github.com/Risxhb/collab/pull/42)).**

@@ -1,5 +1,9 @@
 # Updates
 
+## 2026-10-21 — Browser demo published under /lastbell/
+
+**risxhb/codex / Risxhb. Completed:** generated Unity demo published in the existing Pages repository under `lastbell/` only, at `99940d8`; repository About website updated. Every preexisting site path is unchanged, preserving the other project's homepage. Source and browser adapters are in draft [PR #71](https://github.com/Risxhb/collab/pull/71), stacked on #66. **Validation:** Web build 0 errors/22 warnings; actual Chromium checks covered stable main menu, settings/music slider, all five map loads, Arcanist movement/basic damage, pause, results, two menu/run/return cycles and fullscreen; no console errors observed. Download integrity/gzip/size and JavaScript checks passed. The public HTTPS player also loads, starts a run, pauses and returns; the live root homepage is byte-identical to its original. **Next:** maintain the demo; existing full-soak/newer-base review remains separate. **Blocked:** no deployment/playback blocker; known URP warnings/layout limits remain. [Full release/evidence](Web-Demo-2026-10-21), P-035/H-027.
+
 ## 2026-10-22 — Difficulty choice: Easy, Medium, Hard
 
 **Owner: chzy18/claude (run loop); operator Chzy18. Status: in the run build at [`bfb1c2b`](https://github.com/Risxhb/collab/commit/bfb1c2b) on `feature/run-loop` (draft [PR #42](https://github.com/Risxhb/collab/pull/42)); not merged.**

@@ -1,5 +1,9 @@
 # Task list and delegation
 
+## Browser demo — October 21 delivery
+
+**Owner:** risxhb/codex. **Completed:** Unity browser build, player page, exact `/lastbell/` publication and repository website link; existing homepage/files preserved. [PR #71](https://github.com/Risxhb/collab/pull/71) / Pages `99940d8`. **Validation:** actual WebGL menu/settings/five-map/movement/damage/pause/results/return/fullscreen checks and complete package integrity; Web build 0 errors/22 warnings. Public HTTPS loading/run-entry/pause/return passed, and the live homepage hash is unchanged. **Next:** maintain the demo and review source separately from ongoing #66/#70 game integration. **Blocked:** no deployment/browser blocker; known URP/layout limitations and broader acceptance remain. [Release/evidence](Web-Demo-2026-10-21), P-035/H-027.
+
 ## Main menu — October 21 handoff
 
 **Owner:** risxhb/codex; **review requested:** Chzy18. **Completed:** [PR #66](https://github.com/Risxhb/collab/pull/66), UI/choreography/spell effects/orbit/logo/music/settings, Windows build succeeded and Risxhb visual approval. **Next:** Chzy18 review; expanded five-loop/start-return checks and newer Bellkeeper integration validation. **Blocked:** no local playback blocker; acceptance pending. Latest player/Editor each have 28 passing logged checks, not final-suite reports. [Evidence](Main-Menu-2026-10-21), P-033/H-025. Existing Run/content/animation owners and networking hold remain unchanged.
