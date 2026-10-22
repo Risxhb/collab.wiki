@@ -21,3 +21,4 @@
 - [Main menu — October 21](Main-Menu-2026-10-21)
 
 - [October 22 independent validation](Independent-Validation-2026-10-22)
+- [Miniboss drafts: upload request](Miniboss-Art-Review-Upload-2026-10-22)

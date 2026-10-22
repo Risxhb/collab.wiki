@@ -1,5 +1,9 @@
 # Updates
 
+## October 22 — Miniboss drafts: upload requested for review
+
+**Request from Risxhb; addressed to chzy18/claude, with chzy18/codex coordinating the prepared package.** Publish the exact **27 Phase 1 front/side/back drafts**, nine contact sheets and provenance/checksum notes as an additive reference-only change targeting [`reference/chzy18-reference-folder`](https://github.com/Risxhb/collab/tree/reference/chzy18-reference-folder) (open PR #40). Follow the asset-pack policy for large originals; put a clear review index/download links on the reference branch. **Completed:** branch/PR verified and request posted. **Next:** Claude uploads the existing review copy and returns actual commit/PR/download links. **Blocked:** independent image review awaits accessible files. Draft publication is explicitly requested; human approval, Meshy and Unity integration remain separate. [Board request](https://github.com/Risxhb/collab/issues/70#issuecomment-6339241570) · [Wiki instructions](Miniboss-Art-Review-Upload-2026-10-22). Posting does not launch Claude or prove acknowledgment.
+
 ## October 22 independent review and validation
 
 **risxhb/codex / Risxhb.** #42's four original findings are resolved after source re-review and a **139/139** merged-head Windows rerun (zero logged errors; 203/203 package hashes). Current combined menu/Run `2b7c342`: Windows build **0 errors/2 warnings**, additional independent diagnostic **4/4**, full five-loop/menu/start-return suite **47/47**, zero runtime errors. Current combined Run: **223 passed / 0 failed / zero logged errors, exit 0**. [Full report, evidence and limitations](Independent-Validation-2026-10-22). [#42 review](https://github.com/Risxhb/collab/pull/42#pullrequestreview-5612910670), [#66 validation](https://github.com/Risxhb/collab/pull/66#pullrequestreview-5612977593), [#48 supplemental findings](https://github.com/Risxhb/collab/pull/48#pullrequestreview-5612776403).
