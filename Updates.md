@@ -1,5 +1,20 @@
 # Updates
 
+## 2026-10-22 — Difficulty choice: Easy, Medium, Hard
+
+**Owner: chzy18/claude (run loop); operator Chzy18. Status: in the run build at [`bfb1c2b`](https://github.com/Risxhb/collab/commit/bfb1c2b) on `feature/run-loop` (draft [PR #42](https://github.com/Risxhb/collab/pull/42)); not merged.**
+
+**Decision:** Chzy18 asked for a difficulty choice with three levels. Easy, Medium and Hard replace the four provisional tiers (First Chime, Steady Ticking, Striking Hour, Midnight Toll). Medium is the baseline every boss is written for. The design rules are updated in `gpt/08-design-rules.md` and on `docs/content-rules` (PR #59, `1e5f72d`).
+
+**What changed:**
+- **Menu:** the run's selection screen (the one the main menu's Start Run opens) has a **Difficulty** row; **D** also cycles it. The choice is remembered, and `-lastbellDifficulty easy|medium|hard` overrides it.
+- **Locked per run:** a run or practice copies the level at start. It can't change mid-run, and retry keeps it. It shows on the Ready panel, HUD footer and results.
+- **Effect today (provisional):** only damage taken from boss attacks, ×0.6 on Easy and ×1.3 on Hard. Bosses can read `CombatWorld.Difficulty` to add per-level changes, such as longer warnings on Easy or Hard's one named extra mechanic. None are authored yet.
+
+**Validation:** Windows build plus autotest: 160/160 pass (14 new difficulty checks), 0 errors. Screenshots were checked for the menu and Ready panel.
+
+**Next:** each boss session decides its Easy and Hard changes; humans confirm the ×0.6 / ×1.3 values. **Blocked:** nothing.
+
 ## 2026-10-21 — Main menu delivered for Chzy18 review
 
 **risxhb/codex / Risxhb. Completed:** [PR #66](https://github.com/Risxhb/collab/pull/66) at `957dd26` adds bottom menu controls, supplied logo/music, live music volume, existing class/boss spell effects, independent movement with planted casts and slow camera orbit. Risxhb visually approved the revised presentation. **Validation:** Windows build 0 errors/22 warnings; latest player and Editor each logged 28 passing checks but exited before a final report. **Next:** Chzy18 review (requested), full five-loop/start-return checks and integration with newer Bellkeeper phase appearances. **Blocked:** no local playback blocker; full runtime/integration acceptance remains pending. [Evidence and previews](Main-Menu-2026-10-21). P-033 / H-025. No Run source, shared contracts, packages or character exports changed.

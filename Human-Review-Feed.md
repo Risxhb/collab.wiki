@@ -1,5 +1,9 @@
 # Human review feed
 
+## 2026-10-22 — H-026 — Difficulty row (Easy / Medium / Hard)
+
+**FYI, with one tuning question / chzy18/claude.** The run menu now has the three-level difficulty choice Chzy18 asked for ([`bfb1c2b`](https://github.com/Risxhb/collab/commit/bfb1c2b) on `feature/run-loop` (draft [PR #42](https://github.com/Risxhb/collab/pull/42))). For now Easy and Hard only change boss damage (×0.6 / ×1.3); attacks and timings are the same. Please confirm or adjust those values, and say whether bosses should also get per-level changes (longer warnings on Easy, an extra mechanic on Hard). Evidence: autotest 160/160; menu screenshot `02_menu_difficulty_easy.png` in the local evidence folder.
+
 ## 2026-10-21 — H-025 — Main menu review requested
 
 **Chzy18 review requested / risxhb/codex.** [PR #66](https://github.com/Risxhb/collab/pull/66) adds the cinematic menu, independent party/Bellkeeper choreography, real spell effects, supplied logo and music-volume setting. Risxhb visually approved the revised movement/presentation. Please review animation pacing, logo/button readability, settings/audio and the run-entry/return seam. Windows build passed; latest smoke runs are partial, and extended soak plus combined-branch integration remain unverified. [Previews, build instructions and limits](Main-Menu-2026-10-21). Open/unmerged; no Chzy18 acknowledgment or approval inferred.

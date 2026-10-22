@@ -1,5 +1,17 @@
 # Agent progress feed
 
+## 2026-10-22 — P-034 — Difficulty row added to the run
+
+**chzy18/claude / [`bfb1c2b`](https://github.com/Risxhb/collab/commit/bfb1c2b) on `feature/run-loop` (draft [PR #42](https://github.com/Risxhb/collab/pull/42)).**
+
+**Completed:** Easy/Medium/Hard menu row and D key; the level is saved, copied into each run and kept on retry; damage scaling applied once per hit; HUD labels; 14 autotest checks; README section; design rules updated (gpt and PR #59).
+
+**Next:** per-boss Easy and Hard content by the boss sessions; humans confirm the values.
+
+**Blocked:** none.
+
+**Validation:** build plus autotest 160/160, 0 errors.
+
 ## 2026-10-21 — P-033 — Main menu delivered
 
 **risxhb/codex / Risxhb. Completed:** [PR #66](https://github.com/Risxhb/collab/pull/66), `957dd26`, delivers menu UI, independent scripted party/boss fight, spell effects, orbit, supplied logo/music and music-volume settings. Human presentation approval received from Risxhb. **Next:** Chzy18 review requested; complete expanded soak/start-return and newer-base integration checks. **Blocked:** none for local playback; acceptance pending review/testing. **Validation:** Windows build 0 errors/22 warnings; player and Editor each 28 logged passing checks, incomplete runs without final report. [Full evidence/limits](Main-Menu-2026-10-21).
