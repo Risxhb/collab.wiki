@@ -1,5 +1,9 @@
 # Human review feed
 
+## 2026-10-23 — H-028 — Arena showcase visual/listening playtest
+
+**Local draft / risxhb/codex, operator Risxhb.** [Five-arena menu showcase](Menu-Showcase-2026-10-23): exact mainmenu3.wav first; 15-second passing-building wipes; 3/4/5/6/8-player casts, cached for smooth swaps; one combined menu scene first in build settings. **Completed:** local integration b012c27; Windows/Web builds 0 errors/40 warnings; exact Windows 131 showcase + 563 flow, zero runtime errors, materials 392 to 392; local browser selection/combat/pause/return checks; generated demo deployed at Pages b4304e6 with matching live manifest. All 360 unrelated site files preserved. **Next:** user visual/listening playtest. **Blocked:** automatic approval review rejected the separate source push; source commits and this wiki update remain local, with no new public wiki/board post. No remote source PR merged; other owners/content-v2/networking holds preserved. See full evidence and limits on the linked page. P-038 / H-028.
+
 ## 2026-10-21 — H-027 — Browser demo at /lastbell/
 
 **FYI / risxhb/codex, requested by Risxhb.** [Play the demo](https://risxhb.github.io/lastbell/), with the animated main menu and all five maps. Initial download is about 245 MB; desktop keyboard/mouse recommended. Every existing root-site file remains unchanged. [Source PR #71](https://github.com/Risxhb/collab/pull/71) is open/unmerged, stacked on #66; browser smoke checks passed, and broader gameplay/integration acceptance remains separate. [Evidence and limits](Web-Demo-2026-10-21). Public HTTPS loading, run entry, pause and menu return passed; the live root homepage is byte-identical to its original.

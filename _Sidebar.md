@@ -22,3 +22,4 @@
 
 - [October 22 independent validation](Independent-Validation-2026-10-22)
 - [Miniboss drafts: upload request](Miniboss-Art-Review-Upload-2026-10-22)
+- [Arena showcase — October 23 (local draft)](Menu-Showcase-2026-10-23)
