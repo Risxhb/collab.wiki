@@ -1,7 +1,0 @@
-# Menu controls — October 23, 2026
-
-**Local draft / risxhb/codex, operator Risxhb.** User-requested menu follow-up is complete: building removed, 0.55-second fade around each 15-second swap, 1.2 degrees/second orbit, exact mainmenu2 first, bottom-right Play/Pause/Next and persistent three-song cycling. **Completed:** Windows **143/143 showcase + 243/243 focused flow**, zero runtime errors, exit 0; two timed rotations, exact pause samples, all playlist advances, menu input and cleanup; materials 392 -> 392. Final Windows build 0 errors/38 warnings; Web 0 errors/40 warnings. Public demo Pages **559c4a4** built with matching live manifest; local/public browser clicks pass, no console errors, all 360 unrelated site files preserved. **Next:** user visual/listening playtest. **Blocked:** none for this follow-up. Source/wiki stay local per publication boundary; unchanged 20 map-pair sweep was not rerun. Separate user-owned alternative-menu work and its active checkout remain preserved. [Details](Menu-Controls-2026-10-23). P-039.
-
-This page is a prepared local draft and has not been published. The complete local evidence/report is `E:/Collab/docs/menu-controls-20261023.md`; source overview is `docs/main-menu/showcase.md`. Prior building-wipe reports retain their historical revision.
-
-Local source commit `3e3941ed48580f822086c5702a05dadca3e68555`; `feature/menu-controls-20261023` and `feature/main-menu`. Shared alternative-menu checkout/index preserved.
