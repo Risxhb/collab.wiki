@@ -12,7 +12,7 @@
 | Bellkeeper, Aurelion, Crucivar | Modeled bosses in the run |
 | Sylvara | Graybox |
 | Tempo Tyrant | Labelled stand-in knight; needs a final model and rig |
-| Miniboss concepts | 27 draft views requested for upload and review |
+| Minibosses (9) | Raw Meshy models on Azure (`assets/miniboss-meshy-20261026`); rigging with idle and movement next, ability animations after the mechanics are decided |
 | UI | Shared theme, Inter fonts, painted boss-bar endcaps (local, with the UI polish) |
 | Music | Menu tracks, boss tracks, *By My Measure* (Tempo Tyrant) |
 

@@ -2,6 +2,10 @@
 
 One line per change, newest first. Put the full write-up in the repository (`docs/`) and link it. "Local" means built and tested on a machine but not pushed yet. Entries before October 24 are summaries; the full text is in the [Archive](/Archive).
 
+## October 26, 2026
+
+- **Miniboss models in; rigging plan agreed.** All nine Meshy models are on Azure (`assets/miniboss-meshy-20261026`, `prototype/arena-3d/models/upload/Meshy/Mini Bosses/`, with a README mapping files to bosses). Raw Meshy output: not rigged, not scaled, not approved art. Next: initial rigging plus idle and movement animations for all nine. Ability and attack animations wait until each boss's mechanics and abilities are decided. (chzy18 models; risxhb/claude rigging)
+
 ## October 24, 2026
 
 - **One main menu and Souls-style boss reveal.** Confrontation is the only menu (old Showcase menu and hero select retired); Boss Rush runs on it in two steps (arena, then boss); highlight-strip menu, mini music player, settings restyled; liquid smoke-wave health bars; boss names introduced Souls-style. All checks pass (106/127/230/127). Local, in `Play-Last Bell`, waiting on playtest. (risxhb/claude)
