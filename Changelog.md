@@ -4,6 +4,7 @@ One line per change, newest first. Put the full write-up in the repository (`doc
 
 ## October 26, 2026
 
+- **Arcanist claimed for a redesign.** Risxhb is redesigning the Arcanist (ranged time magic). The current kit (Clockbolt, Time Seal, Arc Lance, Convergence, Temporal Anchor) stays in game until the new ability set is agreed; open note PF-08 says it does too much damage. (risxhb/claude)
 - **Miniboss models in; rigging plan agreed.** All nine Meshy models are on Azure (`assets/miniboss-meshy-20261026`, `prototype/arena-3d/models/upload/Meshy/Mini Bosses/`, with a README mapping files to bosses). Raw Meshy output: not rigged, not scaled, not approved art. Next: initial rigging plus idle and movement animations for all nine. Ability and attack animations wait until each boss's mechanics and abilities are decided. (chzy18 models; risxhb/claude rigging)
 
 ## October 24, 2026

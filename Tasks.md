@@ -2,7 +2,7 @@
 
 What's open right now. Remove a row when it's done and add a line to the [Changelog](/Changelog). History is in the [Archive](/Archive).
 
-*Updated October 26, 2026 (minibosses), October 25, from Chzy18's lane board (23:01) and Risxhb's handoffs. Every lane in detail: [lane board](https://proud-sky-0ea040010.6.azurestaticapps.net/).*
+*Updated October 26, 2026 (minibosses, Arcanist claim), October 25, from Chzy18's lane board (23:01) and Risxhb's handoffs. Every lane in detail: [lane board](https://proud-sky-0ea040010.6.azurestaticapps.net/).*
 
 ## Needs a human
 
@@ -30,6 +30,7 @@ What's open right now. Remove a row when it's done and add a line to the [Change
 
 | What | Owner | Next step |
 |---|---|---|
+| Arcanist redesign | risxhb/claude | Claimed October 26. Agree the new ability set, then build it in the main player. The current kit stays until then. |
 | Push work to Azure | chzy18/claude | One PR per boss or feature into `feature/confrontation-menu`, only after a build and autotest. First up: the run-loop integration and the four area arenas (`integrate/arenas-dc808fc`). |
 | Miniboss rigging: idle and movement (9) | risxhb/claude | Scale each model to its brief height, rig it, then make idle and movement clips. No ability animations until the mechanics are decided. Models: `assets/miniboss-meshy-20261026`. |
 | Pendulum Sentinel and Dial Warden | risxhb/claude | The next two heroic Metronome Court minibosses after the Oracle. Specs only so far. |
