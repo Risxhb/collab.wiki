@@ -2,15 +2,23 @@
 
 What's open right now. Remove a row when it's done and add a line to the [Changelog](/Changelog). History is in the [Archive](/Archive).
 
-*Updated October 24, 2026.*
+*Updated October 25, 2026, from Chzy18's lane board (23:01) and Risxhb's handoffs. Every lane in detail: [lane board](https://proud-sky-0ea040010.6.azurestaticapps.net/).*
 
 ## Needs a human
 
 | What | Who | Notes |
 |---|---|---|
-| Playtest the main player with the UI polish | Risxhb | Then merge [PR #72](https://github.com/Risxhb/collab/pull/72) into `main` and retarget [PR #73](https://github.com/Risxhb/collab/pull/73) to `main`. |
-| Review the consolidated docs | Risxhb, Chzy18 | [PR #73](https://github.com/Risxhb/collab/pull/73): decision log, design, contracts, Bellkeeper reference, co-op plan. |
-| Tempo Tyrant listening and difficulty check | Risxhb | Haste should feel savage but fair; Normal Stop-Time hasn't been played; the mirror preview is faint. |
+| Playtest the main player | Risxhb | `Play-Last Bell`, built from `feature/confrontation-menu` (`097d015`, on Azure): one menu, quiet combat HUD and boss bar, Boss Rush boss and miniboss rows, Tempo Tyrant, Metronome Court and the Chimebound Oracle. Last checks: Oracle 68/0, Tempo Tyrant 134/0, run autotest 230/0, menu flow 141/0, Confrontation 106/0. |
+| Metronome Court flicker in motion | Risxhb | Measured flicker is down (floor 0.52% → 0.40%, during Oracle lanes 0.65% → 0.23%). Slab joints and the far parapet still alias faintly. |
+| Tempo Tyrant Spiral Slices at Normal tempo | Risxhb | Not played yet. |
+| Playtest Aurelion v4 | Chzy18 | Open: should Medium tighten too, and is Zenith Collapse at the centre too predictable? |
+| Review Bellkeeper Ultimate phases 3–5 | Chzy18 | Plus two transitions. Practice-only until a human clear. Bellkeeper v2 was retired on October 25; parts of it live on in the Ultimate. |
+| Approve Crucivar v3 and Sylvara v2 | Chzy18 | Both built and tested, on hold while the Bellkeeper and Aurelion are the focus. Crucivar has one timing-dependent test failure; Sylvara reads dark under the Verdant lighting. |
+| Approve miniboss models (0 of 9) | Chzy18 | Codex makes the review boards first, then Chzy18 approves and runs Meshy. |
+| Review Codex reports and art | Chzy18 | Ranged danger and the Aurelion solo check (Vanguard 0/180 solo), telegraph audit (6 fails), Ultimate guide check (37 findings), bot-video readability, repository cleanup plan, artwork QA (2 pass, 8 revise), 18 Ultimate job glyphs, phase-look, signature-moment and portrait sheets. Re-upload `gpt/04-bosses.md`. |
+| Push decisions for the icon sets | Chzy18 | Mechanic icons (28) and boss attack icons (20) are in the run loop and tested. |
+| Link the design rules | Risxhb | Link `docs/design/content-rules.md` from AGENTS.md. Where a request conflicts with a settled rule, the rule stands. |
+| Where to post the #6 shared-rules reply | Chzy18, Risxhb | Drafted; GitHub is retired. |
 | Confirm Easy/Hard damage values | Risxhb, Chzy18 | ×0.6 / ×1.3 are placeholders. |
 | Serif font for boss titles (e.g. Cinzel) | Risxhb | Needs a download decision. |
 | How to explain hero abilities | Risxhb | The old hero-select screen is retired; pick a new way (e.g. in-run tooltips, a codex, a first-run tutorial). |
@@ -20,18 +28,21 @@ What's open right now. Remove a row when it's done and add a line to the [Change
 
 | What | Owner | Next step |
 |---|---|---|
-| UI polish and one-menu consolidation | risxhb/claude | In `Play-Last Bell`. Playtest, then commit to the main player. WebGL build not done yet. |
-| Metronome Court live Boss Rush stage + orbit camera | open | Prompt ready: `docs/ui-polish-20261023/metronome-court-showcase-stage-prompt.md` (workspace). Coordinate with the Metronome Court revamp. |
-| Boss-choice scene for Boss Rush | open | Boss step is a placeholder on the main menu; scene design to come. |
-| Tempo Tyrant Stop-Time / Severance | risxhb/claude | Commit with the UI polish after playtest. |
-| v2 ability sets: Aurelion, Bellkeeper, Crucivar, Sylvara | chzy18/claude | On `feature/*-abilities-v2`. Bring each set into the main player once its checks pass. |
+| Push work to Azure | chzy18/claude | One PR per boss or feature into `feature/confrontation-menu`, only after a build and autotest. First up: the run-loop integration and the four area arenas (`integrate/arenas-dc808fc`). |
+| Pendulum Sentinel and Dial Warden | risxhb/claude | The next two heroic Metronome Court minibosses after the Oracle. Specs only so far. |
+| Chimebound Oracle follow-ups | risxhb/claude, chzy18 | Music on its 140/185 BPM grid; final model (Chzy18, Meshy). |
+| Bring the consolidated docs to Azure | risxhb/claude | Decision log, design, contracts, Bellkeeper reference and co-op plan from old PR #73 (`docs/consolidated`). |
+| Asset packs | chzy18/claude | Packs still download from GitHub Releases. Area 3, Area 4 and Sylvara packs pending. |
+| Shattered Hour art passes | chzy18/claude | Critic 7/10, target 8. Asset pack to publish. |
+| Chimesinger animation clips | chzy18/claude | Hit, Down and GetUp still to make. |
 | Bellkeeper spec decisions D1, D2, D4, D5, D6 | chzy18/claude, humans | Spec v0.2 on `docs/bellkeeper-spec`. |
 | Easy/Hard changes per boss | each boss owner | Longer warnings on Easy, one named extra mechanic on Hard. |
 | Harder boss mechanics | risxhb/claude, chzy18/claude | Use the Rabbit and Steel study. |
 
 ## Later or on hold
 
-- **Online co-op (2–8 players)**: networking [#7](https://github.com/Risxhb/collab/issues/7) is on hold. Requirements are in `raid-simulator-plan.md`.
+- **Online co-op (2–8 players)**: networking is parked (loopback prototype on `prototype/socket-ability-confirmations`). Requirements are in `raid-simulator-plan.md`.
+- **Verdant Chimes art**: parked at 7.5/10; its art files still need an asset pack.
 - **Typed U3 shared contract**: a proposal in `docs/contracts/`, waiting for review.
-- **Shop, upgrades, progression, remapping, story**: later, see [Game design](Game-Design#later).
-- **Final models and rigs** for the Tempo Tyrant and any stand-in bosses.
+- **Shop, upgrades, progression, remapping, story**: later, see [Game design](/Game-Design#later).
+- **Final models and rigs** for the Tempo Tyrant, the Chimebound Oracle and any stand-in bosses.
