@@ -18,13 +18,13 @@ There is **one main player**. Every boss, arena, character, combat, menu and aud
 
 | Page | What it's for |
 |---|---|
-| [Game design](Game-Design) | The current rules: loop, combat, classes, health, difficulty |
-| [Tasks](Tasks) | What's open, who has it, and what needs a human look |
-| [Changelog](Changelog) | One line per change, newest first |
-| [Assets](Asset-Development) | Art pipeline and where models/animation stand |
-| [Testing](Testing-and-Acceptance) | How the game is checked and the latest results |
-| [Wiki rules](Wiki-Update-Protocol) | How to keep this wiki short and current |
-| [Archive](Archive) | Every older page and dated report, unchanged |
+| [Game design](/Game-Design) | The current rules: loop, combat, classes, health, difficulty |
+| [Tasks](/Tasks) | What's open, who has it, and what needs a human look |
+| [Changelog](/Changelog) | One line per change, newest first |
+| [Assets](/Asset-Development) | Art pipeline and where models/animation stand |
+| [Testing](/Testing-and-Acceptance) | How the game is checked and the latest results |
+| [Wiki rules](/Wiki-Update-Protocol) | How to keep this wiki short and current |
+| [Archive](/Archive) | Every older page and dated report, unchanged |
 
 ## Who does what
 
@@ -40,4 +40,4 @@ There is **one main player**. Every boss, arena, character, combat, menu and aud
 
 1. Build on the main player. Short branches off it; merge them back within a day or two.
 2. Don't stack a PR on another unmerged PR.
-3. Add one line to the [Changelog](Changelog) and update [Tasks](Tasks) when you finish something. Long reports go in the repository (`docs/`), not here.
+3. Add one line to the [Changelog](/Changelog) and update [Tasks](/Tasks) when you finish something. Long reports go in the repository (`docs/`), not here.

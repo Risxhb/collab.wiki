@@ -1,6 +1,6 @@
 # Game design
 
-The current rules only. Superseded ideas live in the [Archive](Archive). Full sources: [decision log](https://github.com/Risxhb/collab/blob/docs/consolidated/docs/decisions.md), [design doc](https://github.com/Risxhb/collab/blob/docs/consolidated/docs/game-design.md), [content rules](https://github.com/Risxhb/collab/blob/docs/content-rules/docs/design/content-rules.md).
+The current rules only. Superseded ideas live in the [Archive](/Archive). Full sources: [decision log](https://github.com/Risxhb/collab/blob/docs/consolidated/docs/decisions.md), [design doc](https://github.com/Risxhb/collab/blob/docs/consolidated/docs/game-design.md), [content rules](https://github.com/Risxhb/collab/blob/docs/content-rules/docs/design/content-rules.md).
 
 *Updated October 24, 2026. Numbers marked "tuning" are not final balance.*
 
@@ -62,7 +62,7 @@ A run fights **Aurelion, Crucivar and Sylvara in random order, then the Bellkeep
 | Shattered Hour (area 4, final arena) | none yet |
 | Metronome Court | Tempo Tyrant (practice only) |
 
-**v2 ability sets** for Aurelion, Bellkeeper, Crucivar and Sylvara are in progress on Chzy18's branches (`feature/*-abilities-v2`). The four-area campaign reference ([#44](https://github.com/Risxhb/collab/issues/44): 9 minibosses, 3 area bosses, 1 final boss) is direction, not committed scope. Boss-mechanic research: [Rabbit and Steel study](https://github.com/Risxhb/collab/tree/docs/rabbit-and-steel-study).
+**v2 ability sets** for Aurelion, Bellkeeper, Crucivar and Sylvara are in progress on Chzy18's branches (`feature/*-abilities-v2`). The four-area campaign reference ([#44](https://github.com/Risxhb/collab/issues/44): 9 minibosses, 3 area bosses, 1 final boss) is direction, not committed scope.
 
 ## Later
 

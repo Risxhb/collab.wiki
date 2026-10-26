@@ -1,6 +1,6 @@
 # Tasks
 
-What's open right now. Remove a row when it's done and add a line to the [Changelog](Changelog). History is in the [Archive](Archive).
+What's open right now. Remove a row when it's done and add a line to the [Changelog](/Changelog). History is in the [Archive](/Archive).
 
 *Updated October 24, 2026.*
 

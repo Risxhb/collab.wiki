@@ -1,6 +1,6 @@
 # Archive
 
-Everything the wiki held before the October 24, 2026 cleanup, unchanged. Links open each page exactly as it was (wiki revision `c48d1ff`). Nothing here is current: check [Game design](Game-Design), [Tasks](Tasks) and [Changelog](Changelog) first.
+Everything the wiki held before the October 24, 2026 cleanup, unchanged. Links open each page exactly as it was (wiki revision `c48d1ff`). Nothing here is current: check [Game design](/Game-Design), [Tasks](/Tasks) and [Changelog](/Changelog) first.
 
 To get the whole old wiki locally: `git clone https://github.com/Risxhb/collab.wiki.git`, then `git checkout c48d1ff`.
 

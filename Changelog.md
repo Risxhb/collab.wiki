@@ -1,14 +1,14 @@
 # Changelog
 
-One line per change, newest first. Put the full write-up in the repository (`docs/`) and link it. "Local" means built and tested on a machine but not pushed yet. Entries before October 24 are summaries; the full text is in the [Archive](Archive).
+One line per change, newest first. Put the full write-up in the repository (`docs/`) and link it. "Local" means built and tested on a machine but not pushed yet. Entries before October 24 are summaries; the full text is in the [Archive](/Archive).
 
 ## October 24, 2026
 
 - **One main menu and Souls-style boss reveal.** Confrontation is the only menu (old Showcase menu and hero select retired); Boss Rush runs on it in two steps (arena, then boss); highlight-strip menu, mini music player, settings restyled; liquid smoke-wave health bars; boss names introduced Souls-style. All checks pass (106/127/230/127). Local, in `Play-Last Bell`, waiting on playtest. (risxhb/claude)
-- **Wiki and branches cleaned up.** 11 old PRs closed and tagged `archive/*`; useful docs moved to [PR #73](https://github.com/Risxhb/collab/pull/73); wiki cut down to seven pages plus the [Archive](Archive). (risxhb/claude)
+- **Wiki and branches cleaned up.** 11 old PRs closed and tagged `archive/*`; useful docs moved to [PR #73](https://github.com/Risxhb/collab/pull/73); wiki cut down to seven pages plus the [Archive](/Archive). (risxhb/claude)
 - **UI polish** of the boss fight HUD and every menu: shared theme and fonts, painted boss bar with liquid HP and phase ticks, quieter player HUD, restyled Boss Rush/Confrontation/settings. Local, waiting on playtest. (risxhb/claude)
 - **Tempo Tyrant: Stop-Time** (beat-locked move/stop check), **Mirrored Wake** on Haste, and Severance strike 3 now takes his whole front half. 125/125 checks. Local. (risxhb/claude)
-- **Rabbit and Steel boss-mechanics study** for making bosses harder: naming, shapes, spread/stack/soak, ideas per boss. [Branch](https://github.com/Risxhb/collab/tree/docs/rabbit-and-steel-study). (risxhb/claude)
+- **Rabbit and Steel boss-mechanics study** for making bosses harder: naming, shapes, spread/stack/soak, ideas per boss. (risxhb/claude)
 
 ## October 23, 2026
 
