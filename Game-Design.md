@@ -39,9 +39,9 @@ Duplicates are allowed; no fight requires a specific class. Dash is separate fro
 |---|---|
 | **Vanguard** | Steel Rhythm, Sundering Blow, Last Word, Brace. Opening is one non-stacking empowerment. No attack resource. |
 | **Chimesinger** | DPS with Harmony, two-charge Bellstrike, bells/echoes, Crescendo, and Mending Chorus (instant nearby-ally heal). |
-| **Arcanist** | Clockbolt Ticks, two Time Seals with ripe windows, empowered Arc Lance, Convergence, Temporal Anchor (return/shield), Clockstep. |
+| **Arcanist** | Ranged glass cannon built around **glyphs**: Magic Missile (LMB; tap, or hold for up to 3 aimed missiles), Disintegrate (2; steered beam, each damage step on the boss carves a glyph, max 3), Rune Sigil (3; 0.8 s rune, spends 1 glyph), Arcane Comet (4; meteor lands 3 s later, spends 1 glyph, bullseye doubles), Arcane Surge (5; spends every glyph for 2 s each: 5-missile volleys, double taps, free and twice-as-fast runes), Blink (RMB dash). Without a glyph, Sigil and Comet deal 35%. No defensive ability. Design: `docs/design/arcanist-redesign.md`. |
 
-**Controls:** WASD, mouse aim, LMB/1 basic, 2–4 class skills, RMB/5 dash, 6 extra skill, Space jump, Shift sprint, F potion, Esc pause. Remapping comes later.
+**Controls:** WASD, mouse aim, LMB basic attack, 2–5 class skills, RMB dash, Space jump, Shift sprint, F potion, Esc pause. Remapping comes later.
 
 ## Difficulty
 
