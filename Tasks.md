@@ -2,7 +2,7 @@
 
 What's open right now. Remove a row when it's done and add a line to the [Changelog](/Changelog). History is in the [Archive](/Archive).
 
-*Updated October 26, 2026 (Arcanist redesign and menu refinement pushed, minibosses), October 25, from Chzy18's lane board (23:01) and Risxhb's handoffs. Every lane in detail: [lane board](https://proud-sky-0ea040010.6.azurestaticapps.net/).*
+*Updated October 27, 2026 (Tutorial claimed, Tempo Tyrant as the ultimate fight, Pendulum Sentinel and Dial Warden, Arcanist glyphs, demo), October 26, October 25, from Chzy18's lane board (23:01) and Risxhb's handoffs. Every lane in detail: [lane board](https://proud-sky-0ea040010.6.azurestaticapps.net/).*
 
 ## Needs a human
 
@@ -23,7 +23,9 @@ What's open right now. Remove a row when it's done and add a line to the [Change
 | Where to post the #6 shared-rules reply | Chzy18, Risxhb | Drafted; GitHub is retired. |
 | Confirm Easy/Hard damage values | Risxhb, Chzy18 | ×0.6 / ×1.3 are placeholders. |
 | Serif font for boss titles (e.g. Cinzel) | Risxhb | Needs a download decision. |
-| How to explain hero abilities | Risxhb | The old hero-select screen is retired; pick a new way (e.g. in-run tooltips, a codex, a first-run tutorial). |
+| How the Tempo Tyrant tutorial runs | Risxhb | Answers "how to explain hero abilities": the Tutorial teaches each class's rotation on the Tempo Tyrant. Decide between a guided, slowed fight with a prompt per lesson or separate short drills, and how the tutorial version differs from the ultimate version. |
+| Name the top difficulty | Risxhb, Chzy18 | Beating the Bellkeeper on it unlocks the Tempo Tyrant ultimate fight. Working name: Ultimate (not final). Not in the game yet. |
+| Playtest Pendulum Sentinel and Dial Warden | Risxhb | Practice launchers in the workspace. Mechanics are being made harder first. Open for Chzy18: do the Pendulum Sentinel's optional-catch weights count as a shared soak that must wipe when nobody takes it? |
 | Open playtest reports PF-08–PF-11 | Risxhb, Chzy18 | Arcanist damage, boss-fight range, movement blur, round bounds in a square arena. Recheck in the current player. |
 
 ## In progress
@@ -32,7 +34,9 @@ What's open right now. Remove a row when it's done and add a line to the [Change
 |---|---|---|
 | Push work to Azure | chzy18/claude | One PR per boss or feature into `feature/confrontation-menu`, only after a build and autotest. First up: the run-loop integration and the four area arenas (`integrate/arenas-dc808fc`). |
 | Miniboss rigging: idle and movement (9) | risxhb/claude | Scale each model to its brief height, rig it, then make idle and movement clips. No ability animations until the mechanics are decided. Models: `assets/miniboss-meshy-20261026`. |
-| Pendulum Sentinel and Dial Warden | risxhb/claude | The next two heroic Metronome Court minibosses after the Oracle. Dial Warden encounter work has started (unfinished, included in `cbf2e3b`); Pendulum Sentinel is spec only. |
+| Tutorial (Tempo Tyrant) | risxhb/claude | Claimed 27 Oct. Nine lessons: gameplay loop, moving and dodging, reading warnings, tempo, boss mechanics, phase changes, class rotations, difficulty, co-op (later). Outline on the [lane board](https://proud-sky-0ea040010.6.azurestaticapps.net/). Next: decide the format, then build lesson 1. |
+| Harder Pendulum Sentinel and Dial Warden | risxhb/claude | Both are built as practice fights; their mechanics need to be harder. Pendulum Sentinel's harder pass (84/0) is uncommitted and not in `Play-Last Bell` yet. Dial Warden still needs music on his 120/150 BPM beat and glow on his stars. |
+| Arcanist glyph revision | risxhb/claude | Built and tested (34/0), uncommitted. Still to do: an Arcane Surge animation and HUD icons for Surge and glyphs; then commit, rebuild `Play-Last Bell` and the demo. |
 | Chimebound Oracle follow-ups | risxhb/claude, chzy18 | Music on its 140/185 BPM grid; final model (Chzy18, Meshy). |
 | Bring the consolidated docs to Azure | risxhb/claude | Decision log, design, contracts, Bellkeeper reference and co-op plan from old PR #73 (`docs/consolidated`). |
 | Asset packs | chzy18/claude | Packs still download from GitHub Releases. Area 3, Area 4 and Sylvara packs pending. |
@@ -48,4 +52,5 @@ What's open right now. Remove a row when it's done and add a line to the [Change
 - **Verdant Chimes art**: parked at 7.5/10; its art files still need an asset pack.
 - **Typed U3 shared contract**: a proposal in `docs/contracts/`, waiting for review.
 - **Shop, upgrades, progression, remapping, story**: later, see [Game design](/Game-Design#later).
+- **Tempo Tyrant ultimate fight**: the full fight as an incredibly hard superboss after the Bellkeeper is beaten on the top difficulty. Waits for that difficulty to exist.
 - **Final models and rigs** for the Tempo Tyrant, the Chimebound Oracle and any stand-in bosses.

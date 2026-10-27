@@ -2,6 +2,14 @@
 
 One line per change, newest first. Put the full write-up in the repository (`docs/`) and link it. "Local" means built and tested on a machine but not pushed yet. Entries before October 24 are summaries; the full text is in the [Archive](/Archive).
 
+## October 27, 2026
+
+- **Tutorial claimed by Risxhb.** The Tempo Tyrant will teach the game: the gameplay loop, moving and dodging, reading warnings, tempo, boss mechanics, phase changes, each class's rotation, difficulty and (later) co-op. Outline only; nothing built yet. Outline on the [lane board](https://proud-sky-0ea040010.6.azurestaticapps.net/)'s Tutorial section. (risxhb/claude)
+- **Tempo Tyrant slated to be the ultimate fight.** The full fight becomes an incredibly hard superboss, unlocked after beating the Bellkeeper on the top difficulty. That difficulty isn't in the game yet, and its name (working name Ultimate) isn't set. (risxhb)
+- **Pendulum Sentinel and Dial Warden built as practice fights.** Pendulum Sentinel: Shortening Swing, Counterweight, Plumb Line, Return Stroke, with a harder pass on 27 Oct (84/0; uncommitted, Local). Dial Warden: Constellation, Tip the Scales, the Arrest the Hand parry QTE and Mainspring (111/0; in `c0677f6`). Both on their Meshy models. **Their mechanics need to be harder; we're working on it.** Designs in `docs/bosses/pendulum-sentinel.md` and `docs/bosses/dial-warden.md`. (risxhb/claude)
+- **Arcanist glyph revision.** Astral Orb removed; the Disintegrate beam carves up to 3 glyphs that Rune Sigil (3) and Arcane Comet (4) spend; new Arcane Surge (5) spends all glyphs; the Comet is now a burning meteor; new violet skill icons. Arcanist checks 34/0. Local; not in Play-Last Bell or the demo yet. (risxhb/claude)
+- **Web demo updated** (26 Oct) to the Arcanist redesign build `c0677f6`, with a HUD that fits a normal browser window and a "What's new in this demo" section: [risxhb.github.io/lastbell](https://risxhb.github.io/lastbell/). `Play-Last Bell` rebuilt 27 Oct with the first Pendulum Sentinel. (risxhb/claude)
+
 ## October 26, 2026
 
 - **Main menu refinement and playtest fixes pushed.** Placeholder set pieces replaced, each after a critic review and one refinement pass: worn dial floor with puddles, aged brass rim, caged amber lanterns, defined storm clouds, stone parapet, wet rubble and bell shards, folded banners, larger difficulty text. Playtest fixes: The Hero Rises as second menu song, names-only boss select, liquid health bars with darker smoke, Metronome Court shimmer fix, VSync (off by default), FPS cap and a themed resolution dropdown, 120 fps rendering. On Azure in `feature/confrontation-menu` `cbf2e3b`; report in `docs/main-menu/menu-refinement-20261026.md`. (risxhb/claude)
