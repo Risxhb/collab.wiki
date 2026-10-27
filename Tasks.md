@@ -2,13 +2,13 @@
 
 What's open right now. Remove a row when it's done and add a line to the [Changelog](/Changelog). History is in the [Archive](/Archive).
 
-*Updated October 26, 2026 (minibosses, Arcanist claim), October 25, from Chzy18's lane board (23:01) and Risxhb's handoffs. Every lane in detail: [lane board](https://proud-sky-0ea040010.6.azurestaticapps.net/).*
+*Updated October 26, 2026 (Arcanist redesign and menu refinement pushed, minibosses), October 25, from Chzy18's lane board (23:01) and Risxhb's handoffs. Every lane in detail: [lane board](https://proud-sky-0ea040010.6.azurestaticapps.net/).*
 
 ## Needs a human
 
 | What | Who | Notes |
 |---|---|---|
-| Playtest the main player | Risxhb | `Play-Last Bell`, built from `feature/confrontation-menu` (`097d015`, on Azure): one menu, quiet combat HUD and boss bar, Boss Rush boss and miniboss rows, Tempo Tyrant, Metronome Court and the Chimebound Oracle. Last checks: Oracle 68/0, Tempo Tyrant 134/0, run autotest 230/0, menu flow 141/0, Confrontation 106/0. |
+| Playtest the main player | Risxhb | `Play-Last Bell`, built from `feature/confrontation-menu` (`cbf2e3b`, on Azure): the refined main menu, the redesigned Arcanist and shared controls (LMB attack, RMB dash, 5 for the fifth slot), 120 fps rendering with VSync/FPS-cap settings, Boss Rush boss and miniboss rows, Tempo Tyrant, Metronome Court and the Chimebound Oracle. Boss mechanics may need a look after the frame-rate change (`docs/frame-pacing.md`). Last checks: Confrontation 110/0, menu flow 147/0, Oracle 68/0, Tempo Tyrant 134/0, run autotest 476/8 (the 8 are Aurelion v2 concept checks). |
 | Metronome Court flicker in motion | Risxhb | Measured flicker is down (floor 0.52% → 0.40%, during Oracle lanes 0.65% → 0.23%). Slab joints and the far parapet still alias faintly. |
 | Tempo Tyrant Spiral Slices at Normal tempo | Risxhb | Not played yet. |
 | Playtest Aurelion v4 | Chzy18 | Open: should Medium tighten too, and is Zenith Collapse at the centre too predictable? |
@@ -30,10 +30,9 @@ What's open right now. Remove a row when it's done and add a line to the [Change
 
 | What | Owner | Next step |
 |---|---|---|
-| Arcanist redesign | risxhb/claude | Claimed October 26. Agree the new ability set, then build it in the main player. The current kit stays until then. |
 | Push work to Azure | chzy18/claude | One PR per boss or feature into `feature/confrontation-menu`, only after a build and autotest. First up: the run-loop integration and the four area arenas (`integrate/arenas-dc808fc`). |
 | Miniboss rigging: idle and movement (9) | risxhb/claude | Scale each model to its brief height, rig it, then make idle and movement clips. No ability animations until the mechanics are decided. Models: `assets/miniboss-meshy-20261026`. |
-| Pendulum Sentinel and Dial Warden | risxhb/claude | The next two heroic Metronome Court minibosses after the Oracle. Specs only so far. |
+| Pendulum Sentinel and Dial Warden | risxhb/claude | The next two heroic Metronome Court minibosses after the Oracle. Dial Warden encounter work has started (unfinished, included in `cbf2e3b`); Pendulum Sentinel is spec only. |
 | Chimebound Oracle follow-ups | risxhb/claude, chzy18 | Music on its 140/185 BPM grid; final model (Chzy18, Meshy). |
 | Bring the consolidated docs to Azure | risxhb/claude | Decision log, design, contracts, Bellkeeper reference and co-op plan from old PR #73 (`docs/consolidated`). |
 | Asset packs | chzy18/claude | Packs still download from GitHub Releases. Area 3, Area 4 and Sylvara packs pending. |
