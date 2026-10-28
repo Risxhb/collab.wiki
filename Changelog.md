@@ -2,6 +2,13 @@
 
 One line per change, newest first. Put the full write-up in the repository (`docs/`) and link it. "Local" means built and tested on a machine but not pushed yet. Entries before October 24 are summaries; the full text is in the [Archive](/Archive).
 
+## October 28, 2026
+
+- **Arcanist closed out.** Final pass: a remodelled brass astrolabe orb (critic 7.5/10 at gameplay distance) and a release-quality pass on every spell effect over three critic rounds (6.5–7.7/10); Disintegrate's beam, scorch and ash now end on the boss's armour. Arcanist checks 34/0. In `6b4e7a2`; design in `docs/design/arcanist-redesign.md`, effects review in `docs/design/arcanist-fx-review.md`. (risxhb/claude)
+- **Metronome Court completed.** Now listed as a finished arena: new pier heads, banner posts and bollards (critic 4.5 → 6.5/10); its lights pulse only in Tempo Tyrant fights; the main menu showcase and Boss Rush tile show the finished court. Tempo Tyrant 179/0, Oracle on the court 76/0. Report: `docs/metronome-arena/refinement/arena-r3-structures-result-20261028.md`. (risxhb/claude)
+- **Tempo Tyrant ultimate rework (plan sections 0–3).** Backswing after every Sundering Wake charge and a double charge in Haste, a faster Closing Rush, Broken Cadence as overlapping route-checked attack chains, and Falling Hours below 10% HP (a Tempo Tyrant soft-enrage exception in `content-rules.md`). Tempo Tyrant 179/0. Plan: `docs/bosses/tempo-tyrant-ultimate-plan.md`. (risxhb/claude)
+- **Main player rebuilt and pushed; web demo updated.** `Play-Last Bell` rebuilt with all of the above plus the harder Pendulum Sentinel (92/0), Start Run greyed out and the menu wall moved back. Source `6b4e7a2` on Azure `feature/confrontation-menu`, merged into `main` (`ce2d1f3`) on Azure and GitHub. [Demo](https://risxhb.github.io/lastbell/) at Pages `0f53150` (lastbell-v10), with the page pointing players to Boss Rush. (risxhb/claude)
+
 ## October 27, 2026
 
 - **Tutorial claimed by Risxhb.** The Tempo Tyrant will teach the game: the gameplay loop, moving and dodging, reading warnings, tempo, boss mechanics, phase changes, each class's rotation, difficulty and (later) co-op. Outline only; nothing built yet. Outline on the [lane board](https://proud-sky-0ea040010.6.azurestaticapps.net/)'s Tutorial section. (risxhb/claude)

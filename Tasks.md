@@ -2,15 +2,14 @@
 
 What's open right now. Remove a row when it's done and add a line to the [Changelog](/Changelog). History is in the [Archive](/Archive).
 
-*Updated October 27, 2026 (Tutorial claimed, Tempo Tyrant as the ultimate fight, Pendulum Sentinel and Dial Warden, Arcanist glyphs, demo), October 26, October 25, from Chzy18's lane board (23:01) and Risxhb's handoffs. Every lane in detail: [lane board](https://proud-sky-0ea040010.6.azurestaticapps.net/).*
+*Updated October 28, 2026 (Arcanist and Metronome Court closed out, Tempo Tyrant ultimate rework, main player and demo rebuilt), October 27, 2026 (Tutorial claimed, Tempo Tyrant as the ultimate fight, Pendulum Sentinel and Dial Warden, Arcanist glyphs, demo), October 26, October 25, from Chzy18's lane board (23:01) and Risxhb's handoffs. Every lane in detail: [lane board](https://proud-sky-0ea040010.6.azurestaticapps.net/).*
 
 ## Needs a human
 
 | What | Who | Notes |
 |---|---|---|
-| Playtest the main player | Risxhb | `Play-Last Bell`, built from `feature/confrontation-menu` (`cbf2e3b`, on Azure): the refined main menu, the redesigned Arcanist and shared controls (LMB attack, RMB dash, 5 for the fifth slot), 120 fps rendering with VSync/FPS-cap settings, Boss Rush boss and miniboss rows, Tempo Tyrant, Metronome Court and the Chimebound Oracle. Boss mechanics may need a look after the frame-rate change (`docs/frame-pacing.md`). Last checks: Confrontation 110/0, menu flow 147/0, Oracle 68/0, Tempo Tyrant 134/0, run autotest 476/8 (the 8 were Aurelion v2 concept checks; that suite was removed on Oct 27). |
-| Metronome Court flicker in motion | Risxhb | Measured flicker is down (floor 0.52% → 0.40%, during Oracle lanes 0.65% → 0.23%). Slab joints and the far parapet still alias faintly. |
-| Tempo Tyrant Spiral Slices at Normal tempo | Risxhb | Not played yet. |
+| Playtest the main player | Risxhb | `Play-Last Bell`, rebuilt 28 Oct from `6b4e7a2` (GitHub `main` and Azure): the finished Arcanist (remodelled astrolabe, spell-effect release pass), the finished Metronome Court, the Tempo Tyrant ultimate rework with Falling Hours, the harder Pendulum Sentinel, Start Run greyed out and the menu wall moved back. Last checks: Confrontation 109/0, menu flow 155/0, Arcanist 34/0, Tempo Tyrant 179/0, Pendulum Sentinel 92/0, Oracle 73/0 (76/0 on the court). |
+| Tempo Tyrant ultimate rework: feel and difficulty | Risxhb | Not played by a human yet. Open: should the Closing Rush stop ring deal damage (proposal 3 m, 20 damage)? Plan section 4 (HP, enrage, debuffs, phase 2, Tutorial profile) waits on Risxhb. Falling Hours is a Tempo Tyrant soft-enrage exception in `content-rules.md`; Chzy18 may want to review it. |
 | Playtest Aurelion v4 | Chzy18 | Open: should Medium tighten too, and is Zenith Collapse at the centre too predictable? |
 | Review Bellkeeper Ultimate phases 3–5 | Chzy18 | Plus two transitions. Practice-only until a human clear. Bellkeeper v2 was retired on October 25; parts of it live on in the Ultimate. |
 | Approve Crucivar v3 and Sylvara v2 | Chzy18 | Both built and tested, on hold while the Bellkeeper and Aurelion are the focus. Crucivar has one timing-dependent test failure; Sylvara reads dark under the Verdant lighting. |
@@ -25,7 +24,7 @@ What's open right now. Remove a row when it's done and add a line to the [Change
 | Serif font for boss titles (e.g. Cinzel) | Risxhb | Needs a download decision. |
 | How the Tempo Tyrant tutorial runs | Risxhb | Answers "how to explain hero abilities": the Tutorial teaches each class's rotation on the Tempo Tyrant. Decide between a guided, slowed fight with a prompt per lesson or separate short drills, and how the tutorial version differs from the ultimate version. |
 | Name the top difficulty | Risxhb, Chzy18 | Beating the Bellkeeper on it unlocks the Tempo Tyrant ultimate fight. Working name: Ultimate (not final). Not in the game yet. |
-| Playtest Pendulum Sentinel and Dial Warden | Risxhb | Practice launchers in the workspace. Mechanics are being made harder first. Open for Chzy18: do the Pendulum Sentinel's optional-catch weights count as a shared soak that must wipe when nobody takes it? |
+| Playtest Pendulum Sentinel and Dial Warden | Risxhb | Practice launchers in the workspace. The Pendulum Sentinel's harder and bigger-shapes passes are in `Play-Last Bell` (92/0). Its weights soak is settled: a missed weight bursts into bouncing orbs, not a wipe. |
 | Open playtest reports PF-08–PF-11 | Risxhb, Chzy18 | Arcanist damage, boss-fight range, movement blur, round bounds in a square arena. Recheck in the current player. |
 
 ## In progress
@@ -35,8 +34,7 @@ What's open right now. Remove a row when it's done and add a line to the [Change
 | Push work to Azure | chzy18/claude | One PR per boss or feature into `feature/confrontation-menu`, only after a build and autotest. First up: the run-loop integration and the four area arenas (`integrate/arenas-dc808fc`). |
 | Miniboss rigging: idle and movement (9) | risxhb/claude | Scale each model to its brief height, rig it, then make idle and movement clips. No ability animations until the mechanics are decided. Models: `assets/miniboss-meshy-20261026`. |
 | Tutorial (Tempo Tyrant) | risxhb/claude | Claimed 27 Oct. Nine lessons: gameplay loop, moving and dodging, reading warnings, tempo, boss mechanics, phase changes, class rotations, difficulty, co-op (later). Outline on the [lane board](https://proud-sky-0ea040010.6.azurestaticapps.net/). Next: decide the format, then build lesson 1. |
-| Harder Pendulum Sentinel and Dial Warden | risxhb/claude | Both are built as practice fights; their mechanics need to be harder. Pendulum Sentinel's harder pass (84/0) is uncommitted and not in `Play-Last Bell` yet. Dial Warden still needs music on his 120/150 BPM beat and glow on his stars. |
-| Arcanist glyph revision | risxhb/claude | Pushed to Azure (`c71d50a`) and live on the [demo](https://risxhb.github.io/lastbell/) with the new skill icons; test player `builds/arcanist-20261026/r37`. Still to do: a human playtest, an Arcane Surge animation clip (the Astral Orb clip stands in) and rebuilding `Play-Last Bell`. |
+| Harder Dial Warden | risxhb/claude | Its mechanics need to be harder; he still needs music on his 120/150 BPM beat and glow on his stars. (The Pendulum Sentinel's harder passes are done and committed in `6b4e7a2`.) |
 | Chimebound Oracle follow-ups | risxhb/claude, chzy18 | Music on its 140/185 BPM grid; final model (Chzy18, Meshy). |
 | Bring the consolidated docs to Azure | risxhb/claude | Decision log, design, contracts, Bellkeeper reference and co-op plan from old PR #73 (`docs/consolidated`). |
 | Asset packs | chzy18/claude | Packs still download from GitHub Releases. Area 3, Area 4 and Sylvara packs pending. |
