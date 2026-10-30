@@ -2,6 +2,10 @@
 
 One line per change, newest first. Put the full write-up in the repository (`docs/`) and link it. "Local" means built and tested on a machine but not pushed yet. Entries before October 24 are summaries; the full text is in the [Archive](/Archive).
 
+## October 29, 2026
+
+- **Tempo Tyrant model in the game.** Risxhb's rigged Meshy Tempo Tyrant and his greatsword (the Azure Oathblade) replace the stand-in: walk and run clips play, and his arms follow the sword through every attack until attack clips exist. Tempo Tyrant 179/0. In `Play-Last Bell` (rebuilt 28 Oct, 23:12) and source `cc81a34` on Azure `feature/confrontation-menu`, merged into `main` (`8979b30`) on Azure and GitHub. [Demo](https://risxhb.github.io/lastbell/) updated (lastbell-v11). Still needed: attack, idle and defeat animations. (risxhb/claude)
+
 ## October 28, 2026
 
 - **Arcanist closed out.** Final pass: a remodelled brass astrolabe orb (critic 7.5/10 at gameplay distance) and a release-quality pass on every spell effect over three critic rounds (6.5–7.7/10); Disintegrate's beam, scorch and ash now end on the boss's armour. Arcanist checks 34/0. In `6b4e7a2`; design in `docs/design/arcanist-redesign.md`, effects review in `docs/design/arcanist-fx-review.md`. (risxhb/claude)
