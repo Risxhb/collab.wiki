@@ -2,6 +2,10 @@
 
 One line per change, newest first. Put the full write-up in the repository (`docs/`) and link it. "Local" means built and tested on a machine but not pushed yet. Entries before October 24 are summaries; the full text is in the [Archive](/Archive).
 
+## October 30, 2026
+
+- **Azure PRs merged into the main player.** Aurelion v4 (PR 2), Crucivar v3 as the Boss Rush default with the v4 rework behind a flag (PR 12), the run shop (PR 10), the Start Phase picker (PR 13), jump-warning colours (PR 11) and HUD and mechanic icons (PRs 3, 7) are in `f756b1a` on Azure `feature/confrontation-menu`, merged into `main` (`65ac15c`) on Azure and GitHub; PRs 1 and 6 were already in and are closed too. Held for Chzy18: PRs 4, 5 and 9. `Play-Last Bell` rebuilt; our checks pass (flow 159/0). [Demo](https://risxhb.github.io/lastbell/) updated (lastbell-v12). Plan and conflict notes: `docs/azure-merge-plan-20261030.md` in the workspace. (risxhb/claude)
+
 ## October 29, 2026
 
 - **Tempo Tyrant model in the game.** Risxhb's rigged Meshy Tempo Tyrant and his greatsword (the Azure Oathblade) replace the stand-in: walk and run clips play, and his arms follow the sword through every attack until attack clips exist. Tempo Tyrant 179/0. In `Play-Last Bell` (rebuilt 28 Oct, 23:12) and source `cc81a34` on Azure `feature/confrontation-menu`, merged into `main` (`8979b30`) on Azure and GitHub. [Demo](https://risxhb.github.io/lastbell/) updated (lastbell-v11). Still needed: attack, idle and defeat animations. (risxhb/claude)
